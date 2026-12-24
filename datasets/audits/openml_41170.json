@@ -1,0 +1,191 @@
+{
+  "dataset_id": "openml_41170",
+  "raw_directory": "data/raw/openml_boiler",
+  "audit_timestamp_utc": "2026-12-20T06:11:37.661033+00:00",
+  "status": "VERIFIED_WITH_LIMITATIONS",
+  "origin": "REAL_MEASURED",
+  "summary": "OpenML TUPRAS boiler sensor measurements per repository metadata.",
+  "extraction_status": "Archive CRC clean; all 8 non-directory archive files match.",
+  "quality_summary": "CSV 44,643x8; `X` is `?` on all records; no target flagged; timestamps are unordered/day-month ambiguous.",
+  "limitations": "CSV/Parquet semantic comparison blocked by pyarrow native DLL ImportError; data.pq is preserved.",
+  "file_count": 10,
+  "files": [
+    {
+      "path": "data/raw/openml_boiler/DATASET_INFO.md",
+      "name": "DATASET_INFO.md",
+      "format": ".md",
+      "bytes": 1487,
+      "sha256": "4605758c4b475f21235913bf67c7fcaa95152a9c99290553b11c1cff03bccb37",
+      "location_role": "documentation_or_manifest"
+    },
+    {
+      "path": "data/raw/openml_boiler/extracted/41170-master/41170-master/.gitattributes",
+      "name": ".gitattributes",
+      "format": "unknown",
+      "bytes": 177,
+      "sha256": "0eb6b55f0e946632a22c81f7fa438603a941beae6de6d6c57e37f5a17c1dbf19",
+      "location_role": "extracted"
+    },
+    {
+      "path": "data/raw/openml_boiler/extracted/41170-master/41170-master/dataset/features.json",
+      "name": "features.json",
+      "format": ".json",
+      "bytes": 1276509,
+      "sha256": "40af2fb84256829263322f45b475e1bbb8441575b3dbe0e4cae06731699b8799",
+      "location_role": "extracted"
+    },
+    {
+      "path": "data/raw/openml_boiler/extracted/41170-master/41170-master/dataset/metadata.json",
+      "name": "metadata.json",
+      "format": ".json",
+      "bytes": 982,
+      "sha256": "251ee6b668debc2d7662451c49e8b8d291c2b7bd7428d3e5e247b21363892be5",
+      "location_role": "extracted"
+    },
+    {
+      "path": "data/raw/openml_boiler/extracted/41170-master/41170-master/dataset/qualities.json",
+      "name": "qualities.json",
+      "format": ".json",
+      "bytes": 5591,
+      "sha256": "f0fa14e5cfa16e041a5fa107a6b2b06ecd76e5a72b99af11d04dc13d4c526bc1",
+      "location_role": "extracted"
+    },
+    {
+      "path": "data/raw/openml_boiler/extracted/41170-master/41170-master/dataset/tables/data.csv",
+      "name": "data.csv",
+      "format": ".csv",
+      "bytes": 4057335,
+      "sha256": "71498c6654e99eecddae75ab08d7670c15411c03c95c021f4d3646ab20259d05",
+      "location_role": "extracted"
+    },
+    {
+      "path": "data/raw/openml_boiler/extracted/41170-master/41170-master/dataset/tables/data.pq",
+      "name": "data.pq",
+      "format": ".pq",
+      "bytes": 2383589,
+      "sha256": "205560fc319a6fa7c65cd5ceaf3a1a3679a3a3a6851863984fa1897ff60c3f0b",
+      "location_role": "extracted"
+    },
+    {
+      "path": "data/raw/openml_boiler/extracted/41170-master/41170-master/LICENSE",
+      "name": "LICENSE",
+      "format": "unknown",
+      "bytes": 7048,
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "location_role": "extracted"
+    },
+    {
+      "path": "data/raw/openml_boiler/extracted/41170-master/41170-master/README.md",
+      "name": "README.md",
+      "format": ".md",
+      "bytes": 1386,
+      "sha256": "50884cd68553497a44b586ddfee739ef7f906743fd689e37618093a003839714",
+      "location_role": "extracted"
+    },
+    {
+      "path": "data/raw/openml_boiler/original/41170-master.zip",
+      "name": "41170-master.zip",
+      "format": ".zip",
+      "bytes": 3463529,
+      "sha256": "63c41e3c100f74ff77b473e0c5a1354e6f6adb2f3f86c5d192494ac0240efb9f",
+      "location_role": "original"
+    }
+  ],
+  "tables_by_file": {
+    "data_csv": {
+      "file": "data/raw/openml_boiler/extracted/41170-master/41170-master/dataset/tables/data.csv",
+      "rows": 44643,
+      "columns": 8,
+      "column_names": [
+        "date_time",
+        "wf.rate.ton.h.",
+        "wtempreture..C.",
+        "wpressure.kg.cm2.",
+        "sf.rate.ton.h.",
+        "stempreture..C.",
+        "spressure.kg.cm2.",
+        "X"
+      ],
+      "dtypes": {
+        "date_time": "datetime_text",
+        "wf.rate.ton.h.": "numeric",
+        "wtempreture..C.": "numeric",
+        "wpressure.kg.cm2.": "numeric",
+        "sf.rate.ton.h.": "numeric",
+        "stempreture..C.": "numeric",
+        "spressure.kg.cm2.": "numeric",
+        "X": "missing"
+      },
+      "missing_values": {
+        "date_time": 0,
+        "wf.rate.ton.h.": 0,
+        "wtempreture..C.": 0,
+        "wpressure.kg.cm2.": 0,
+        "sf.rate.ton.h.": 0,
+        "stempreture..C.": 0,
+        "spressure.kg.cm2.": 0,
+        "X": 44643
+      },
+      "missing_total": 44643,
+      "duplicate_records": 0,
+      "numeric_statistics": {
+        "wf.rate.ton.h.": {
+          "count": 44643,
+          "min": 24.90827751,
+          "median": 52.46146393,
+          "mean": 52.98696593642004,
+          "max": 72.63968658
+        },
+        "wtempreture..C.": {
+          "count": 44643,
+          "min": 121.0062408,
+          "median": 142.5158234,
+          "mean": 142.46145047214122,
+          "max": 160.1389923
+        },
+        "wpressure.kg.cm2.": {
+          "count": 44643,
+          "min": 82.33763885,
+          "median": 96.3735733,
+          "mean": 96.7065470147555,
+          "max": 100.5609512
+        },
+        "sf.rate.ton.h.": {
+          "count": 44643,
+          "min": 35.63109589,
+          "median": 56.48365402,
+          "mean": 57.013195948741576,
+          "max": 76.04412842
+        },
+        "stempreture..C.": {
+          "count": 44643,
+          "min": 412.8122864,
+          "median": 432.5057373,
+          "mean": 432.2374446687051,
+          "max": 485.3435974
+        },
+        "spressure.kg.cm2.": {
+          "count": 44643,
+          "min": 67.23059082,
+          "median": 68.60396576,
+          "mean": 68.63195406094415,
+          "max": 69.79959106
+        }
+      },
+      "timestamp_assessment": {
+        "column": "date_time",
+        "parseable_count": 44643,
+        "unique_count": 44643,
+        "raw_order_interval_counts_seconds": {
+          "60": 44642
+        },
+        "sorted_start": "2013-01-08T18:58:00",
+        "sorted_end": "2013-02-08T19:00:00",
+        "sorted_interval_counts_seconds": {
+          "60": 44642
+        },
+        "timezone": "not documented"
+      }
+    }
+  }
+}

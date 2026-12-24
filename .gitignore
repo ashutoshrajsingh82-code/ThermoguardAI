@@ -1,0 +1,35 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+node_modules/
+dist/
+.phase17-validation/
+
+# Source datasets are preserved locally and documented by their SHA-256 in
+# datasets/audits/. Do not stage large raw or extracted data by accident.
+data/raw/**/*.csv
+data/raw/**/*.zip
+data/raw/**/*.xlsx
+data/raw/**/*.pq
+data/raw/**/__MACOSX/
+data/interim/
+temp/
+tmp/
+
+# Local validation artifacts and temporary backups
+.phase12_tmp/
+.phase15-validation/
+.phase16-validation/
+.phase16_1-validation/
+
+# Local datasets and trained artifacts
+data/raw/
+data/processed/
+
+# Local source archive
+thermoguard-source.zip
+
+# Frontend generated files and installed dependencies
+frontend/node_modules/
+frontend/dist/

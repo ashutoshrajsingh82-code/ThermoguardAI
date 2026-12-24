@@ -1,0 +1,161 @@
+{
+  "dataset_id": "uci_steel",
+  "raw_directory": "data/raw/uci_steel",
+  "audit_timestamp_utc": "2026-12-20T06:11:37.661033+00:00",
+  "status": "VERIFIED_WITH_LIMITATIONS",
+  "origin": "REAL_MEASURED",
+  "summary": "UCI Steel Industry Energy Consumption electrical dataset.",
+  "extraction_status": "ZIP CRC clean; one CSV member match.",
+  "quality_summary": "CSV 35,040x11; 0 blanks/duplicate rows; timestamps sort to 15-minute intervals but raw order has daily reset at 00:00.",
+  "limitations": "Electricity consumption, not steam/thermal demand. One identical redundant CSV copy is retained.",
+  "file_count": 4,
+  "files": [
+    {
+      "path": "data/raw/uci_steel/DATASET_INFO.md",
+      "name": "DATASET_INFO.md",
+      "format": ".md",
+      "bytes": 1148,
+      "sha256": "6474e3fee58c4d5a1595abad8e300b20449c3f8dbb2bc85963736eb4015bbd7c",
+      "location_role": "documentation_or_manifest"
+    },
+    {
+      "path": "data/raw/uci_steel/extracted/steel+industry+energy+consumption/Steel_industry_data.csv",
+      "name": "Steel_industry_data.csv",
+      "format": ".csv",
+      "bytes": 2731389,
+      "sha256": "9b1cee6f9cb9cd9df2b95814ca90a9a2ff15b7f5f1fba0fae3c643e82072eacc",
+      "location_role": "extracted"
+    },
+    {
+      "path": "data/raw/uci_steel/original/steel+industry+energy+consumption/Steel_industry_data.csv",
+      "name": "Steel_industry_data.csv",
+      "format": ".csv",
+      "bytes": 2731389,
+      "sha256": "9b1cee6f9cb9cd9df2b95814ca90a9a2ff15b7f5f1fba0fae3c643e82072eacc",
+      "location_role": "original"
+    },
+    {
+      "path": "data/raw/uci_steel/original/steel+industry+energy+consumption.zip",
+      "name": "steel+industry+energy+consumption.zip",
+      "format": ".zip",
+      "bytes": 481973,
+      "sha256": "d82d28b33780ff1582507fcf08ae764ff648af459d58234370c551e62aadeaef",
+      "location_role": "original"
+    }
+  ],
+  "tables_by_file": {
+    "steel_industry_data": {
+      "file": "data/raw/uci_steel/extracted/steel+industry+energy+consumption/Steel_industry_data.csv",
+      "rows": 35040,
+      "columns": 11,
+      "column_names": [
+        "date",
+        "Usage_kWh",
+        "Lagging_Current_Reactive.Power_kVarh",
+        "Leading_Current_Reactive_Power_kVarh",
+        "CO2(tCO2)",
+        "Lagging_Current_Power_Factor",
+        "Leading_Current_Power_Factor",
+        "NSM",
+        "WeekStatus",
+        "Day_of_week",
+        "Load_Type"
+      ],
+      "dtypes": {
+        "date": "datetime_text",
+        "Usage_kWh": "numeric",
+        "Lagging_Current_Reactive.Power_kVarh": "numeric",
+        "Leading_Current_Reactive_Power_kVarh": "numeric",
+        "CO2(tCO2)": "numeric",
+        "Lagging_Current_Power_Factor": "numeric",
+        "Leading_Current_Power_Factor": "numeric",
+        "NSM": "numeric",
+        "WeekStatus": "string",
+        "Day_of_week": "string",
+        "Load_Type": "string"
+      },
+      "missing_values": {
+        "date": 0,
+        "Usage_kWh": 0,
+        "Lagging_Current_Reactive.Power_kVarh": 0,
+        "Leading_Current_Reactive_Power_kVarh": 0,
+        "CO2(tCO2)": 0,
+        "Lagging_Current_Power_Factor": 0,
+        "Leading_Current_Power_Factor": 0,
+        "NSM": 0,
+        "WeekStatus": 0,
+        "Day_of_week": 0,
+        "Load_Type": 0
+      },
+      "missing_total": 0,
+      "duplicate_records": 0,
+      "numeric_statistics": {
+        "Usage_kWh": {
+          "count": 35040,
+          "min": 0.0,
+          "median": 4.57,
+          "mean": 27.3868924086758,
+          "max": 157.18
+        },
+        "Lagging_Current_Reactive.Power_kVarh": {
+          "count": 35040,
+          "min": 0.0,
+          "median": 5.0,
+          "mean": 13.035383561643837,
+          "max": 96.91
+        },
+        "Leading_Current_Reactive_Power_kVarh": {
+          "count": 35040,
+          "min": 0.0,
+          "median": 0.0,
+          "mean": 3.8709486301369864,
+          "max": 27.76
+        },
+        "CO2(tCO2)": {
+          "count": 35040,
+          "min": 0.0,
+          "median": 0.0,
+          "mean": 0.01152425799086758,
+          "max": 0.07
+        },
+        "Lagging_Current_Power_Factor": {
+          "count": 35040,
+          "min": 0.0,
+          "median": 87.96,
+          "mean": 80.57805622146118,
+          "max": 100.0
+        },
+        "Leading_Current_Power_Factor": {
+          "count": 35040,
+          "min": 0.0,
+          "median": 100.0,
+          "mean": 84.36786986301371,
+          "max": 100.0
+        },
+        "NSM": {
+          "count": 35040,
+          "min": 0.0,
+          "median": 42300.0,
+          "mean": 42750.0,
+          "max": 85500.0
+        }
+      },
+      "timestamp_assessment": {
+        "column": "date",
+        "parseable_count": 35040,
+        "unique_count": 35040,
+        "raw_order_interval_counts_seconds": {
+          "900": 34310,
+          "-85500": 365,
+          "87300": 364
+        },
+        "sorted_start": "2018-01-01T00:00:00",
+        "sorted_end": "2018-12-31T23:45:00",
+        "sorted_interval_counts_seconds": {
+          "900": 35039
+        },
+        "timezone": "not documented"
+      }
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "registry_status": "ACQUISITION_CANDIDATES_NOT_LOCAL_DATA",
+  "policy": "Candidates do not enter model pipelines until downloaded, hashed, schema-audited, mapped with source evidence, and suitability-reviewed. Unknown metadata remains explicitly unknown.",
+  "candidates": [
+    {
+      "dataset_id": "xai4heat_scada_2024",
+      "source_url": "https://data.mendeley.com/datasets/2mwc6x6kwb/1",
+      "doi": "10.17632/2mwc6x6kwb.1",
+      "provenance_class": "REAL_MEASURED",
+      "measurement_type": "district-heating SCADA; five residential substations; not industrial waste heat",
+      "documented_fields": ["primary and secondary supply/return fluid temperatures", "energy transmission", "outdoor temperature"],
+      "documented_sampling": "hourly; five heating seasons",
+      "units": "temperature sensors and ultrasonic heat-energy meters are described; exact per-column units and energy basis pending file dictionary review",
+      "timestamp_timezone": "unknown_pending_download_review",
+      "equipment_identity": "five substations are described; per-file and source/load boundary key pending review",
+      "license": "CC BY 4.0 reported by dataset record metadata; verify current record before acquisition",
+      "quality_status": "NOT_DOWNLOADED_NOT_AUDITED",
+      "candidate_use": "Measured heat-network methods benchmark after field/unit/time audit; cannot support an industrial plant claim"
+    },
+    {
+      "dataset_id": "eon_erc_borehole_heat_exchanger_monitoring",
+      "source_url": "https://zenodo.org/records/12724484",
+      "doi": "10.5281/zenodo.12724484",
+      "provenance_class": "REAL_MEASURED",
+      "measurement_type": "40 borehole heat exchangers; ground-source thermal measurements",
+      "documented_fields": ["inlet fluid temperature", "outlet fluid temperature", "volume flow", "BHE location and pipe information"],
+      "documented_sampling": "raw 30 seconds; prepared weighted-mean 5 minutes; July 2018–June 2024",
+      "units": "temperature °C; volume flow L/min",
+      "timestamp_timezone": "pending_file_review",
+      "equipment_identity": "40 BHE identifiers and supporting location file described",
+      "license": "pending current Zenodo metadata review",
+      "quality_status": "NOT_DOWNLOADED_NOT_AUDITED; prepared release masks some no-flow periods",
+      "candidate_use": "Measured source-side thermal-method benchmark; no paired industrial load identified"
+    },
+    {
+      "dataset_id": "zenodo_sofc_waste_heat_recovery_experiment",
+      "source_url": "https://zenodo.org/records/15183352",
+      "doi": "10.5281/zenodo.15183352",
+      "provenance_class": "REAL_MEASURED_EXPERIMENT",
+      "measurement_type": "laboratory hot-air-heated H12-BT dehydrogenation experiment representing an SOFC excess-heat use case",
+      "documented_fields": ["temperature profiles", "flow rates", "hydrogen release and other experimental parameters"],
+      "documented_sampling": "not established on landing page; inspect downloadable CSV",
+      "units": "landing page reports operating ranges; exact column units require file review",
+      "timestamp_timezone": "not established",
+      "equipment_identity": "experiment apparatus, not an industrial source/load equipment pair",
+      "license": "CC BY 4.0",
+      "quality_status": "NOT_DOWNLOADED_NOT_AUDITED",
+      "candidate_use": "Experiment-level heat-transfer benchmark only; not industrial operation or site compatibility"
+    },
+    {
+      "dataset_id": "italian_foundry_waste_heat_scada_author_request",
+      "source_url": "https://www.mdpi.com/1996-1073/9/5/335",
+      "doi": "10.3390/en9050335",
+      "provenance_class": "REAL_MEASURED_SOURCE_DATA_DESCRIBED_IN_PUBLICATION",
+      "measurement_type": "cupola furnace exhaust waste-heat source-side SCADA, reported as 15 weeks of half-hourly temperature and mass-flow measurements",
+      "documented_fields": ["exhaust-gas temperature", "mass flow", "utilisation/production indicator described"],
+      "documented_sampling": "half-hourly over 15 weeks; raw timestamp coverage not provided in reviewed page excerpt",
+      "units": "paper reports °C and kg/s at selected operating points; raw column units need author confirmation",
+      "timestamp_timezone": "unknown",
+      "equipment_identity": "Italian foundry cupola furnace described; specific tag IDs/boundaries not published in the data description reviewed",
+      "license": "raw data reuse license/access not established; request from authors",
+      "quality_status": "RAW_SERIES_NOT_LOCALLY_AVAILABLE; paper also uses a statistically simulated year that must not be treated as measured",
+      "candidate_use": "Request source-only real SCADA for benchmark; no paired load identified"
+    },
+    {
+      "dataset_id": "lsbu_low_temperature_waste_heat_sources",
+      "source_url": "https://researchportal.lsbu.ac.uk/en/datasets/low-temperature-waste-heat-sources-data/",
+      "doi": null,
+      "provenance_class": "COMPILED_PUBLIC_AND_LITERATURE_SOURCE_INFORMATION",
+      "measurement_type": "characteristic inventory of industrial, commercial and geothermal low-temperature heat sources used for resource estimation",
+      "documented_fields": ["individual source characteristics; exact fields require downloaded spreadsheet review"],
+      "documented_sampling": "inventory, not time series",
+      "units": "pending file and per-source provenance review",
+      "timestamp_timezone": "not_applicable_for_inventory",
+      "equipment_identity": "source entries described; operating equipment IDs/boundaries require review",
+      "license": "pending repository record review",
+      "quality_status": "NOT_DOWNLOADED_NOT_AUDITED; compilation draws from mixed literature/public/commercial sources",
+      "candidate_use": "Context/inventory only unless source-level measurement provenance proves otherwise"
+    }
+  ]
+}

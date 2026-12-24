@@ -1,0 +1,141 @@
+{
+  "dataset_id": "lbnl_boiler",
+  "provenance_label": "SIMULATED_BENCHMARK",
+  "status": "verified_source_point_dictionary",
+  "mappings": [
+    {
+      "source_point": "OA_TEMP",
+      "meaning": "Outdoor air dry-bulb temperature",
+      "unit": "°F",
+      "documentation": "LBNL inventory PDF"
+    },
+    {
+      "source_point": "SEC_POW",
+      "meaning": "Calculated secondary-loop heating load",
+      "unit": "kW",
+      "documentation": "LBNL inventory PDF"
+    },
+    {
+      "source_point": "HWL_DP",
+      "meaning": "Hot-water loop differential pressure",
+      "unit": "inH2O",
+      "documentation": "LBNL inventory PDF"
+    },
+    {
+      "source_point": "HWL_SW_TEMP",
+      "meaning": "Hot-water loop supply temperature",
+      "unit": "°F",
+      "documentation": "LBNL inventory PDF"
+    },
+    {
+      "source_point": "HWL_RW_TEMP",
+      "meaning": "Hot-water loop return temperature",
+      "unit": "°F",
+      "documentation": "LBNL inventory PDF"
+    },
+    {
+      "source_point": "HWL_DPSPT",
+      "meaning": "Hot-water loop leaving-temperature setpoint",
+      "unit": "°F",
+      "documentation": "LBNL inventory PDF"
+    },
+    {
+      "source_point": "BOI_STA_1",
+      "meaning": "Boiler on/off status",
+      "unit": "0=off, 1=on",
+      "documentation": "LBNL inventory PDF"
+    },
+    {
+      "source_point": "BOI_SW_TEMP_1",
+      "meaning": "Boiler supply-water temperature",
+      "unit": "°F",
+      "documentation": "LBNL inventory PDF"
+    },
+    {
+      "source_point": "BOI_RW_TEMP_1",
+      "meaning": "Boiler return-water temperature",
+      "unit": "°F",
+      "documentation": "LBNL inventory PDF"
+    },
+    {
+      "source_point": "BOI_FLOW_1",
+      "meaning": "Boiler hot-water flow rate",
+      "unit": "GPM",
+      "documentation": "LBNL inventory PDF"
+    },
+    {
+      "source_point": "BOI_GAS_CSUM_1",
+      "meaning": "Boiler gas consumption/power",
+      "unit": "kW",
+      "documentation": "LBNL inventory PDF"
+    },
+    {
+      "source_point": "BOI_STA_2",
+      "meaning": "Boiler on/off status",
+      "unit": "0=off, 1=on",
+      "documentation": "LBNL inventory PDF"
+    },
+    {
+      "source_point": "BOI_SW_TEMP_2",
+      "meaning": "Boiler supply-water temperature",
+      "unit": "°F",
+      "documentation": "LBNL inventory PDF"
+    },
+    {
+      "source_point": "BOI_RW_TEMP_2",
+      "meaning": "Boiler return-water temperature",
+      "unit": "°F",
+      "documentation": "LBNL inventory PDF"
+    },
+    {
+      "source_point": "BOI_FLOW_2",
+      "meaning": "Boiler hot-water flow rate",
+      "unit": "GPM",
+      "documentation": "LBNL inventory PDF"
+    },
+    {
+      "source_point": "BOI_GAS_CSUM_2",
+      "meaning": "Boiler gas consumption/power",
+      "unit": "kW",
+      "documentation": "LBNL inventory PDF"
+    },
+    {
+      "source_point": "PM_SPD_1",
+      "meaning": "Hot-water pump speed ratio",
+      "unit": "0–1",
+      "documentation": "LBNL inventory PDF"
+    },
+    {
+      "source_point": "PM_STA_1",
+      "meaning": "Pump on/off status",
+      "unit": "0=off, 1=on",
+      "documentation": "LBNL inventory PDF"
+    },
+    {
+      "source_point": "PM_POW_1",
+      "meaning": "Pump electrical power consumption",
+      "unit": "kW",
+      "documentation": "LBNL inventory PDF"
+    },
+    {
+      "source_point": "PM_SPD_2",
+      "meaning": "Hot-water pump speed ratio",
+      "unit": "0–1",
+      "documentation": "LBNL inventory PDF"
+    },
+    {
+      "source_point": "PM_STA_2",
+      "meaning": "Pump on/off status",
+      "unit": "0=off, 1=on",
+      "documentation": "LBNL inventory PDF"
+    },
+    {
+      "source_point": "PM_POW_2",
+      "meaning": "Pump electrical power consumption",
+      "unit": "kW",
+      "documentation": "LBNL inventory PDF"
+    }
+  ],
+  "limitations": "Simulated hot-water building plant; eight faulted scenarios contain NaN for both pump power points.",
+  "source": "https://fdddata.lbl.gov/data/Simulated_LBNL_FDD_Data_Sets_Boiler_Plant/LBNL_FDD_Data_Sets_Boiler_Plant.pdf"
+}

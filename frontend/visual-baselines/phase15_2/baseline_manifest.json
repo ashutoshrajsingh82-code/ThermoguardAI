@@ -1,0 +1,89 @@
+{
+  "baseline": "Phase 15.2 current-state visual reference",
+  "captured_at": "2026-12-20",
+  "browser": "Google Chrome 158.0.8127.108 (headless, Playwright Core)",
+  "desktop_viewport": [
+    1440,
+    1000
+  ],
+  "mobile_viewport": [
+    390,
+    844
+  ],
+  "capture_mode": "fullPage; screenshot pixel dimensions may exceed viewport height",
+  "historical_comparison": "not available; these images establish a new baseline only",
+  "screenshots": [
+    {
+      "file": "overview-desktop.png",
+      "pixel_dimensions": [
+        1440,
+        1098
+      ],
+      "sha256": "b3d5a5bde03f16d1a22f00cc399c5d34be4488673d5cdc2a268c4f6209ef073f"
+    },
+    {
+      "file": "steamguard-desktop.png",
+      "pixel_dimensions": [
+        1440,
+        1691
+      ],
+      "sha256": "4533599471a75aa2c1ae8cde54d599e262685656d3cbac82d3c314dc6574b477"
+    },
+    {
+      "file": "thermosync-desktop.png",
+      "pixel_dimensions": [
+        1440,
+        1326
+      ],
+      "sha256": "fcf86585c8693a543237a040b47e0947d15f2b4d49f9c2c8f27d856703d85480"
+    },
+    {
+      "file": "forecasting-desktop.png",
+      "pixel_dimensions": [
+        1440,
+        1942
+      ],
+      "sha256": "6346c610ee9d1747d5b71119c1e3d87ff07a793cc96f635407f0dbfa7a296239"
+    },
+    {
+      "file": "optimisation-desktop.png",
+      "pixel_dimensions": [
+        1440,
+        1034
+      ],
+      "sha256": "9a6aafb78c8056cd9403c9e40018fb8a74c3e4f9e9e698d3e268d4be55f63422"
+    },
+    {
+      "file": "data-quality-desktop.png",
+      "pixel_dimensions": [
+        1440,
+        2811
+      ],
+      "sha256": "fd310bbdcb93f9227c58784b92d692f7683f1ee1fff6a5a589bcae40eae3687f"
+    },
+    {
+      "file": "copilot-desktop.png",
+      "pixel_dimensions": [
+        1440,
+        1000
+      ],
+      "sha256": "5678f5f55844026d8b1f70c71e9488bab979960e3fbe21824b90f261367abcc4"
+    },
+    {
+      "file": "digital-twin-desktop.png",
+      "pixel_dimensions": [
+        1440,
+        1126
+      ],
+      "sha256": "f9c50a5880be2628f8cf0f76eab4538a84313200e07288758a518187ea402301"
+    },
+    {
+      "file": "mobile-overview.png",
+      "pixel_dimensions": [
+        390,
+        1577
+      ],
+      "sha256": "932534556731af58f6ae28570c33ed980926d7bbad3cb271f04b48a57b0bf3f7"
+    }
+  ]
+}

@@ -1,0 +1,1139 @@
+===== GIT STATUS =====
+AM .dockerignore
+AM .env.example
+AM .gitignore
+A  .phase12_tmp/dataset_loading_audit.json
+A  .phase12_tmp/post_run_integrity.json
+A  .phase12_tmp/pre_phase12_processed/forecasting/baseline_comparisons.json
+A  .phase12_tmp/pre_phase12_processed/forecasting/data_suitability_assessment.json
+A  .phase12_tmp/pre_phase12_processed/forecasting/evaluation_report.json
+A  .phase12_tmp/pre_phase12_processed/forecasting/feature_importance.json
+A  .phase12_tmp/pre_phase12_processed/forecasting/forecast_predictions.json
+A  .phase12_tmp/pre_phase12_processed/forecasting/model_metadata.json
+A  .phase12_tmp/pre_phase12_processed/forecasting/provenance.json
+A  .phase12_tmp/pre_phase12_processed/optimisation/allocation_schedules.json
+A  .phase12_tmp/pre_phase12_processed/optimisation/assumptions_and_provenance.json
+A  .phase12_tmp/pre_phase12_processed/optimisation/baseline_comparison.json
+A  .phase12_tmp/pre_phase12_processed/optimisation/constraint_validation.json
+A  .phase12_tmp/pre_phase12_processed/optimisation/objective_breakdown.json
+A  .phase12_tmp/pre_phase12_processed/optimisation/optimisation_results.json
+A  .phase12_tmp/pre_phase12_processed/optimisation/scenario_comparisons.json
+A  .phase12_tmp/pre_phase12_processed/optimisation/solver_status.json
+A  .phase12_tmp/pre_phase12_processed/phase10/demonstration_scenarios.json
+A  .phase12_tmp/pre_phase12_processed/phase10/validation_summary.json
+A  .phase12_tmp/pre_phase12_processed/scidata_boiler/feature_dictionary.json
+A  .phase12_tmp/pre_phase12_processed/scidata_boiler/validation_summary.json
+A  .phase12_tmp/pre_phase12_processed/scidata_boiler/xinan_completed_data_preprocessed.csv.gz
+A  .phase12_tmp/pre_phase12_processed/scidata_boiler/xinan_completed_data_preprocessed.report.json
+A  .phase12_tmp/pre_phase12_processed/scidata_boiler/xinan_uncompleted_data_preprocessed.csv.gz
+A  .phase12_tmp/pre_phase12_processed/scidata_boiler/xinan_uncompleted_data_preprocessed.report.json
+A  .phase12_tmp/pre_phase12_processed/steamguard/completed_anomalies.jsonl
+A  .phase12_tmp/pre_phase12_processed/steamguard/completed_detection_summary.json
+A  .phase12_tmp/pre_phase12_processed/steamguard/completed_sensor_faults.jsonl
+A  .phase12_tmp/pre_phase12_processed/steamguard/evaluation_report.json
+A  .phase12_tmp/pre_phase12_processed/steamguard/fault_classification_report.json
+A  .phase12_tmp/pre_phase12_processed/steamguard/feature_model_metadata.json
+A  .phase12_tmp/pre_phase12_processed/steamguard/mass_balance_assessment.json
+A  .phase12_tmp/pre_phase12_processed/steamguard/provenance.json
+A  .phase12_tmp/pre_phase12_processed/steamguard/uncompleted_anomalies.jsonl
+A  .phase12_tmp/pre_phase12_processed/steamguard/uncompleted_detection_summary.json
+A  .phase12_tmp/pre_phase12_processed/steamguard/uncompleted_sensor_faults.jsonl
+A  .phase12_tmp/pre_phase12_processed/thermosync/assumptions_and_provenance.json
+A  .phase12_tmp/pre_phase12_processed/thermosync/compatibility_matrix.json
+A  .phase12_tmp/pre_phase12_processed/thermosync/heat_load_inventory.json
+A  .phase12_tmp/pre_phase12_processed/thermosync/heat_source_inventory.json
+A  .phase12_tmp/pre_phase12_processed/thermosync/recovery_potential_report.json
+A  .phase12_tmp/pre_phase12_processed/thermosync/scenario_comparison.json
+A  .phase12_tmp/pre_phase12_processed/zenodo_ies/feature_dictionary.json
+A  .phase12_tmp/pre_phase12_processed/zenodo_ies/steam_G_preprocessed.csv.gz
+A  .phase12_tmp/pre_phase12_processed/zenodo_ies/steam_G_preprocessed.report.json
+A  .phase12_tmp/pre_phase12_processed/zenodo_ies/steam_P_preprocessed.csv.gz
+A  .phase12_tmp/pre_phase12_processed/zenodo_ies/steam_P_preprocessed.report.json
+A  .phase12_tmp/pre_phase12_processed/zenodo_ies/validation_summary.json
+A  .phase12_tmp/pre_run_integrity.json
+A  .phase15-validation/chrome-profile-2/Crashpad/metadata
+A  .phase15-validation/chrome-profile-2/Crashpad/settings.dat
+A  .phase15-validation/chrome-profile-2/CrashpadMetrics-active.pma
+A  ".phase15-validation/chrome-profile-2/Default/Account Web Data"
+A  ".phase15-validation/chrome-profile-2/Default/Account Web Data-journal"
+A  ".phase15-validation/chrome-profile-2/Default/Affiliation Database"
+A  ".phase15-validation/chrome-profile-2/Default/Affiliation Database-journal"
+A  .phase15-validation/chrome-profile-2/Default/BookmarkMergedSurfaceOrdering
+A  .phase15-validation/chrome-profile-2/Default/Cache/Cache_Data/data_0
+A  .phase15-validation/chrome-profile-2/Default/Cache/Cache_Data/data_1
+A  .phase15-validation/chrome-profile-2/Default/Cache/Cache_Data/data_2
+A  .phase15-validation/chrome-profile-2/Default/Cache/Cache_Data/data_3
+A  .phase15-validation/chrome-profile-2/Default/Cache/Cache_Data/f_000001
+A  .phase15-validation/chrome-profile-2/Default/Cache/Cache_Data/f_000002
+A  .phase15-validation/chrome-profile-2/Default/Cache/Cache_Data/f_000003
+A  .phase15-validation/chrome-profile-2/Default/Cache/Cache_Data/f_000004
+A  .phase15-validation/chrome-profile-2/Default/Cache/Cache_Data/index
+A  .phase15-validation/chrome-profile-2/Default/Cache/No_Vary_Search/journal.baj
+A  .phase15-validation/chrome-profile-2/Default/Cache/No_Vary_Search/snapshot.baf
+A  .phase15-validation/chrome-profile-2/Default/ClientCertificates/LOCK
+A  .phase15-validation/chrome-profile-2/Default/ClientCertificates/LOG
+A  ".phase15-validation/chrome-profile-2/Default/Code Cache/js/2268d1719b6868df_0"
+A  ".phase15-validation/chrome-profile-2/Default/Code Cache/js/5b2e163d386e2abf_0"
+A  ".phase15-validation/chrome-profile-2/Default/Code Cache/js/a0aa5e9b9977e006_0"
+A  ".phase15-validation/chrome-profile-2/Default/Code Cache/js/index"
+A  ".phase15-validation/chrome-profile-2/Default/Code Cache/js/index-dir/the-real-index"
+A  ".phase15-validation/chrome-profile-2/Default/Code Cache/wasm/index"
+A  ".phase15-validation/chrome-profile-2/Default/Code Cache/wasm/index-dir/the-real-index"
+A  .phase15-validation/chrome-profile-2/Default/DawnGraphiteCache/data_0
+A  .phase15-validation/chrome-profile-2/Default/DawnGraphiteCache/data_1
+A  .phase15-validation/chrome-profile-2/Default/DawnGraphiteCache/data_2
+A  .phase15-validation/chrome-profile-2/Default/DawnGraphiteCache/data_3
+A  .phase15-validation/chrome-profile-2/Default/DawnGraphiteCache/index
+A  .phase15-validation/chrome-profile-2/Default/DawnWebGPUCache/data_0
+A  .phase15-validation/chrome-profile-2/Default/DawnWebGPUCache/data_1
+A  .phase15-validation/chrome-profile-2/Default/DawnWebGPUCache/data_2
+A  .phase15-validation/chrome-profile-2/Default/DawnWebGPUCache/data_3
+A  .phase15-validation/chrome-profile-2/Default/DawnWebGPUCache/index
+A  ".phase15-validation/chrome-profile-2/Default/Extension Rules/000003.log"
+A  ".phase15-validation/chrome-profile-2/Default/Extension Rules/CURRENT"
+A  ".phase15-validation/chrome-profile-2/Default/Extension Rules/LOCK"
+A  ".phase15-validation/chrome-profile-2/Default/Extension Rules/LOG"
+A  ".phase15-validation/chrome-profile-2/Default/Extension Rules/MANIFEST-000001"
+A  ".phase15-validation/chrome-profile-2/Default/Extension Scripts/000003.log"
+A  ".phase15-validation/chrome-profile-2/Default/Extension Scripts/CURRENT"
+A  ".phase15-validation/chrome-profile-2/Default/Extension Scripts/LOCK"
+A  ".phase15-validation/chrome-profile-2/Default/Extension Scripts/LOG"
+A  ".phase15-validation/chrome-profile-2/Default/Extension Scripts/MANIFEST-000001"
+A  ".phase15-validation/chrome-profile-2/Default/Extension State/000003.log"
+A  ".phase15-validation/chrome-profile-2/Default/Extension State/CURRENT"
+A  ".phase15-validation/chrome-profile-2/Default/Extension State/LOCK"
+A  ".phase15-validation/chrome-profile-2/Default/Extension State/LOG"
+A  ".phase15-validation/chrome-profile-2/Default/Extension State/MANIFEST-000001"
+A  .phase15-validation/chrome-profile-2/Default/Favicons
+A  .phase15-validation/chrome-profile-2/Default/Favicons-journal
+A  .phase15-validation/chrome-profile-2/Default/GPUCache/data_0
+A  .phase15-validation/chrome-profile-2/Default/GPUCache/data_1
+A  .phase15-validation/chrome-profile-2/Default/GPUCache/data_2
+A  .phase15-validation/chrome-profile-2/Default/GPUCache/data_3
+A  .phase15-validation/chrome-profile-2/Default/GPUCache/index
+A  .phase15-validation/chrome-profile-2/Default/History
+A  .phase15-validation/chrome-profile-2/Default/History-journal
+A  .phase15-validation/chrome-profile-2/Default/LOCK
+A  .phase15-validation/chrome-profile-2/Default/LOG
+A  ".phase15-validation/chrome-profile-2/Default/Local Storage/leveldb/000003.log"
+A  ".phase15-validation/chrome-profile-2/Default/Local Storage/leveldb/CURRENT"
+A  ".phase15-validation/chrome-profile-2/Default/Local Storage/leveldb/LOCK"
+A  ".phase15-validation/chrome-profile-2/Default/Local Storage/leveldb/LOG"
+A  ".phase15-validation/chrome-profile-2/Default/Local Storage/leveldb/MANIFEST-000001"
+A  ".phase15-validation/chrome-profile-2/Default/Login Data"
+A  ".phase15-validation/chrome-profile-2/Default/Login Data For Account"
+A  ".phase15-validation/chrome-profile-2/Default/Login Data For Account-journal"
+A  ".phase15-validation/chrome-profile-2/Default/Login Data-journal"
+A  .phase15-validation/chrome-profile-2/Default/Network/Cookies
+A  .phase15-validation/chrome-profile-2/Default/Network/Cookies-journal
+A  ".phase15-validation/chrome-profile-2/Default/Network/Device Bound Sessions"
+A  ".phase15-validation/chrome-profile-2/Default/Network/Device Bound Sessions-journal"
+A  ".phase15-validation/chrome-profile-2/Default/Network/Network Persistent State"
+A  .phase15-validation/chrome-profile-2/Default/Network/NetworkDataMigrated
+A  ".phase15-validation/chrome-profile-2/Default/Network/Reporting and NEL"
+A  ".phase15-validation/chrome-profile-2/Default/Network/Reporting and NEL-journal"
+A  ".phase15-validation/chrome-profile-2/Default/Network/Trust Tokens"
+A  ".phase15-validation/chrome-profile-2/Default/Network/Trust Tokens-journal"
+A  .phase15-validation/chrome-profile-2/Default/PersistentOriginTrials/LOCK
+A  .phase15-validation/chrome-profile-2/Default/PersistentOriginTrials/LOG
+A  .phase15-validation/chrome-profile-2/Default/Preferences
+A  .phase15-validation/chrome-profile-2/Default/README
+A  ".phase15-validation/chrome-profile-2/Default/Safe Browsing Network/NetworkDataMigrated"
+A  ".phase15-validation/chrome-profile-2/Default/Secure Preferences"
+A  ".phase15-validation/chrome-profile-2/Default/Segmentation Platform/SegmentInfoDB/LOCK"
+A  ".phase15-validation/chrome-profile-2/Default/Segmentation Platform/SegmentInfoDB/LOG"
+A  ".phase15-validation/chrome-profile-2/Default/Segmentation Platform/SignalDB/LOCK"
+A  ".phase15-validation/chrome-profile-2/Default/Segmentation Platform/SignalDB/LOG"
+A  ".phase15-validation/chrome-profile-2/Default/Segmentation Platform/SignalStorageConfigDB/LOCK"
+A  ".phase15-validation/chrome-profile-2/Default/Segmentation Platform/SignalStorageConfigDB/LOG"
+A  .phase15-validation/chrome-profile-2/Default/ServerCertificate
+A  .phase15-validation/chrome-profile-2/Default/ServerCertificate-journal
+A  ".phase15-validation/chrome-profile-2/Default/Service Worker/Database/000003.log"
+A  ".phase15-validation/chrome-profile-2/Default/Service Worker/Database/CURRENT"
+A  ".phase15-validation/chrome-profile-2/Default/Service Worker/Database/LOCK"
+A  ".phase15-validation/chrome-profile-2/Default/Service Worker/Database/LOG"
+A  ".phase15-validation/chrome-profile-2/Default/Service Worker/Database/MANIFEST-000001"
+A  ".phase15-validation/chrome-profile-2/Default/Service Worker/ScriptCache/2cc80dabc69f58b6_0"
+A  ".phase15-validation/chrome-profile-2/Default/Service Worker/ScriptCache/2cc80dabc69f58b6_1"
+A  ".phase15-validation/chrome-profile-2/Default/Service Worker/ScriptCache/4cb013792b196a35_0"
+A  ".phase15-validation/chrome-profile-2/Default/Service Worker/ScriptCache/index"
+A  ".phase15-validation/chrome-profile-2/Default/Service Worker/ScriptCache/index-dir/the-real-index"
+A  ".phase15-validation/chrome-profile-2/Default/Session Storage/000003.log"
+A  ".phase15-validation/chrome-profile-2/Default/Session Storage/CURRENT"
+A  ".phase15-validation/chrome-profile-2/Default/Session Storage/LOCK"
+A  ".phase15-validation/chrome-profile-2/Default/Session Storage/LOG"
+A  ".phase15-validation/chrome-profile-2/Default/Session Storage/MANIFEST-000001"
+A  .phase15-validation/chrome-profile-2/Default/Sessions/Session_13442254706678584
+A  .phase15-validation/chrome-profile-2/Default/Sessions/Tabs_13442254706682173
+A  .phase15-validation/chrome-profile-2/Default/Sessions_Encrypted/Session_13442254706679361
+A  .phase15-validation/chrome-profile-2/Default/Sessions_Encrypted/Tabs_13442254706688376
+A  ".phase15-validation/chrome-profile-2/Default/Shared Dictionary/cache/index"
+A  ".phase15-validation/chrome-profile-2/Default/Shared Dictionary/cache/index-dir/the-real-index"
+A  ".phase15-validation/chrome-profile-2/Default/Shared Dictionary/db"
+A  ".phase15-validation/chrome-profile-2/Default/Shared Dictionary/db-journal"
+A  ".phase15-validation/chrome-profile-2/Default/Site Characteristics Database/000003.log"
+A  ".phase15-validation/chrome-profile-2/Default/Site Characteristics Database/CURRENT"
+A  ".phase15-validation/chrome-profile-2/Default/Site Characteristics Database/LOCK"
+A  ".phase15-validation/chrome-profile-2/Default/Site Characteristics Database/LOG"
+A  ".phase15-validation/chrome-profile-2/Default/Site Characteristics Database/MANIFEST-000001"
+A  ".phase15-validation/chrome-profile-2/Default/Sync Data/LevelDB/000003.log"
+A  ".phase15-validation/chrome-profile-2/Default/Sync Data/LevelDB/CURRENT"
+A  ".phase15-validation/chrome-profile-2/Default/Sync Data/LevelDB/LOCK"
+A  ".phase15-validation/chrome-profile-2/Default/Sync Data/LevelDB/LOG"
+A  ".phase15-validation/chrome-profile-2/Default/Sync Data/LevelDB/MANIFEST-000001"
+A  ".phase15-validation/chrome-profile-2/Default/Top Sites"
+A  ".phase15-validation/chrome-profile-2/Default/Top Sites-journal"
+A  ".phase15-validation/chrome-profile-2/Default/Web Data"
+A  ".phase15-validation/chrome-profile-2/Default/Web Data-journal"
+A  .phase15-validation/chrome-profile-2/Default/WebStorage/QuotaManager
+A  .phase15-validation/chrome-profile-2/Default/WebStorage/QuotaManager-journal
+A  .phase15-validation/chrome-profile-2/Default/chrome_cart_db/LOCK
+A  .phase15-validation/chrome-profile-2/Default/chrome_cart_db/LOG
+A  .phase15-validation/chrome-profile-2/Default/commerce_subscription_db/LOCK
+A  .phase15-validation/chrome-profile-2/Default/commerce_subscription_db/LOG
+A  .phase15-validation/chrome-profile-2/Default/declarative_performance_observer.db
+A  .phase15-validation/chrome-profile-2/Default/declarative_performance_observer.db-journal
+A  .phase15-validation/chrome-profile-2/Default/discount_infos_db/LOCK
+A  .phase15-validation/chrome-profile-2/Default/discount_infos_db/LOG
+A  .phase15-validation/chrome-profile-2/Default/discounts_db/LOCK
+A  .phase15-validation/chrome-profile-2/Default/discounts_db/LOG
+A  .phase15-validation/chrome-profile-2/Default/parcel_tracking_db/LOCK
+A  .phase15-validation/chrome-profile-2/Default/parcel_tracking_db/LOG
+A  .phase15-validation/chrome-profile-2/Default/shared_proto_db/000003.log
+A  .phase15-validation/chrome-profile-2/Default/shared_proto_db/CURRENT
+A  .phase15-validation/chrome-profile-2/Default/shared_proto_db/LOCK
+A  .phase15-validation/chrome-profile-2/Default/shared_proto_db/LOG
+A  .phase15-validation/chrome-profile-2/Default/shared_proto_db/MANIFEST-000001
+A  .phase15-validation/chrome-profile-2/Default/shared_proto_db/metadata/000003.log
+A  .phase15-validation/chrome-profile-2/Default/shared_proto_db/metadata/CURRENT
+A  .phase15-validation/chrome-profile-2/Default/shared_proto_db/metadata/LOCK
+A  .phase15-validation/chrome-profile-2/Default/shared_proto_db/metadata/LOG
+A  .phase15-validation/chrome-profile-2/Default/shared_proto_db/metadata/MANIFEST-000001
+A  .phase15-validation/chrome-profile-2/GPUPersistentCache/DawnGraphiteCache/IJJICRHIKXILGDQE2YZMDJ6ISY4OJJCG/cache.db
+A  .phase15-validation/chrome-profile-2/GPUPersistentCache/DawnGraphiteCache/IJJICRHIKXILGDQE2YZMDJ6ISY4OJJCG/cache.db-wal
+A  .phase15-validation/chrome-profile-2/GPUPersistentCache/DawnGraphiteCache/IJJICRHIKXILGDQE2YZMDJ6ISY4OJJCG/cache.journal
+A  .phase15-validation/chrome-profile-2/GrShaderCache/data_0
+A  .phase15-validation/chrome-profile-2/GrShaderCache/data_1
+A  .phase15-validation/chrome-profile-2/GrShaderCache/data_2
+A  .phase15-validation/chrome-profile-2/GrShaderCache/data_3
+A  .phase15-validation/chrome-profile-2/GrShaderCache/index
+A  ".phase15-validation/chrome-profile-2/Last Version"
+A  ".phase15-validation/chrome-profile-2/Local State"
+A  .phase15-validation/chrome-profile-2/ShaderCache/data_0
+A  .phase15-validation/chrome-profile-2/ShaderCache/data_1
+A  .phase15-validation/chrome-profile-2/ShaderCache/data_2
+A  .phase15-validation/chrome-profile-2/ShaderCache/data_3
+A  .phase15-validation/chrome-profile-2/ShaderCache/index
+A  .phase15-validation/chrome-profile-2/Variations
+A  .phase15-validation/chrome-profile-2/VariationsSafeSeedV2
+A  .phase15-validation/chrome-profile-2/VariationsSeedV2
+A  .phase15-validation/chrome-profile-2/segmentation_platform/ukm_db
+A  .phase15-validation/chrome-profile/Crashpad/metadata
+A  .phase15-validation/chrome-profile/Crashpad/settings.dat
+A  .phase15-validation/chrome-profile/CrashpadMetrics-active.pma
+A  ".phase15-validation/chrome-profile/Default/Account Web Data"
+A  ".phase15-validation/chrome-profile/Default/Account Web Data-journal"
+A  ".phase15-validation/chrome-profile/Default/Affiliation Database"
+A  ".phase15-validation/chrome-profile/Default/Affiliation Database-journal"
+A  .phase15-validation/chrome-profile/Default/BookmarkMergedSurfaceOrdering
+A  .phase15-validation/chrome-profile/Default/Cache/Cache_Data/data_0
+A  .phase15-validation/chrome-profile/Default/Cache/Cache_Data/data_1
+A  .phase15-validation/chrome-profile/Default/Cache/Cache_Data/data_2
+A  .phase15-validation/chrome-profile/Default/Cache/Cache_Data/data_3
+A  .phase15-validation/chrome-profile/Default/Cache/Cache_Data/f_000001
+A  .phase15-validation/chrome-profile/Default/Cache/Cache_Data/f_000002
+A  .phase15-validation/chrome-profile/Default/Cache/Cache_Data/f_000003
+A  .phase15-validation/chrome-profile/Default/Cache/Cache_Data/f_000004
+A  .phase15-validation/chrome-profile/Default/Cache/Cache_Data/index
+A  .phase15-validation/chrome-profile/Default/Cache/No_Vary_Search/journal.baj
+A  .phase15-validation/chrome-profile/Default/Cache/No_Vary_Search/snapshot.baf
+A  .phase15-validation/chrome-profile/Default/ClientCertificates/LOCK
+A  .phase15-validation/chrome-profile/Default/ClientCertificates/LOG
+A  ".phase15-validation/chrome-profile/Default/Code Cache/js/2268d1719b6868df_0"
+A  ".phase15-validation/chrome-profile/Default/Code Cache/js/5b2e163d386e2abf_0"
+A  ".phase15-validation/chrome-profile/Default/Code Cache/js/a0aa5e9b9977e006_0"
+A  ".phase15-validation/chrome-profile/Default/Code Cache/js/index"
+A  ".phase15-validation/chrome-profile/Default/Code Cache/js/index-dir/the-real-index"
+A  ".phase15-validation/chrome-profile/Default/Code Cache/wasm/index"
+A  ".phase15-validation/chrome-profile/Default/Code Cache/wasm/index-dir/the-real-index"
+A  .phase15-validation/chrome-profile/Default/DawnGraphiteCache/data_0
+A  .phase15-validation/chrome-profile/Default/DawnGraphiteCache/data_1
+A  .phase15-validation/chrome-profile/Default/DawnGraphiteCache/data_2
+A  .phase15-validation/chrome-profile/Default/DawnGraphiteCache/data_3
+A  .phase15-validation/chrome-profile/Default/DawnGraphiteCache/index
+A  .phase15-validation/chrome-profile/Default/DawnWebGPUCache/data_0
+A  .phase15-validation/chrome-profile/Default/DawnWebGPUCache/data_1
+A  .phase15-validation/chrome-profile/Default/DawnWebGPUCache/data_2
+A  .phase15-validation/chrome-profile/Default/DawnWebGPUCache/data_3
+A  .phase15-validation/chrome-profile/Default/DawnWebGPUCache/index
+A  ".phase15-validation/chrome-profile/Default/Extension Rules/000003.log"
+A  ".phase15-validation/chrome-profile/Default/Extension Rules/CURRENT"
+A  ".phase15-validation/chrome-profile/Default/Extension Rules/LOCK"
+A  ".phase15-validation/chrome-profile/Default/Extension Rules/LOG"
+A  ".phase15-validation/chrome-profile/Default/Extension Rules/MANIFEST-000001"
+A  ".phase15-validation/chrome-profile/Default/Extension Scripts/000003.log"
+A  ".phase15-validation/chrome-profile/Default/Extension Scripts/CURRENT"
+A  ".phase15-validation/chrome-profile/Default/Extension Scripts/LOCK"
+A  ".phase15-validation/chrome-profile/Default/Extension Scripts/LOG"
+A  ".phase15-validation/chrome-profile/Default/Extension Scripts/MANIFEST-000001"
+A  ".phase15-validation/chrome-profile/Default/Extension State/000003.log"
+A  ".phase15-validation/chrome-profile/Default/Extension State/CURRENT"
+A  ".phase15-validation/chrome-profile/Default/Extension State/LOCK"
+A  ".phase15-validation/chrome-profile/Default/Extension State/LOG"
+A  ".phase15-validation/chrome-profile/Default/Extension State/MANIFEST-000001"
+A  .phase15-validation/chrome-profile/Default/Extensions/dpadflhmiohjfhhaehelneimpllfbpcg/0.0.5_0/_metadata/verified_contents.json
+A  .phase15-validation/chrome-profile/Default/Extensions/dpadflhmiohjfhhaehelneimpllfbpcg/0.0.5_0/background.d0591844.js
+A  .phase15-validation/chrome-profile/Default/Extensions/dpadflhmiohjfhhaehelneimpllfbpcg/0.0.5_0/contents.4683de87.js
+A  .phase15-validation/chrome-profile/Default/Extensions/dpadflhmiohjfhhaehelneimpllfbpcg/0.0.5_0/contents.c10c11b1.js
+A  .phase15-validation/chrome-profile/Default/Extensions/dpadflhmiohjfhhaehelneimpllfbpcg/0.0.5_0/icon128.plasmo.b89b7dfa.png
+A  .phase15-validation/chrome-profile/Default/Extensions/dpadflhmiohjfhhaehelneimpllfbpcg/0.0.5_0/icon16.plasmo.00ac8b83.png
+A  .phase15-validation/chrome-profile/Default/Extensions/dpadflhmiohjfhhaehelneimpllfbpcg/0.0.5_0/icon32.plasmo.9ad0c5b6.png
+A  .phase15-validation/chrome-profile/Default/Extensions/dpadflhmiohjfhhaehelneimpllfbpcg/0.0.5_0/icon48.plasmo.cae3a6b3.png
+A  .phase15-validation/chrome-profile/Default/Extensions/dpadflhmiohjfhhaehelneimpllfbpcg/0.0.5_0/icon512.9f01ba5c.png
+A  .phase15-validation/chrome-profile/Default/Extensions/dpadflhmiohjfhhaehelneimpllfbpcg/0.0.5_0/icon64.plasmo.e4b604fc.png
+A  .phase15-validation/chrome-profile/Default/Extensions/dpadflhmiohjfhhaehelneimpllfbpcg/0.0.5_0/manifest.json
+A  .phase15-validation/chrome-profile/Default/Extensions/dpadflhmiohjfhhaehelneimpllfbpcg/0.0.5_0/popup.49fbeb31.js
+A  .phase15-validation/chrome-profile/Default/Extensions/dpadflhmiohjfhhaehelneimpllfbpcg/0.0.5_0/popup.82bbf211.css
+A  .phase15-validation/chrome-profile/Default/Extensions/dpadflhmiohjfhhaehelneimpllfbpcg/0.0.5_0/popup.html
+A  .phase15-validation/chrome-profile/Default/Extensions/dpadflhmiohjfhhaehelneimpllfbpcg/0.0.5_0/tabs/upload.fff2005f.js
+A  .phase15-validation/chrome-profile/Default/Extensions/dpadflhmiohjfhhaehelneimpllfbpcg/0.0.5_0/tabs/upload.html
+A  .phase15-validation/chrome-profile/Default/Favicons
+A  .phase15-validation/chrome-profile/Default/Favicons-journal
+A  .phase15-validation/chrome-profile/Default/GPUCache/data_0
+A  .phase15-validation/chrome-profile/Default/GPUCache/data_1
+A  .phase15-validation/chrome-profile/Default/GPUCache/data_2
+A  .phase15-validation/chrome-profile/Default/GPUCache/data_3
+A  .phase15-validation/chrome-profile/Default/GPUCache/index
+A  .phase15-validation/chrome-profile/Default/History
+A  .phase15-validation/chrome-profile/Default/History-journal
+A  .phase15-validation/chrome-profile/Default/LOCK
+A  .phase15-validation/chrome-profile/Default/LOG
+A  ".phase15-validation/chrome-profile/Default/Local Storage/leveldb/000003.log"
+A  ".phase15-validation/chrome-profile/Default/Local Storage/leveldb/CURRENT"
+A  ".phase15-validation/chrome-profile/Default/Local Storage/leveldb/LOCK"
+A  ".phase15-validation/chrome-profile/Default/Local Storage/leveldb/LOG"
+A  ".phase15-validation/chrome-profile/Default/Local Storage/leveldb/MANIFEST-000001"
+A  ".phase15-validation/chrome-profile/Default/Login Data"
+A  ".phase15-validation/chrome-profile/Default/Login Data For Account"
+A  ".phase15-validation/chrome-profile/Default/Login Data For Account-journal"
+A  ".phase15-validation/chrome-profile/Default/Login Data-journal"
+A  .phase15-validation/chrome-profile/Default/Network/Cookies
+A  .phase15-validation/chrome-profile/Default/Network/Cookies-journal
+A  ".phase15-validation/chrome-profile/Default/Network/Device Bound Sessions"
+A  ".phase15-validation/chrome-profile/Default/Network/Device Bound Sessions-journal"
+A  ".phase15-validation/chrome-profile/Default/Network/Network Persistent State"
+A  .phase15-validation/chrome-profile/Default/Network/NetworkDataMigrated
+A  ".phase15-validation/chrome-profile/Default/Network/Reporting and NEL"
+A  ".phase15-validation/chrome-profile/Default/Network/Reporting and NEL-journal"
+A  ".phase15-validation/chrome-profile/Default/Network/Trust Tokens"
+A  ".phase15-validation/chrome-profile/Default/Network/Trust Tokens-journal"
+A  .phase15-validation/chrome-profile/Default/PersistentOriginTrials/LOCK
+A  .phase15-validation/chrome-profile/Default/PersistentOriginTrials/LOG
+A  .phase15-validation/chrome-profile/Default/Preferences
+A  .phase15-validation/chrome-profile/Default/README
+A  ".phase15-validation/chrome-profile/Default/Safe Browsing Network/NetworkDataMigrated"
+A  ".phase15-validation/chrome-profile/Default/Secure Preferences"
+A  ".phase15-validation/chrome-profile/Default/Segmentation Platform/SegmentInfoDB/LOCK"
+A  ".phase15-validation/chrome-profile/Default/Segmentation Platform/SegmentInfoDB/LOG"
+A  ".phase15-validation/chrome-profile/Default/Segmentation Platform/SignalDB/LOCK"
+A  ".phase15-validation/chrome-profile/Default/Segmentation Platform/SignalDB/LOG"
+A  ".phase15-validation/chrome-profile/Default/Segmentation Platform/SignalStorageConfigDB/LOCK"
+A  ".phase15-validation/chrome-profile/Default/Segmentation Platform/SignalStorageConfigDB/LOG"
+A  .phase15-validation/chrome-profile/Default/ServerCertificate
+A  .phase15-validation/chrome-profile/Default/ServerCertificate-journal
+A  ".phase15-validation/chrome-profile/Default/Service Worker/Database/000003.log"
+A  ".phase15-validation/chrome-profile/Default/Service Worker/Database/CURRENT"
+A  ".phase15-validation/chrome-profile/Default/Service Worker/Database/LOCK"
+A  ".phase15-validation/chrome-profile/Default/Service Worker/Database/LOG"
+A  ".phase15-validation/chrome-profile/Default/Service Worker/Database/MANIFEST-000001"
+A  ".phase15-validation/chrome-profile/Default/Service Worker/ScriptCache/2cc80dabc69f58b6_0"
+A  ".phase15-validation/chrome-profile/Default/Service Worker/ScriptCache/2cc80dabc69f58b6_1"
+A  ".phase15-validation/chrome-profile/Default/Service Worker/ScriptCache/4cb013792b196a35_0"
+A  ".phase15-validation/chrome-profile/Default/Service Worker/ScriptCache/ba23d8ecda68de77_0"
+A  ".phase15-validation/chrome-profile/Default/Service Worker/ScriptCache/ba23d8ecda68de77_1"
+A  ".phase15-validation/chrome-profile/Default/Service Worker/ScriptCache/f1cdccba37924bda_0"
+A  ".phase15-validation/chrome-profile/Default/Service Worker/ScriptCache/index"
+A  ".phase15-validation/chrome-profile/Default/Service Worker/ScriptCache/index-dir/the-real-index"
+A  ".phase15-validation/chrome-profile/Default/Session Storage/000003.log"
+A  ".phase15-validation/chrome-profile/Default/Session Storage/CURRENT"
+A  ".phase15-validation/chrome-profile/Default/Session Storage/LOCK"
+A  ".phase15-validation/chrome-profile/Default/Session Storage/LOG"
+A  ".phase15-validation/chrome-profile/Default/Session Storage/MANIFEST-000001"
+A  .phase15-validation/chrome-profile/Default/Sessions/Session_13442254685984795
+A  .phase15-validation/chrome-profile/Default/Sessions/Tabs_13442254685989788
+A  .phase15-validation/chrome-profile/Default/Sessions_Encrypted/Session_13442254685985703
+A  .phase15-validation/chrome-profile/Default/Sessions_Encrypted/Tabs_13442254685996264
+A  ".phase15-validation/chrome-profile/Default/Shared Dictionary/cache/index"
+A  ".phase15-validation/chrome-profile/Default/Shared Dictionary/cache/index-dir/the-real-index"
+A  ".phase15-validation/chrome-profile/Default/Shared Dictionary/db"
+A  ".phase15-validation/chrome-profile/Default/Shared Dictionary/db-journal"
+A  ".phase15-validation/chrome-profile/Default/Site Characteristics Database/000003.log"
+A  ".phase15-validation/chrome-profile/Default/Site Characteristics Database/CURRENT"
+A  ".phase15-validation/chrome-profile/Default/Site Characteristics Database/LOCK"
+A  ".phase15-validation/chrome-profile/Default/Site Characteristics Database/LOG"
+A  ".phase15-validation/chrome-profile/Default/Site Characteristics Database/MANIFEST-000001"
+A  ".phase15-validation/chrome-profile/Default/Sync Data/LevelDB/000003.log"
+A  ".phase15-validation/chrome-profile/Default/Sync Data/LevelDB/CURRENT"
+A  ".phase15-validation/chrome-profile/Default/Sync Data/LevelDB/LOCK"
+A  ".phase15-validation/chrome-profile/Default/Sync Data/LevelDB/LOG"
+A  ".phase15-validation/chrome-profile/Default/Sync Data/LevelDB/MANIFEST-000001"
+A  ".phase15-validation/chrome-profile/Default/Top Sites"
+A  ".phase15-validation/chrome-profile/Default/Top Sites-journal"
+A  ".phase15-validation/chrome-profile/Default/Web Data"
+A  ".phase15-validation/chrome-profile/Default/Web Data-journal"
+A  .phase15-validation/chrome-profile/Default/WebStorage/QuotaManager
+A  .phase15-validation/chrome-profile/Default/WebStorage/QuotaManager-journal
+A  .phase15-validation/chrome-profile/Default/chrome_cart_db/LOCK
+A  .phase15-validation/chrome-profile/Default/chrome_cart_db/LOG
+A  .phase15-validation/chrome-profile/Default/commerce_subscription_db/LOCK
+A  .phase15-validation/chrome-profile/Default/commerce_subscription_db/LOG
+A  .phase15-validation/chrome-profile/Default/declarative_performance_observer.db
+A  .phase15-validation/chrome-profile/Default/declarative_performance_observer.db-journal
+A  .phase15-validation/chrome-profile/Default/discount_infos_db/LOCK
+A  .phase15-validation/chrome-profile/Default/discount_infos_db/LOG
+A  .phase15-validation/chrome-profile/Default/discounts_db/LOCK
+A  .phase15-validation/chrome-profile/Default/discounts_db/LOG
+A  .phase15-validation/chrome-profile/Default/parcel_tracking_db/LOCK
+A  .phase15-validation/chrome-profile/Default/parcel_tracking_db/LOG
+A  .phase15-validation/chrome-profile/Default/shared_proto_db/000003.log
+A  .phase15-validation/chrome-profile/Default/shared_proto_db/CURRENT
+A  .phase15-validation/chrome-profile/Default/shared_proto_db/LOCK
+A  .phase15-validation/chrome-profile/Default/shared_proto_db/LOG
+A  .phase15-validation/chrome-profile/Default/shared_proto_db/MANIFEST-000001
+A  .phase15-validation/chrome-profile/Default/shared_proto_db/metadata/000003.log
+A  .phase15-validation/chrome-profile/Default/shared_proto_db/metadata/CURRENT
+A  .phase15-validation/chrome-profile/Default/shared_proto_db/metadata/LOCK
+A  .phase15-validation/chrome-profile/Default/shared_proto_db/metadata/LOG
+A  .phase15-validation/chrome-profile/Default/shared_proto_db/metadata/MANIFEST-000001
+A  .phase15-validation/chrome-profile/GPUPersistentCache/DawnGraphiteCache/IJJICRHIKXILGDQE2YZMDJ6ISY4OJJCG/cache.db
+A  .phase15-validation/chrome-profile/GPUPersistentCache/DawnGraphiteCache/IJJICRHIKXILGDQE2YZMDJ6ISY4OJJCG/cache.db-wal
+A  .phase15-validation/chrome-profile/GPUPersistentCache/DawnGraphiteCache/IJJICRHIKXILGDQE2YZMDJ6ISY4OJJCG/cache.journal
+A  .phase15-validation/chrome-profile/GrShaderCache/data_0
+A  .phase15-validation/chrome-profile/GrShaderCache/data_1
+A  .phase15-validation/chrome-profile/GrShaderCache/data_2
+A  .phase15-validation/chrome-profile/GrShaderCache/data_3
+A  .phase15-validation/chrome-profile/GrShaderCache/index
+A  ".phase15-validation/chrome-profile/Last Version"
+A  ".phase15-validation/chrome-profile/Local State"
+A  .phase15-validation/chrome-profile/ShaderCache/data_0
+A  .phase15-validation/chrome-profile/ShaderCache/data_1
+A  .phase15-validation/chrome-profile/ShaderCache/data_2
+A  .phase15-validation/chrome-profile/ShaderCache/data_3
+A  .phase15-validation/chrome-profile/ShaderCache/index
+A  .phase15-validation/chrome-profile/Variations
+A  .phase15-validation/chrome-profile/VariationsSafeSeedV2
+A  .phase15-validation/chrome-profile/VariationsSeedV2
+A  .phase15-validation/chrome-profile/extensions_crx_cache/metadata.json
+A  .phase15-validation/chrome-profile/segmentation_platform/ukm_db
+A  .phase15-validation/edge-profile/Crashpad/metadata
+A  .phase15-validation/edge-profile/Crashpad/settings.dat
+A  .phase15-validation/edge-profile/Crashpad/throttle_store.dat
+A  ".phase15-validation/edge-profile/Default/Affiliation Database"
+A  ".phase15-validation/edge-profile/Default/Affiliation Database-journal"
+A  .phase15-validation/edge-profile/Default/Blueprints/blueprint_presence_index.json
+A  .phase15-validation/edge-profile/Default/BookmarkMergedSurfaceOrdering
+A  .phase15-validation/edge-profile/Default/Bookmarks
+A  .phase15-validation/edge-profile/Default/Cache/Cache_Data/data_0
+A  .phase15-validation/edge-profile/Default/Cache/Cache_Data/data_1
+A  .phase15-validation/edge-profile/Default/Cache/Cache_Data/data_2
+A  .phase15-validation/edge-profile/Default/Cache/Cache_Data/data_3
+A  .phase15-validation/edge-profile/Default/Cache/Cache_Data/f_000001
+A  .phase15-validation/edge-profile/Default/Cache/Cache_Data/f_000002
+A  .phase15-validation/edge-profile/Default/Cache/Cache_Data/f_000003
+A  .phase15-validation/edge-profile/Default/Cache/Cache_Data/f_000004
+A  .phase15-validation/edge-profile/Default/Cache/Cache_Data/index
+A  .phase15-validation/edge-profile/Default/Cache/No_Vary_Search/journal.baj
+A  .phase15-validation/edge-profile/Default/Cache/No_Vary_Search/snapshot.baf
+A  .phase15-validation/edge-profile/Default/ClientCertificates/LOCK
+A  .phase15-validation/edge-profile/Default/ClientCertificates/LOG
+A  ".phase15-validation/edge-profile/Default/Code Cache/js/2268d1719b6868df_0"
+A  ".phase15-validation/edge-profile/Default/Code Cache/js/2a8a6f695a3ff316_0"
+A  ".phase15-validation/edge-profile/Default/Code Cache/js/2cca9bc741a6516d_0"
+A  ".phase15-validation/edge-profile/Default/Code Cache/js/5b2e163d386e2abf_0"
+A  ".phase15-validation/edge-profile/Default/Code Cache/js/5cce1706364839f1_0"
+A  ".phase15-validation/edge-profile/Default/Code Cache/js/5fbb54f36261c413_0"
+A  ".phase15-validation/edge-profile/Default/Code Cache/js/7de0dc67a2b3a69c_0"
+A  ".phase15-validation/edge-profile/Default/Code Cache/js/8020acacb3d13763_0"
+A  ".phase15-validation/edge-profile/Default/Code Cache/js/8bb1867be67136eb_0"
+A  ".phase15-validation/edge-profile/Default/Code Cache/js/945cb8fb56d09a8e_0"
+A  ".phase15-validation/edge-profile/Default/Code Cache/js/a0aa5e9b9977e006_0"
+A  ".phase15-validation/edge-profile/Default/Code Cache/js/b21fb45197b9c728_0"
+A  ".phase15-validation/edge-profile/Default/Code Cache/js/baded5730168391f_0"
+A  ".phase15-validation/edge-profile/Default/Code Cache/js/e94999eac39dfd99_0"
+A  ".phase15-validation/edge-profile/Default/Code Cache/js/e9a142a21b9ad9ef_0"
+A  ".phase15-validation/edge-profile/Default/Code Cache/js/ebce9e52a869b921_0"
+A  ".phase15-validation/edge-profile/Default/Code Cache/js/index"
+A  ".phase15-validation/edge-profile/Default/Code Cache/js/index-dir/the-real-index"
+A  ".phase15-validation/edge-profile/Default/Code Cache/wasm/index"
+A  ".phase15-validation/edge-profile/Default/Code Cache/wasm/index-dir/the-real-index"
+A  .phase15-validation/edge-profile/Default/DawnGraphiteCache/data_0
+A  .phase15-validation/edge-profile/Default/DawnGraphiteCache/data_1
+A  .phase15-validation/edge-profile/Default/DawnGraphiteCache/data_2
+A  .phase15-validation/edge-profile/Default/DawnGraphiteCache/data_3
+A  .phase15-validation/edge-profile/Default/DawnGraphiteCache/index
+A  .phase15-validation/edge-profile/Default/DawnWebGPUCache/data_0
+A  .phase15-validation/edge-profile/Default/DawnWebGPUCache/data_1
+A  .phase15-validation/edge-profile/Default/DawnWebGPUCache/data_2
+A  .phase15-validation/edge-profile/Default/DawnWebGPUCache/data_3
+A  .phase15-validation/edge-profile/Default/DawnWebGPUCache/index
+A  .phase15-validation/edge-profile/Default/DualEngine/SiteList-Consumer.json
+A  .phase15-validation/edge-profile/Default/DualEngine/SiteList-Enterprise.json
+A  .phase15-validation/edge-profile/Default/EdgeHubAppUsage/EdgeHubAppUsageSQLite.db
+A  .phase15-validation/edge-profile/Default/EdgeHubAppUsage/EdgeHubAppUsageSQLite.db-journal
+A  .phase15-validation/edge-profile/Default/EdgePushStorageWithConnectTokenAndKey/LOCK
+A  .phase15-validation/edge-profile/Default/EdgePushStorageWithConnectTokenAndKey/LOG
+A  .phase15-validation/edge-profile/Default/EncryptedBookmarks2
+A  ".phase15-validation/edge-profile/Default/Extension Rules/000003.log"
+A  ".phase15-validation/edge-profile/Default/Extension Rules/CURRENT"
+A  ".phase15-validation/edge-profile/Default/Extension Rules/LOCK"
+A  ".phase15-validation/edge-profile/Default/Extension Rules/LOG"
+A  ".phase15-validation/edge-profile/Default/Extension Rules/MANIFEST-000001"
+A  ".phase15-validation/edge-profile/Default/Extension Scripts/000003.log"
+A  ".phase15-validation/edge-profile/Default/Extension Scripts/CURRENT"
+A  ".phase15-validation/edge-profile/Default/Extension Scripts/LOCK"
+A  ".phase15-validation/edge-profile/Default/Extension Scripts/LOG"
+A  ".phase15-validation/edge-profile/Default/Extension Scripts/MANIFEST-000001"
+A  ".phase15-validation/edge-profile/Default/Extension State/000003.log"
+A  ".phase15-validation/edge-profile/Default/Extension State/CURRENT"
+A  ".phase15-validation/edge-profile/Default/Extension State/LOCK"
+A  ".phase15-validation/edge-profile/Default/Extension State/LOG"
+A  ".phase15-validation/edge-profile/Default/Extension State/MANIFEST-000001"
+A  .phase15-validation/edge-profile/Default/Extensions/dpadflhmiohjfhhaehelneimpllfbpcg/0.0.5_0/_metadata/verified_contents.json
+A  .phase15-validation/edge-profile/Default/Extensions/dpadflhmiohjfhhaehelneimpllfbpcg/0.0.5_0/background.d0591844.js
+A  .phase15-validation/edge-profile/Default/Extensions/dpadflhmiohjfhhaehelneimpllfbpcg/0.0.5_0/contents.4683de87.js
+A  .phase15-validation/edge-profile/Default/Extensions/dpadflhmiohjfhhaehelneimpllfbpcg/0.0.5_0/contents.c10c11b1.js
+A  .phase15-validation/edge-profile/Default/Extensions/dpadflhmiohjfhhaehelneimpllfbpcg/0.0.5_0/icon128.plasmo.b89b7dfa.png
+A  .phase15-validation/edge-profile/Default/Extensions/dpadflhmiohjfhhaehelneimpllfbpcg/0.0.5_0/icon16.plasmo.00ac8b83.png
+A  .phase15-validation/edge-profile/Default/Extensions/dpadflhmiohjfhhaehelneimpllfbpcg/0.0.5_0/icon32.plasmo.9ad0c5b6.png
+A  .phase15-validation/edge-profile/Default/Extensions/dpadflhmiohjfhhaehelneimpllfbpcg/0.0.5_0/icon48.plasmo.cae3a6b3.png
+A  .phase15-validation/edge-profile/Default/Extensions/dpadflhmiohjfhhaehelneimpllfbpcg/0.0.5_0/icon512.9f01ba5c.png
+A  .phase15-validation/edge-profile/Default/Extensions/dpadflhmiohjfhhaehelneimpllfbpcg/0.0.5_0/icon64.plasmo.e4b604fc.png
+A  .phase15-validation/edge-profile/Default/Extensions/dpadflhmiohjfhhaehelneimpllfbpcg/0.0.5_0/manifest.json
+A  .phase15-validation/edge-profile/Default/Extensions/dpadflhmiohjfhhaehelneimpllfbpcg/0.0.5_0/popup.49fbeb31.js
+A  .phase15-validation/edge-profile/Default/Extensions/dpadflhmiohjfhhaehelneimpllfbpcg/0.0.5_0/popup.82bbf211.css
+A  .phase15-validation/edge-profile/Default/Extensions/dpadflhmiohjfhhaehelneimpllfbpcg/0.0.5_0/popup.html
+A  .phase15-validation/edge-profile/Default/Extensions/dpadflhmiohjfhhaehelneimpllfbpcg/0.0.5_0/tabs/upload.fff2005f.js
+A  .phase15-validation/edge-profile/Default/Extensions/dpadflhmiohjfhhaehelneimpllfbpcg/0.0.5_0/tabs/upload.html
+A  .phase15-validation/edge-profile/Default/Favicons
+A  .phase15-validation/edge-profile/Default/Favicons-journal
+A  .phase15-validation/edge-profile/Default/GPUCache/data_0
+A  .phase15-validation/edge-profile/Default/GPUCache/data_1
+A  .phase15-validation/edge-profile/Default/GPUCache/data_2
+A  .phase15-validation/edge-profile/Default/GPUCache/data_3
+A  .phase15-validation/edge-profile/Default/GPUCache/index
+A  .phase15-validation/edge-profile/Default/History
+A  .phase15-validation/edge-profile/Default/History-journal
+A  ".phase15-validation/edge-profile/Default/HubApps Icons"
+A  ".phase15-validation/edge-profile/Default/HubApps Icons-journal"
+A  .phase15-validation/edge-profile/Default/LOCK
+A  .phase15-validation/edge-profile/Default/LOG
+A  ".phase15-validation/edge-profile/Default/Local Extension Settings/jdiccldimpdaibmpdkjnbmckianbfold/000003.log"
+A  ".phase15-validation/edge-profile/Default/Local Extension Settings/jdiccldimpdaibmpdkjnbmckianbfold/CURRENT"
+A  ".phase15-validation/edge-profile/Default/Local Extension Settings/jdiccldimpdaibmpdkjnbmckianbfold/LOCK"
+A  ".phase15-validation/edge-profile/Default/Local Extension Settings/jdiccldimpdaibmpdkjnbmckianbfold/LOG"
+A  ".phase15-validation/edge-profile/Default/Local Extension Settings/jdiccldimpdaibmpdkjnbmckianbfold/MANIFEST-000001"
+A  ".phase15-validation/edge-profile/Default/Local Storage/leveldb/000003.log"
+A  ".phase15-validation/edge-profile/Default/Local Storage/leveldb/CURRENT"
+A  ".phase15-validation/edge-profile/Default/Local Storage/leveldb/LOCK"
+A  ".phase15-validation/edge-profile/Default/Local Storage/leveldb/LOG"
+A  ".phase15-validation/edge-profile/Default/Local Storage/leveldb/MANIFEST-000001"
+A  ".phase15-validation/edge-profile/Default/Login Data"
+A  ".phase15-validation/edge-profile/Default/Login Data For Account"
+A  ".phase15-validation/edge-profile/Default/Login Data For Account-journal"
+A  ".phase15-validation/edge-profile/Default/Login Data-journal"
+A  .phase15-validation/edge-profile/Default/Network/Cookies
+A  .phase15-validation/edge-profile/Default/Network/Cookies-journal
+A  ".phase15-validation/edge-profile/Default/Network/Device Bound Sessions"
+A  ".phase15-validation/edge-profile/Default/Network/Device Bound Sessions-journal"
+A  ".phase15-validation/edge-profile/Default/Network/Network Persistent State"
+A  .phase15-validation/edge-profile/Default/Network/NetworkDataMigrated
+A  ".phase15-validation/edge-profile/Default/Network/Reporting and NEL"
+A  ".phase15-validation/edge-profile/Default/Network/Reporting and NEL-journal"
+A  ".phase15-validation/edge-profile/Default/Network/SCT Auditing Pending Reports"
+A  ".phase15-validation/edge-profile/Default/Network/Sdch Dictionaries"
+A  ".phase15-validation/edge-profile/Default/Network/Trust Tokens"
+A  ".phase15-validation/edge-profile/Default/Network/Trust Tokens-journal"
+A  .phase15-validation/edge-profile/Default/Nurturing/campaign_history
+A  .phase15-validation/edge-profile/Default/Nurturing/campaign_history-journal
+A  .phase15-validation/edge-profile/Default/PersistentOriginTrials/LOCK
+A  .phase15-validation/edge-profile/Default/PersistentOriginTrials/LOG
+A  .phase15-validation/edge-profile/Default/Preferences
+A  .phase15-validation/edge-profile/Default/Preferences.bak
+A  .phase15-validation/edge-profile/Default/README
+A  ".phase15-validation/edge-profile/Default/Secure Preferences"
+A  ".phase15-validation/edge-profile/Default/Secure Preferences.bak"
+A  .phase15-validation/edge-profile/Default/ServerCertificate
+A  .phase15-validation/edge-profile/Default/ServerCertificate-journal
+A  ".phase15-validation/edge-profile/Default/Service Worker/Database/000003.log"
+A  ".phase15-validation/edge-profile/Default/Service Worker/Database/CURRENT"
+A  ".phase15-validation/edge-profile/Default/Service Worker/Database/LOCK"
+A  ".phase15-validation/edge-profile/Default/Service Worker/Database/LOG"
+A  ".phase15-validation/edge-profile/Default/Service Worker/Database/MANIFEST-000001"
+A  ".phase15-validation/edge-profile/Default/Service Worker/ScriptCache/2cc80dabc69f58b6_0"
+A  ".phase15-validation/edge-profile/Default/Service Worker/ScriptCache/2cc80dabc69f58b6_1"
+A  ".phase15-validation/edge-profile/Default/Service Worker/ScriptCache/4cb013792b196a35_0"
+A  ".phase15-validation/edge-profile/Default/Service Worker/ScriptCache/f1cdccba37924bda_0"
+A  ".phase15-validation/edge-profile/Default/Service Worker/ScriptCache/index"
+A  ".phase15-validation/edge-profile/Default/Service Worker/ScriptCache/index-dir/the-real-index"
+A  ".phase15-validation/edge-profile/Default/Session Storage/000003.log"
+A  ".phase15-validation/edge-profile/Default/Session Storage/CURRENT"
+A  ".phase15-validation/edge-profile/Default/Session Storage/LOCK"
+A  ".phase15-validation/edge-profile/Default/Session Storage/LOG"
+A  ".phase15-validation/edge-profile/Default/Session Storage/MANIFEST-000001"
+A  .phase15-validation/edge-profile/Default/Sessions/Session_13442254580313160
+A  .phase15-validation/edge-profile/Default/Sessions/Tabs_13442254580376992
+A  .phase15-validation/edge-profile/Default/Sessions_Encrypted/Session_13442254580313725
+A  .phase15-validation/edge-profile/Default/Sessions_Encrypted/Tabs_13442254580377510
+A  ".phase15-validation/edge-profile/Default/Shared Dictionary/cache/index"
+A  ".phase15-validation/edge-profile/Default/Shared Dictionary/cache/index-dir/the-real-index"
+A  ".phase15-validation/edge-profile/Default/Shared Dictionary/db"
+A  ".phase15-validation/edge-profile/Default/Shared Dictionary/db-journal"
+A  ".phase15-validation/edge-profile/Default/Site Characteristics Database/000003.log"
+A  ".phase15-validation/edge-profile/Default/Site Characteristics Database/CURRENT"
+A  ".phase15-validation/edge-profile/Default/Site Characteristics Database/LOCK"
+A  ".phase15-validation/edge-profile/Default/Site Characteristics Database/LOG"
+A  ".phase15-validation/edge-profile/Default/Site Characteristics Database/MANIFEST-000001"
+A  ".phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/Code Cache/js/6f3a0dc5e6916f1e_0"
+A  ".phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/Code Cache/js/index"
+A  ".phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/Code Cache/js/index-dir/the-real-index"
+A  ".phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/Code Cache/wasm/index"
+A  ".phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/Code Cache/wasm/index-dir/the-real-index"
+A  .phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/DawnGraphiteCache/data_0
+A  .phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/DawnGraphiteCache/data_1
+A  .phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/DawnGraphiteCache/data_2
+A  .phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/DawnGraphiteCache/data_3
+A  .phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/DawnGraphiteCache/index
+A  .phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/DawnWebGPUCache/data_0
+A  .phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/DawnWebGPUCache/data_1
+A  .phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/DawnWebGPUCache/data_2
+A  .phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/DawnWebGPUCache/data_3
+A  .phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/DawnWebGPUCache/index
+A  .phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/GPUCache/data_0
+A  .phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/GPUCache/data_1
+A  .phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/GPUCache/data_2
+A  .phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/GPUCache/data_3
+A  .phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/GPUCache/index
+A  ".phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/Local Storage/leveldb/000003.log"
+A  ".phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/Local Storage/leveldb/CURRENT"
+A  ".phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/Local Storage/leveldb/LOCK"
+A  ".phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/Local Storage/leveldb/LOG"
+A  ".phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/Local Storage/leveldb/MANIFEST-000001"
+A  ".phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/Network/Device Bound Sessions"
+A  ".phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/Network/Device Bound Sessions-journal"
+A  ".phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/Network/Network Persistent State"
+A  .phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/Network/NetworkDataMigrated
+A  ".phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/Network/Reporting and NEL"
+A  ".phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/Network/Reporting and NEL-journal"
+A  ".phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/Network/SCT Auditing Pending Reports"
+A  ".phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/Network/Trust Tokens"
+A  ".phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/Network/Trust Tokens-journal"
+A  ".phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/Session Storage/000003.log"
+A  ".phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/Session Storage/CURRENT"
+A  ".phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/Session Storage/LOCK"
+A  ".phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/Session Storage/LOG"
+A  ".phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/Session Storage/MANIFEST-000001"
+A  ".phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/Shared Dictionary/cache/index"
+A  ".phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/Shared Dictionary/cache/index-dir/the-real-index"
+A  ".phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/Shared Dictionary/db"
+A  ".phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/Shared Dictionary/db-journal"
+A  .phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/declarative_performance_observer.db
+A  .phase15-validation/edge-profile/Default/Storage/ext/ihmafllikibpmigkcoadcmckbfhibefp/def/declarative_performance_observer.db-journal
+A  ".phase15-validation/edge-profile/Default/Sync Data/LevelDB/000003.log"
+A  ".phase15-validation/edge-profile/Default/Sync Data/LevelDB/CURRENT"
+A  ".phase15-validation/edge-profile/Default/Sync Data/LevelDB/LOCK"
+A  ".phase15-validation/edge-profile/Default/Sync Data/LevelDB/LOG"
+A  ".phase15-validation/edge-profile/Default/Sync Data/LevelDB/MANIFEST-000001"
+A  ".phase15-validation/edge-profile/Default/Top Sites"
+A  ".phase15-validation/edge-profile/Default/Top Sites-journal"
+A  ".phase15-validation/edge-profile/Default/Vpn Tokens"
+A  ".phase15-validation/edge-profile/Default/Vpn Tokens-journal"
+A  ".phase15-validation/edge-profile/Default/Web Data"
+A  ".phase15-validation/edge-profile/Default/Web Data-journal"
+A  .phase15-validation/edge-profile/Default/WebStorage/QuotaManager
+A  .phase15-validation/edge-profile/Default/WebStorage/QuotaManager-journal
+A  .phase15-validation/edge-profile/Default/arbitration_service_config.json
+A  .phase15-validation/edge-profile/Default/commerce_subscription_db/LOCK
+A  .phase15-validation/edge-profile/Default/commerce_subscription_db/LOG
+A  .phase15-validation/edge-profile/Default/declarative_performance_observer.db
+A  .phase15-validation/edge-profile/Default/declarative_performance_observer.db-journal
+A  .phase15-validation/edge-profile/Default/discount_infos_db/LOCK
+A  .phase15-validation/edge-profile/Default/discount_infos_db/LOG
+A  .phase15-validation/edge-profile/Default/discounts_db/LOCK
+A  .phase15-validation/edge-profile/Default/discounts_db/LOG
+A  .phase15-validation/edge-profile/Default/load_statistics.db
+A  .phase15-validation/edge-profile/Default/parcel_tracking_db/LOCK
+A  .phase15-validation/edge-profile/Default/parcel_tracking_db/LOG
+A  .phase15-validation/edge-profile/Default/shared_proto_db/000003.log
+A  .phase15-validation/edge-profile/Default/shared_proto_db/CURRENT
+A  .phase15-validation/edge-profile/Default/shared_proto_db/LOCK
+A  .phase15-validation/edge-profile/Default/shared_proto_db/LOG
+A  .phase15-validation/edge-profile/Default/shared_proto_db/MANIFEST-000001
+A  .phase15-validation/edge-profile/Default/shared_proto_db/metadata/000003.log
+A  .phase15-validation/edge-profile/Default/shared_proto_db/metadata/CURRENT
+A  .phase15-validation/edge-profile/Default/shared_proto_db/metadata/LOCK
+A  .phase15-validation/edge-profile/Default/shared_proto_db/metadata/LOG
+A  .phase15-validation/edge-profile/Default/shared_proto_db/metadata/MANIFEST-000001
+A  .phase15-validation/edge-profile/FirstLaunchAfterInstallation
+A  .phase15-validation/edge-profile/GPUPersistentCache/DawnGraphiteCache/FWRW36ZWUUUSAKFT4XQPY3PWAI67DWFK/cache.db
+A  .phase15-validation/edge-profile/GPUPersistentCache/DawnGraphiteCache/FWRW36ZWUUUSAKFT4XQPY3PWAI67DWFK/cache.db-wal
+A  .phase15-validation/edge-profile/GPUPersistentCache/DawnGraphiteCache/FWRW36ZWUUUSAKFT4XQPY3PWAI67DWFK/cache.journal
+A  .phase15-validation/edge-profile/GrShaderCache/data_0
+A  .phase15-validation/edge-profile/GrShaderCache/data_1
+A  .phase15-validation/edge-profile/GrShaderCache/data_2
+A  .phase15-validation/edge-profile/GrShaderCache/data_3
+A  .phase15-validation/edge-profile/GrShaderCache/index
+A  ".phase15-validation/edge-profile/Last Version"
+A  ".phase15-validation/edge-profile/Local State"
+A  .phase15-validation/edge-profile/Nurturing/campaign_history
+A  .phase15-validation/edge-profile/Nurturing/campaign_history-journal
+A  .phase15-validation/edge-profile/ShaderCache/data_0
+A  .phase15-validation/edge-profile/ShaderCache/data_1
+A  .phase15-validation/edge-profile/ShaderCache/data_2
+A  .phase15-validation/edge-profile/ShaderCache/data_3
+A  .phase15-validation/edge-profile/ShaderCache/index
+A  .phase15-validation/edge-profile/SmartScreen/RemoteData/customSettings
+A  .phase15-validation/edge-profile/SmartScreen/RemoteData/customSettings_F95BA787499AB4FA9EFFF472CE383A14
+A  .phase15-validation/edge-profile/SmartScreen/RemoteData/edgeSettings
+A  .phase15-validation/edge-profile/SmartScreen/RemoteData/edgeSettings_2.0-0
+A  .phase15-validation/edge-profile/Variations
+A  .phase15-validation/edge-profile/VariationsRuntimeSeedV2
+A  .phase15-validation/edge-profile/VariationsSafeSeedV2
+A  .phase15-validation/edge-profile/VariationsSeedV2
+A  .phase15-validation/edge-profile/extensions_crx_cache/metadata.json
+A  .phase15-validation/overview-debug.png
+A  .phase15-validation/overview-desktop.png
+AM .phase15-validation/screenshots/copilot-desktop.png
+AM .phase15-validation/screenshots/data-quality-desktop.png
+AM .phase15-validation/screenshots/digital-twin-desktop.png
+AM .phase15-validation/screenshots/forecasting-desktop.png
+AM .phase15-validation/screenshots/optimisation-desktop.png
+AM .phase15-validation/screenshots/overview-desktop.png
+AM .phase15-validation/screenshots/overview-mobile.png
+AM .phase15-validation/screenshots/steamguard-desktop.png
+AM .phase15-validation/screenshots/thermosync-desktop.png
+A  .phase16-validation/api.stderr.log
+A  .phase16-validation/api.stdout.log
+A  .phase16-validation/memory-api.err.log
+A  .phase16-validation/memory-api.out.log
+A  .phase16-validation/vite.stderr.log
+A  .phase16-validation/vite.stdout.log
+AM API_DOCUMENTATION.md
+AM APPLICATION_STARTUP_GUIDE.md
+AM DATABASE_SETUP.md
+A  DATASET_AND_PROVENANCE_REPORT.md
+A  DEMONSTRATION_GUIDE.md
+AM ENVIRONMENT_SETUP.md
+A  FINAL_VALIDATION_REPORT.md
+A  ISSUES_FIXED.md
+AM KNOWN_LIMITATIONS.md
+A  MODEL_AND_ALGORITHM_REPORT.md
+A  PROJECT_STABILITY_AUDIT.md
+AM README.md
+A  REMAINING_ISSUES.md
+AM SYSTEM_ARCHITECTURE.md
+A  SYSTEM_INTEGRATION_TEST_REPORT.md
+AM backend/Dockerfile
+AM backend/alembic.ini
+AM backend/alembic/env.py
+AM backend/alembic/versions/0001_initial.py
+A  backend/app/api/__init__.py
+AM backend/app/api/data_integration.py
+AM backend/app/api/model_development.py
+AM backend/app/api/phase9.py
+A  backend/app/core/__init__.py
+AM backend/app/core/config.py
+A  backend/app/core/logging.py
+A  backend/app/db/__init__.py
+AM backend/app/db/session.py
+AM backend/app/main.py
+A  backend/app/models/__init__.py
+A  backend/app/models/entities.py
+A  backend/app/modules/__init__.py
+A  backend/app/modules/copilot/__init__.py
+AM backend/app/modules/copilot/service.py
+A  backend/app/modules/data_integration/__init__.py
+AM backend/app/modules/data_integration/service.py
+A  backend/app/modules/digital_twin/__init__.py
+AM backend/app/modules/digital_twin/router.py
+A  backend/app/modules/digital_twin/simulator.py
+A  backend/app/modules/forecasting/__init__.py
+A  backend/app/modules/forecasting/engine.py
+A  backend/app/modules/forecasting/pipeline.py
+A  backend/app/modules/model_development/__init__.py
+AM backend/app/modules/model_development/pipeline.py
+A  backend/app/modules/optimisation/__init__.py
+A  backend/app/modules/optimisation/engine.py
+A  backend/app/modules/optimisation/pipeline.py
+A  backend/app/modules/optimisation/service.py
+A  backend/app/modules/steamguard/__init__.py
+A  backend/app/modules/steamguard/classification.py
+AM backend/app/modules/steamguard/detectors.py
+A  backend/app/modules/steamguard/mass_balance.py
+AM backend/app/modules/steamguard/pipeline.py
+A  backend/app/modules/thermosync/__init__.py
+A  backend/app/modules/thermosync/engine.py
+A  backend/app/modules/thermosync/pipeline.py
+A  backend/app/schemas/__init__.py
+A  backend/requirements.txt
+A  data/processed/forecasting/baseline_comparisons.json
+A  data/processed/forecasting/data_suitability_assessment.json
+A  data/processed/forecasting/evaluation_report.json
+A  data/processed/forecasting/feature_importance.json
+A  data/processed/forecasting/forecast_predictions.json
+A  data/processed/forecasting/model_metadata.json
+A  data/processed/forecasting/provenance.json
+A  data/processed/optimisation/allocation_schedules.json
+A  data/processed/optimisation/assumptions_and_provenance.json
+A  data/processed/optimisation/baseline_comparison.json
+A  data/processed/optimisation/constraint_validation.json
+A  data/processed/optimisation/objective_breakdown.json
+A  data/processed/optimisation/optimisation_results.json
+A  data/processed/optimisation/scenario_comparisons.json
+A  data/processed/optimisation/solver_status.json
+A  data/processed/phase10/demonstration_scenarios.json
+A  data/processed/phase10/validation_summary.json
+AM data/processed/phase14/lbnl_simulated_fault_classifier/evaluation.json
+AM data/processed/phase14/lbnl_simulated_fault_classifier/metadata.json
+A  data/processed/phase14/lbnl_simulated_fault_classifier/model.joblib
+AM data/processed/phase14/lbnl_simulated_fault_detection/evaluation.json
+AM data/processed/phase14/lbnl_simulated_fault_detection/metadata.json
+A  data/processed/phase14/lbnl_simulated_fault_detection/model.joblib
+AM data/processed/phase14/model_capability_matrix.json
+AM data/processed/phase14/model_readiness_and_results.json
+AM data/processed/phase14/openml_steam_output_flow_1step/evaluation.json
+AM data/processed/phase14/openml_steam_output_flow_1step/metadata.json
+A  data/processed/phase14/openml_steam_output_flow_1step/model.joblib
+A  data/processed/phase14/openml_steam_output_flow_1step/test_predictions.json
+AM data/processed/phase14/uci_electricity_usage_1step/evaluation.json
+AM data/processed/phase14/uci_electricity_usage_1step/metadata.json
+A  data/processed/phase14/uci_electricity_usage_1step/model.joblib
+A  data/processed/phase14/uci_electricity_usage_1step/test_predictions.json
+A  data/processed/scidata_boiler/feature_dictionary.json
+A  data/processed/scidata_boiler/validation_summary.json
+A  data/processed/scidata_boiler/xinan_completed_data_preprocessed.csv.gz
+A  data/processed/scidata_boiler/xinan_completed_data_preprocessed.report.json
+A  data/processed/scidata_boiler/xinan_uncompleted_data_preprocessed.csv.gz
+A  data/processed/scidata_boiler/xinan_uncompleted_data_preprocessed.report.json
+A  data/processed/steamguard/completed_anomalies.jsonl
+A  data/processed/steamguard/completed_detection_summary.json
+A  data/processed/steamguard/completed_sensor_faults.jsonl
+A  data/processed/steamguard/evaluation_report.json
+A  data/processed/steamguard/fault_classification_report.json
+A  data/processed/steamguard/feature_model_metadata.json
+A  data/processed/steamguard/mass_balance_assessment.json
+A  data/processed/steamguard/provenance.json
+A  data/processed/steamguard/uncompleted_anomalies.jsonl
+A  data/processed/steamguard/uncompleted_detection_summary.json
+A  data/processed/steamguard/uncompleted_sensor_faults.jsonl
+A  data/processed/thermosync/assumptions_and_provenance.json
+A  data/processed/thermosync/compatibility_matrix.json
+A  data/processed/thermosync/heat_load_inventory.json
+A  data/processed/thermosync/heat_source_inventory.json
+A  data/processed/thermosync/recovery_potential_report.json
+A  data/processed/thermosync/scenario_comparison.json
+A  data/processed/zenodo_ies/feature_dictionary.json
+A  data/processed/zenodo_ies/steam_G_preprocessed.csv.gz
+A  data/processed/zenodo_ies/steam_G_preprocessed.report.json
+A  data/processed/zenodo_ies/steam_P_preprocessed.csv.gz
+A  data/processed/zenodo_ies/steam_P_preprocessed.report.json
+A  data/processed/zenodo_ies/validation_summary.json
+A  data/raw/boiler_2025/DATASET_INFO.md
+A  data/raw/boiler_2025/manual_import_manifest.json
+A  data/raw/hotmaps/DATASET_INFO.md
+A  data/raw/hotmaps/industrial_benchmarks/DATASET_INFO.md
+A  data/raw/hotmaps/industrial_benchmarks/documentation/README.md
+A  data/raw/hotmaps/industrial_benchmarks/documentation/datapackage.json
+A  data/raw/hotmaps/industrial_database/DATASET_INFO.md
+A  "data/raw/hotmaps/industrial_database/documentation/CityWatts-DataDescriptor_v1 - industrial_sites_Industrial_Database.docx"
+A  data/raw/hotmaps/industrial_database/documentation/README.md
+A  data/raw/hotmaps/industrial_database/documentation/datapackage.json
+A  data/raw/hotmaps/load_profiles/paper/DATASET_INFO.md
+A  data/raw/hotmaps/load_profiles/paper/documentation/README.md
+A  data/raw/hotmaps/load_profiles/paper/documentation/datapackage.json
+A  data/raw/hotmaps/steam_generation/DATASET_INFO.md
+A  data/raw/hotmaps/steam_generation/data/.gitkeep
+A  data/raw/hotmaps/steam_generation/documentation/README.md
+A  data/raw/hotmaps/steam_generation/documentation/datapackage.json
+A  data/raw/lbl_boiler/DATASET_INFO.md
+A  data/raw/lbl_boiler/documentation/LBNL_FDD_Data_Sets_Boiler_Plant.pdf
+A  data/raw/lbl_boiler/semantic_model/LBNL_FDD_Data_Sets_Boiler_Plant_ttl/LBNL_FDD_Data_Sets_Boiler_Plant_ttl.ttl
+A  data/raw/openml_boiler/DATASET_INFO.md
+A  data/raw/openml_boiler/extracted/41170-master/41170-master/.gitattributes
+A  data/raw/openml_boiler/extracted/41170-master/41170-master/LICENSE
+A  data/raw/openml_boiler/extracted/41170-master/41170-master/README.md
+A  data/raw/openml_boiler/extracted/41170-master/41170-master/dataset/features.json
+A  data/raw/openml_boiler/extracted/41170-master/41170-master/dataset/metadata.json
+A  data/raw/openml_boiler/extracted/41170-master/41170-master/dataset/qualities.json
+A  data/raw/slide/DATASET_INFO.md
+A  data/raw/slide/extracted/DXC_SLIDe-main/.gitattributes
+A  data/raw/slide/extracted/DXC_SLIDe-main/.gitignore
+A  data/raw/slide/extracted/DXC_SLIDe-main/DiagnosisSystemClass.py
+A  data/raw/slide/extracted/DXC_SLIDe-main/Dockerfile
+A  data/raw/slide/extracted/DXC_SLIDe-main/ExampleDiagnosisSystem.py
+A  data/raw/slide/extracted/DXC_SLIDe-main/ExampleDiagnosisSystemNN.py
+A  data/raw/slide/extracted/DXC_SLIDe-main/README.md
+A  data/raw/slide/extracted/DXC_SLIDe-main/requirements.txt
+A  data/raw/slide/extracted/DXC_SLIDe-main/run_diagnoser.py
+A  data/raw/uci_steel/DATASET_INFO.md
+A  data/raw/zenodo_ies/DATASET_INFO.md
+A  data/raw/zenodo_ies/manual_import_manifest.json
+AM datasets/README.md
+A  datasets/audits/compatibility_matrix.json
+A  datasets/audits/dataset_inventory.json
+A  datasets/audits/feature_capability_matrix.json
+A  datasets/audits/hotmaps.json
+A  datasets/audits/lbnl_boiler.json
+A  datasets/audits/openml_41170.json
+A  datasets/audits/scidata_boiler.json
+A  datasets/audits/slide.json
+A  datasets/audits/uci_steel.json
+A  datasets/audits/zenodo_ies.json
+A  datasets/docs/DATASET_AUDIT_REPORT.md
+A  datasets/docs/DATASET_INVENTORY.md
+A  datasets/docs/DATASET_ORGANISATION_REPORT.md
+A  datasets/docs/DATASET_USAGE_MAPPING.md
+A  datasets/docs/PHASE11_PATH_COMPATIBILITY_REPORT.md
+A  datasets/docs/PHASE12_ENVIRONMENT_AND_PIPELINE_REPORT.md
+A  datasets/docs/PHASE13_REAL_DATA_INTEGRATION_REPORT.md
+A  datasets/docs/PHASE14_MODEL_DEVELOPMENT_REPORT.md
+A  datasets/docs/PHASE15_1_VALIDATION_COMPLETION_REPORT.md
+AM datasets/docs/PHASE15_2_FINAL_VALIDATION_REPORT.md
+A  datasets/docs/PHASE15_DASHBOARD_FUNCTIONAL_INTEGRATION_REPORT.md
+A  datasets/docs/PHASE16_PERFORMANCE_BASELINE_REPORT.md
+A  datasets/docs/PHASE16_PERFORMANCE_OPTIMISATION_REPORT.md
+A  datasets/docs/acquisition_status.md
+A  datasets/docs/data_dictionary.md
+AM datasets/docs/forecasting_phase7.md
+AM datasets/docs/optimisation_phase8.md
+AM datasets/docs/phase9_integration.md
+A  datasets/docs/preprocessing_phase4.md
+A  datasets/docs/steamguard_phase5.md
+A  datasets/docs/thermosync_phase6.md
+A  datasets/mappings/canonical_real_fields.json
+A  datasets/mappings/lbnl_boiler.json
+A  datasets/mappings/mapping_report.json
+A  datasets/mappings/scidata_boiler.json
+A  datasets/mappings/variable_mappings.json
+A  datasets/mappings/zenodo_ies.json
+A  datasets/raw/hotmaps/provenance.json
+A  datasets/raw/lbnl_boiler/provenance.json
+A  datasets/raw/openml_41170/provenance.json
+A  datasets/raw/scidata_boiler/provenance.json
+A  datasets/raw/slide/provenance.json
+A  datasets/raw/uci_steel/provenance.json
+A  datasets/raw/zenodo_ies/provenance.json
+A  datasets/registry/datasets.json
+A  datasets/scripts/__init__.py
+AM datasets/scripts/audit.py
+A  datasets/scripts/download.py
+A  datasets/scripts/generate_twin_scenarios.py
+A  datasets/scripts/import_manual.py
+A  datasets/scripts/input_paths.py
+A  datasets/scripts/normalize.py
+A  datasets/scripts/phase10_validate.py
+A  datasets/scripts/preprocess.py
+A  datasets/scripts/reports.py
+A  datasets/synthetic/digital_twin_scenarios.jsonl
+AM docker-compose.yml
+AM frontend/.dockerignore
+AM frontend/Dockerfile
+A  frontend/index.html
+AM frontend/package-lock.json
+AM frontend/package.json
+AM frontend/src/App.tsx
+A  frontend/src/api.d.ts
+A  frontend/src/api.js
+AM frontend/src/charts.tsx
+A  frontend/src/flow.css
+A  frontend/src/main.tsx
+AM frontend/src/style.css
+A  frontend/tests/api.test.mjs
+AM frontend/tests/dashboard.e2e.mjs
+A  frontend/tsconfig.app.json
+A  frontend/tsconfig.json
+A  frontend/tsconfig.node.json
+A  frontend/visual-baselines/phase15_2/README.md
+A  frontend/visual-baselines/phase15_2/baseline_manifest.json
+A  frontend/visual-baselines/phase15_2/copilot-desktop.png
+A  frontend/visual-baselines/phase15_2/data-quality-desktop.png
+A  frontend/visual-baselines/phase15_2/digital-twin-desktop.png
+A  frontend/visual-baselines/phase15_2/forecasting-desktop.png
+A  frontend/visual-baselines/phase15_2/mobile-overview.png
+A  frontend/visual-baselines/phase15_2/optimisation-desktop.png
+A  frontend/visual-baselines/phase15_2/overview-desktop.png
+A  frontend/visual-baselines/phase15_2/steamguard-desktop.png
+A  frontend/visual-baselines/phase15_2/thermosync-desktop.png
+A  frontend/vite.config.ts
+AM requirements.txt
+AM tests/test_api_phase9.py
+AM tests/test_data_integration.py
+A  tests/test_data_integration_api.py
+A  tests/test_forecasting.py
+A  tests/test_model_development.py
+AM tests/test_model_development_api.py
+A  tests/test_optimisation.py
+A  tests/test_phase10.py
+A  tests/test_pipeline_input_paths.py
+A  tests/test_preprocessing.py
+A  tests/test_stability_configuration.py
+A  tests/test_steamguard.py
+A  tests/test_thermosync.py
+?? .phase15-validation/screenshots/performance-desktop.png
+?? .phase15-validation/screenshots/performance-mobile.png
+?? .phase16_1-validation/
+?? DEPLOYMENT_GUIDE.md
+?? PHASE13_REPOSITORY_AUDIT.txt
+?? backend/app/api/performance.py
+?? backend/app/modules/digital_twin/measured_telemetry.py
+?? backend/app/modules/forecasting/plant_demand.py
+?? backend/app/modules/ml_architecture/
+?? backend/app/modules/optimisation/measured.py
+?? backend/app/modules/performance/
+?? backend/app/modules/thermosync/measured.py
+?? data/processed/phase14/lbnl_xgboost_fault_classifier/
+?? datasets/docs/DATASET_ACQUISITION_PLAN.md
+?? datasets/docs/DATASET_REGISTRATION_AND_AUDIT_PIPELINE.md
+?? datasets/docs/DATA_GAP_REMEDIATION_PLAN.md
+?? datasets/docs/ML_ARCHITECTURE_UPGRADE_REPORT.md
+?? datasets/docs/PHASE16_1_DASHBOARD_PERFORMANCE_VISIBILITY_REPORT.md
+?? datasets/docs/PHASE17_DEPLOYMENT_READINESS_REPORT.md
+?? datasets/docs/PHASE1_API_SYNTHETIC_ISOLATION_REPORT.md
+?? datasets/docs/PHASE2_1_BROWSER_VALIDATION_REPORT.md
+?? datasets/docs/PHASE2_1_POST_REBUILD_AUDIT_REPORT.md
+?? datasets/docs/PHASE2_2_REAL_DATA_ONLY_HARDENING_REPORT.md
+?? datasets/docs/REAL_DATA_AUDIT_REPORT.md
+?? datasets/docs/THERMOSYNC_DATASET_ACQUISITION_REPORT.md
+?? datasets/docs/THERMOSYNC_FIELD_MAPPING_REPORT.md
+?? datasets/docs/THERMOSYNC_MEASURED_COMPATIBILITY_REPORT.md
+?? datasets/docs/THERMOSYNC_MEASURED_INTEGRATION_REPORT.md
+?? datasets/docs/images/
+?? datasets/registry/equipment_tag_registry.v1.json
+?? datasets/registry/thermosync_acquisition_candidates.json
+?? datasets/scripts/stage_audit.py
+?? frontend/nginx.conf
+?? frontend/src/forecasting.d.ts
+?? frontend/src/forecasting.js
+?? frontend/src/realDataPolicy.d.ts
+?? frontend/src/realDataPolicy.js
+?? frontend/tests/forecasting.test.mjs
+?? frontend/tests/real-data-policy.test.mjs
+?? phase14_summary.json
+?? tests/test_dataset_audit_timestamps.py
+?? tests/test_deployment_readiness.py
+?? tests/test_forecast_routes_direct.py
+?? tests/test_measured_digital_twin.py
+?? tests/test_measured_optimisation_api.py
+?? tests/test_measured_optimisation_readiness.py
+?? tests/test_measured_thermosync_readiness.py
+?? tests/test_measured_twin_readiness.py
+?? tests/test_ml_architecture.py
+?? tests/test_performance_api.py
+?? tests/test_performance_runtime_direct.py
+?? tests/test_plant_demand_forecasting.py
+?? tests/test_real_data_api_isolation.py
+?? tests/test_staging_dataset_audit.py
+?? tests/test_steamguard_identity_api.py
+?? tests/test_system_overview_real_data.py
+?? thermoguard-source.zip
+main
+
+===== ROOT DIRECTORIES =====
+.phase12_tmp
+.phase15-validation
+.phase16-validation
+.phase16_1-validation
+.pytest_cache
+.venv
+backend
+data
+datasets
+frontend
+tests
+
+===== BACKEND DIRECTORIES =====
+D:\ThermoGuard AI\backend\alembic
+D:\ThermoGuard AI\backend\app
+D:\ThermoGuard AI\backend\alembic\versions
+D:\ThermoGuard AI\backend\alembic\__pycache__
+D:\ThermoGuard AI\backend\alembic\versions\__pycache__
+D:\ThermoGuard AI\backend\app\api
+D:\ThermoGuard AI\backend\app\core
+D:\ThermoGuard AI\backend\app\db
+D:\ThermoGuard AI\backend\app\models
+D:\ThermoGuard AI\backend\app\modules
+D:\ThermoGuard AI\backend\app\schemas
+D:\ThermoGuard AI\backend\app\__pycache__
+D:\ThermoGuard AI\backend\app\api\__pycache__
+D:\ThermoGuard AI\backend\app\core\__pycache__
+D:\ThermoGuard AI\backend\app\db\__pycache__
+D:\ThermoGuard AI\backend\app\models\__pycache__
+D:\ThermoGuard AI\backend\app\modules\copilot
+D:\ThermoGuard AI\backend\app\modules\data_integration
+D:\ThermoGuard AI\backend\app\modules\digital_twin
+D:\ThermoGuard AI\backend\app\modules\forecasting
+D:\ThermoGuard AI\backend\app\modules\ml_architecture
+D:\ThermoGuard AI\backend\app\modules\model_development
+D:\ThermoGuard AI\backend\app\modules\optimisation
+D:\ThermoGuard AI\backend\app\modules\performance
+D:\ThermoGuard AI\backend\app\modules\steamguard
+D:\ThermoGuard AI\backend\app\modules\thermosync
+D:\ThermoGuard AI\backend\app\modules\__pycache__
+D:\ThermoGuard AI\backend\app\modules\copilot\__pycache__
+D:\ThermoGuard AI\backend\app\modules\data_integration\__pycache__
+D:\ThermoGuard AI\backend\app\modules\digital_twin\__pycache__
+D:\ThermoGuard AI\backend\app\modules\forecasting\__pycache__
+D:\ThermoGuard AI\backend\app\modules\ml_architecture\__pycache__
+D:\ThermoGuard AI\backend\app\modules\model_development\__pycache__
+D:\ThermoGuard AI\backend\app\modules\optimisation\__pycache__
+D:\ThermoGuard AI\backend\app\modules\performance\__pycache__
+D:\ThermoGuard AI\backend\app\modules\steamguard\__pycache__
+D:\ThermoGuard AI\backend\app\modules\thermosync\__pycache__
+D:\ThermoGuard AI\backend\app\schemas\__pycache__
+
+===== FRONTEND SOURCE FILES =====
+D:\ThermoGuard AI\frontend\src\api.d.ts
+D:\ThermoGuard AI\frontend\src\api.js
+D:\ThermoGuard AI\frontend\src\App.tsx
+D:\ThermoGuard AI\frontend\src\charts.tsx
+D:\ThermoGuard AI\frontend\src\flow.css
+D:\ThermoGuard AI\frontend\src\forecasting.d.ts
+D:\ThermoGuard AI\frontend\src\forecasting.js
+D:\ThermoGuard AI\frontend\src\main.tsx
+D:\ThermoGuard AI\frontend\src\realDataPolicy.d.ts
+D:\ThermoGuard AI\frontend\src\realDataPolicy.js
+D:\ThermoGuard AI\frontend\src\style.css
+
+===== BACKEND ROUTES =====
+D:\ThermoGuard AI\backend\app\modules\digital_twin\router.py
+
+===== TEST FILES =====
+D:\ThermoGuard AI\frontend\tests\dashboard.e2e.mjs
+D:\ThermoGuard AI\tests\test_api_phase9.py
+D:\ThermoGuard AI\tests\test_dataset_audit_timestamps.py
+D:\ThermoGuard AI\tests\test_data_integration.py
+D:\ThermoGuard AI\tests\test_data_integration_api.py
+D:\ThermoGuard AI\tests\test_deployment_readiness.py
+D:\ThermoGuard AI\tests\test_forecasting.py
+D:\ThermoGuard AI\tests\test_forecast_routes_direct.py
+D:\ThermoGuard AI\tests\test_measured_digital_twin.py
+D:\ThermoGuard AI\tests\test_measured_optimisation_api.py
+D:\ThermoGuard AI\tests\test_measured_optimisation_readiness.py
+D:\ThermoGuard AI\tests\test_measured_thermosync_readiness.py
+D:\ThermoGuard AI\tests\test_measured_twin_readiness.py
+D:\ThermoGuard AI\tests\test_ml_architecture.py
+D:\ThermoGuard AI\tests\test_model_development.py
+D:\ThermoGuard AI\tests\test_model_development_api.py
+D:\ThermoGuard AI\tests\test_optimisation.py
+D:\ThermoGuard AI\tests\test_performance_api.py
+D:\ThermoGuard AI\tests\test_performance_runtime_direct.py
+D:\ThermoGuard AI\tests\test_phase10.py
+D:\ThermoGuard AI\tests\test_pipeline_input_paths.py
+D:\ThermoGuard AI\tests\test_plant_demand_forecasting.py
+D:\ThermoGuard AI\tests\test_preprocessing.py
+D:\ThermoGuard AI\tests\test_real_data_api_isolation.py
+D:\ThermoGuard AI\tests\test_stability_configuration.py
+D:\ThermoGuard AI\tests\test_staging_dataset_audit.py
+D:\ThermoGuard AI\tests\test_steamguard.py
+D:\ThermoGuard AI\tests\test_steamguard_identity_api.py
+D:\ThermoGuard AI\tests\test_system_overview_real_data.py
+D:\ThermoGuard AI\tests\test_thermosync.py

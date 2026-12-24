@@ -1,0 +1,17 @@
+{
+  "dataset_id": "slide",
+  "source_url": "https://tulaut.github.io/ds_slide",
+  "license": "Check original benchmark terms",
+  "publication": "TuLAUT CPS for ML benchmark",
+  "origin": "SIMULATED_BENCHMARK",
+  "retrieval_date": "2026-12-18T14:29:45.443118+00:00",
+  "files": [
+    {
+      "name": "landing_page.html",
+      "url": "https://tulaut.github.io/ds_slide",
+      "retrieved_at": "2026-12-18T14:29:45.441862+00:00",
+      "status": "failed",
+      "message": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "generated_at": "2026-12-20",
+  "unit_policy": "Only assign conversions when official documentation states units; unknown units block normalization.",
+  "datasets": [
+    {
+      "dataset_id": "zenodo_ies",
+      "status": "numbered_column_mappings_and_units_unverified",
+      "mappings": [],
+      "phase4_preprocessing": "complete",
+      "notes": "No row-level timestamps. Dataset-level Zenodo description does not map numbered workbook fields."
+    },
+    {
+      "dataset_id": "scidata_boiler",
+      "status": "source_tag_dictionary_verified_exact_raw_column_alignment_pending",
+      "mappings": [],
+      "phase4_preprocessing": "complete",
+      "source_dictionary": "datasets/mappings/scidata_boiler.json",
+      "notes": "Publication tag identifiers omit trailing # in raw headers; no silent normalization or unit assignment."
+    },
+    {
+      "dataset_id": "openml_41170",
+      "status": "source_description_available_target_unverified",
+      "mappings": [],
+      "notes": "OpenML metadata describes one boiler and field groups; X is ? for all rows and no target attribute is marked. Do not infer steam demand."
+    },
+    {
+      "dataset_id": "slide",
+      "status": "example_headers_only_actual_benchmark_absent",
+      "mappings": []
+    },
+    {
+      "dataset_id": "lbnl_boiler",
+      "status": "verified_source_point_dictionary_simulated_data",
+      "mappings": [
+        {
+          "source_point": "OA_TEMP",
+          "meaning": "Outdoor air dry-bulb temperature",
+          "unit": "°F",
+          "documentation": "LBNL inventory PDF"
+        },
+        {
+          "source_point": "SEC_POW",
+          "meaning": "Calculated secondary-loop heating load",
+          "unit": "kW",
+          "documentation": "LBNL inventory PDF"
+        },
+        {
+          "source_point": "HWL_DP",
+          "meaning": "Hot-water loop differential pressure",
+          "unit": "inH2O",
+          "documentation": "LBNL inventory PDF"
+        },
+        {
+          "source_point": "HWL_SW_TEMP",
+          "meaning": "Hot-water loop supply temperature",
+          "unit": "°F",
+          "documentation": "LBNL inventory PDF"
+        },
+        {
+          "source_point": "HWL_RW_TEMP",
+          "meaning": "Hot-water loop return temperature",
+          "unit": "°F",
+          "documentation": "LBNL inventory PDF"
+        },
+        {
+          "source_point": "HWL_DPSPT",
+          "meaning": "Hot-water loop leaving-temperature setpoint",
+          "unit": "°F",
+          "documentation": "LBNL inventory PDF"
+        },
+        {
+          "source_point": "BOI_STA_1",
+          "meaning": "Boiler on/off status",
+          "unit": "0=off, 1=on",
+          "documentation": "LBNL inventory PDF"
+        },
+        {
+          "source_point": "BOI_SW_TEMP_1",
+          "meaning": "Boiler supply-water temperature",
+          "unit": "°F",
+          "documentation": "LBNL inventory PDF"
+        },
+        {
+          "source_point": "BOI_RW_TEMP_1",
+          "meaning": "Boiler return-water temperature",
+          "unit": "°F",
+          "documentation": "LBNL inventory PDF"
+        },
+        {
+          "source_point": "BOI_FLOW_1",
+          "meaning": "Boiler hot-water flow rate",
+          "unit": "GPM",
+          "documentation": "LBNL inventory PDF"
+        },
+        {
+          "source_point": "BOI_GAS_CSUM_1",
+          "meaning": "Boiler gas consumption/power",
+          "unit": "kW",
+          "documentation": "LBNL inventory PDF"
+        },
+        {
+          "source_point": "BOI_STA_2",
+          "meaning": "Boiler on/off status",
+          "unit": "0=off, 1=on",
+          "documentation": "LBNL inventory PDF"
+        },
+        {
+          "source_point": "BOI_SW_TEMP_2",
+          "meaning": "Boiler supply-water temperature",
+          "unit": "°F",
+          "documentation": "LBNL inventory PDF"
+        },
+        {
+          "source_point": "BOI_RW_TEMP_2",
+          "meaning": "Boiler return-water temperature",
+          "unit": "°F",
+          "documentation": "LBNL inventory PDF"
+        },
+        {
+          "source_point": "BOI_FLOW_2",
+          "meaning": "Boiler hot-water flow rate",
+          "unit": "GPM",
+          "documentation": "LBNL inventory PDF"
+        },
+        {
+          "source_point": "BOI_GAS_CSUM_2",
+          "meaning": "Boiler gas consumption/power",
+          "unit": "kW",
+          "documentation": "LBNL inventory PDF"
+        },
+        {
+          "source_point": "PM_SPD_1",
+          "meaning": "Hot-water pump speed ratio",
+          "unit": "0–1",
+          "documentation": "LBNL inventory PDF"
+        },
+        {
+          "source_point": "PM_STA_1",
+          "meaning": "Pump on/off status",
+          "unit": "0=off, 1=on",
+          "documentation": "LBNL inventory PDF"
+        },
+        {
+          "source_point": "PM_POW_1",
+          "meaning": "Pump electrical power consumption",
+          "unit": "kW",
+          "documentation": "LBNL inventory PDF"
+        },
+        {
+          "source_point": "PM_SPD_2",
+          "meaning": "Hot-water pump speed ratio",
+          "unit": "0–1",
+          "documentation": "LBNL inventory PDF"
+        },
+        {
+          "source_point": "PM_STA_2",
+          "meaning": "Pump on/off status",
+          "unit": "0=off, 1=on",
+          "documentation": "LBNL inventory PDF"
+        },
+        {
+          "source_point": "PM_POW_2",
+          "meaning": "Pump electrical power consumption",
+          "unit": "kW",
+          "documentation": "LBNL inventory PDF"
+        }
+      ],
+      "source_dictionary": "datasets/mappings/lbnl_boiler.json"
+    },
+    {
+      "dataset_id": "hotmaps",
+      "status": "resource_schemas_verified_aggregated_or_modeled",
+      "mappings": [],
+      "notes": "See resource DATASET_INFO files and original datapackage metadata; not plant telemetry."
+    },
+    {
+      "dataset_id": "uci_steel",
+      "status": "uci_variable_definitions_verified_electrical_only",
+      "mappings": [],
+      "notes": "UCI documents Usage_kWh and electrical fields. Not thermal or steam demand."
+    }
+  ]
+}

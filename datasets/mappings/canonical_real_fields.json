@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "policy": "Preserve source columns and units. No conversion or cross-dataset merge is performed. A field is available only when its source-specific adapter and declared meaning are documented.",
+  "datasets": {
+    "openml_41170": {
+      "status": "SOURCE_DESCRIPTION_AND_FIELD_LABELS_VERIFIED; NO_DEMAND_TARGET",
+      "provenance_label": "REAL_MEASURED",
+      "source_file": "data/raw/openml_boiler/extracted/41170-master/41170-master/dataset/tables/data.csv",
+      "source_sha256": "71498c6654e99eecddae75ab08d7670c15411c03c95c021f4d3646ab20259d05",
+      "timestamp": {
+        "source_column": "date_time",
+        "format": "%d/%m/%Y %H:%M",
+        "sampling_interval_seconds": 60,
+        "timezone": null,
+        "order_policy": "Sort parsed timestamps while preserving the original source row number."
+      },
+      "source_documentation": [
+        "data/raw/openml_boiler/extracted/41170-master/41170-master/README.md",
+        "data/raw/openml_boiler/extracted/41170-master/41170-master/dataset/features.json"
+      ],
+      "fields": [
+        {"source_column": "wf.rate.ton.h.", "canonical_field": "water_input_flow", "meaning": "WaterInput flow, from dataset description and source feature label", "source_unit": "ton/h (source notation; ton basis unspecified)", "unit_status": "source_label_only"},
+        {"source_column": "wtempreture..C.", "canonical_field": "water_input_temperature", "meaning": "WaterInput temperature, from dataset description and source feature label", "source_unit": "°C", "unit_status": "source_label_only"},
+        {"source_column": "wpressure.kg.cm2.", "canonical_field": "water_input_pressure", "meaning": "WaterInput pressure, from dataset description and source feature label", "source_unit": "kg/cm2 (source notation; gauge/absolute basis unspecified)", "unit_status": "source_label_only"},
+        {"source_column": "sf.rate.ton.h.", "canonical_field": "steam_output_flow", "meaning": "SteamOutput flow, from dataset description and source feature label", "source_unit": "ton/h (source notation; ton basis unspecified)", "unit_status": "source_label_only"},
+        {"source_column": "stempreture..C.", "canonical_field": "steam_output_temperature", "meaning": "SteamOutput temperature, from dataset description and source feature label", "source_unit": "°C", "unit_status": "source_label_only"},
+        {"source_column": "spressure.kg.cm2.", "canonical_field": "steam_output_pressure", "meaning": "SteamOutput pressure, from dataset description and source feature label", "source_unit": "kg/cm2 (source notation; gauge/absolute basis unspecified)", "unit_status": "source_label_only"}
+      ],
+      "unmapped_columns": {"X": "All rows contain the source marker '?'; no meaning or target is assigned."},
+      "transformation_history": ["Read source CSV without editing", "Remove surrounding apostrophe wrapper from date_time for parsing only", "Parse day/month/year timestamps", "Sort records chronologically while retaining source_row_number", "No numeric unit conversion"]
+    },
+    "uci_steel": {
+      "status": "ELECTRICITY_FIELD_SOURCE_DOCUMENTED",
+      "provenance_label": "REAL_MEASURED",
+      "source_file": "data/raw/uci_steel/extracted/steel+industry+energy+consumption/Steel_industry_data.csv",
+      "source_sha256": "9b1cee6f9cb9cd9df2b95814ca90a9a2ff15b7f5f1fba0fae3c643e82072eacc",
+      "timestamp": {
+        "source_column": "date",
+        "format": "%d/%m/%Y %H:%M",
+        "sampling_interval_seconds": 900,
+        "timezone": null,
+        "order_policy": "Sort parsed timestamps while preserving the original source row number."
+      },
+      "source_documentation": ["data/raw/uci_steel/DATASET_INFO.md", "UCI dataset 851 variable table"],
+      "fields": [
+        {"source_column": "Usage_kWh", "canonical_field": "electricity_energy_consumption", "meaning": "Industrial electricity consumption", "source_unit": "kWh", "unit_status": "source_documented"}
+      ],
+      "unmapped_columns": {"other columns": "Excluded from the canonical series adapter until documented per-column mapping is reviewed."},
+      "transformation_history": ["Read extracted source CSV without editing", "Parse source date as day/month/year", "Sort records chronologically while retaining source_row_number", "No numeric unit conversion"]
+    }
+  }
+}

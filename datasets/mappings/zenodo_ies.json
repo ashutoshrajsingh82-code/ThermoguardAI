@@ -1,0 +1,9 @@
+{
+  "dataset_id": "zenodo_ies",
+  "provenance_label": "REAL_MEASURED",
+  "timestamp_column": null,
+  "mappings": [],
+  "notes": "Read-only inspection with openpyxl 3.1.5 found no row-level timestamp encoding in either workbook (no date-typed values, date-like text, or Excel date-formatted cells). Workbook created/modified fields are document metadata. Zenodo describes steam and compressed-air flow-rate and pressure data at dataset level but gives no numbered-column mapping or units; mappings and units remain unassigned.",
+  "documentation_source": "https://zenodo.org/records/13927178",
+  "audit_status": "audited_workbook_inspection_complete"
+}

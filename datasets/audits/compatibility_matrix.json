@@ -1,0 +1,139 @@
+{
+  "generated_at": "2026-12-20T00:00:00+00:00",
+  "tasks": [
+    "steam_demand_forecasting",
+    "boiler_temperature_prediction",
+    "steam_pressure_prediction",
+    "anomaly_detection",
+    "fault_classification",
+    "sensor_drift_detection",
+    "heat_recovery_modelling"
+  ],
+  "classification": {
+    "direct": "source includes compatible measurement/labels in principle; verify local audit and semantics",
+    "supplementary": "context or partial variables only; not standalone target evidence",
+    "none": "no substantiated support"
+  },
+  "datasets": [
+    {
+      "id": "zenodo_ies",
+      "name": "Industrial Park Integrated Energy System",
+      "origin": "REAL_MEASURED",
+      "local_status": "VERIFIED_WITH_LIMITATIONS",
+      "support": {
+        "steam_demand_forecasting": "supplementary",
+        "boiler_temperature_prediction": "none",
+        "steam_pressure_prediction": "supplementary",
+        "anomaly_detection": "supplementary",
+        "fault_classification": "none",
+        "sensor_drift_detection": "none",
+        "heat_recovery_modelling": "none"
+      },
+      "limitations": "Numbered columns 1-24 have no verified mapping or units.",
+      "phase4_preprocessing": "complete"
+    },
+    {
+      "id": "scidata_boiler",
+      "name": "A long-tailed distribution time-series dataset in boiler equipment",
+      "origin": "REAL_MEASURED",
+      "local_status": "VERIFIED_WITH_LIMITATIONS",
+      "support": {
+        "steam_demand_forecasting": "supplementary",
+        "boiler_temperature_prediction": "direct",
+        "steam_pressure_prediction": "direct",
+        "anomaly_detection": "direct",
+        "fault_classification": "supplementary",
+        "sensor_drift_detection": "supplementary",
+        "heat_recovery_modelling": "none"
+      },
+      "limitations": "Per-tag units and timezone unknown.",
+      "phase4_preprocessing": "complete",
+      "phase5_steamguard": {
+        "status": "statistical_candidate_detection_available",
+        "evaluation": "unlabeled; precision/recall/F1/ROC-AUC unavailable",
+        "steam_loss": "INSUFFICIENT_DATA",
+        "fault_classification": "unavailable_no_documented_labels"
+      }
+    },
+    {
+      "id": "openml_41170",
+      "name": "TUPRASBoilerData",
+      "origin": "REAL_MEASURED",
+      "local_status": "VERIFIED_WITH_LIMITATIONS",
+      "support": {
+        "steam_demand_forecasting": "none",
+        "boiler_temperature_prediction": "direct",
+        "steam_pressure_prediction": "direct",
+        "anomaly_detection": "supplementary",
+        "fault_classification": "none",
+        "sensor_drift_detection": "none",
+        "heat_recovery_modelling": "none"
+      },
+      "limitations": "CSV/Parquet semantic comparison blocked by pyarrow native DLL ImportError; data.pq is preserved."
+    },
+    {
+      "id": "slide",
+      "name": "SLIDe Steam Line Intrusion Detection Benchmark",
+      "origin": "SIMULATED_BENCHMARK",
+      "local_status": "PARTIALLY_AVAILABLE",
+      "support": {
+        "steam_demand_forecasting": "none",
+        "boiler_temperature_prediction": "supplementary",
+        "steam_pressure_prediction": "direct",
+        "anomaly_detection": "direct",
+        "fault_classification": "direct",
+        "sensor_drift_detection": "direct",
+        "heat_recovery_modelling": "none"
+      },
+      "limitations": "Actual competition training/evaluation data is not in the repository and not separately downloaded. Examples are not ground-truth benchmark labels. Actual benchmark files are not present; local example input/output are not benchmark data."
+    },
+    {
+      "id": "lbnl_boiler",
+      "name": "LBNL Simulated Boiler Plant",
+      "origin": "SIMULATED_BENCHMARK",
+      "local_status": "VERIFIED_WITH_LIMITATIONS",
+      "support": {
+        "steam_demand_forecasting": "supplementary",
+        "boiler_temperature_prediction": "supplementary",
+        "steam_pressure_prediction": "supplementary",
+        "anomaly_detection": "direct",
+        "fault_classification": "direct",
+        "sensor_drift_detection": "direct",
+        "heat_recovery_modelling": "none"
+      },
+      "limitations": "Simulated building hot-water system; not industrial steam. Review portal download terms."
+    },
+    {
+      "id": "uci_steel",
+      "name": "Steel Industry Energy Consumption",
+      "origin": "REAL_MEASURED",
+      "local_status": "VERIFIED_WITH_LIMITATIONS",
+      "support": {
+        "steam_demand_forecasting": "supplementary",
+        "boiler_temperature_prediction": "none",
+        "steam_pressure_prediction": "none",
+        "anomaly_detection": "none",
+        "fault_classification": "none",
+        "sensor_drift_detection": "none",
+        "heat_recovery_modelling": "none"
+      },
+      "limitations": "Electricity consumption, not steam/thermal demand. One identical redundant CSV copy is retained."
+    },
+    {
+      "id": "hotmaps",
+      "name": "Hotmaps industrial heat / excess heat benchmarks",
+      "origin": "AGGREGATED_BENCHMARK",
+      "local_status": "PARTIALLY_AVAILABLE",
+      "support": {
+        "steam_demand_forecasting": "supplementary",
+        "boiler_temperature_prediction": "none",
+        "steam_pressure_prediction": "none",
+        "anomaly_detection": "none",
+        "fault_classification": "none",
+        "sensor_drift_detection": "none",
+        "heat_recovery_modelling": "supplementary"
+      },
+      "limitations": "Industrial site/process values and paper load profile are modeled/estimated; paper `load` unitless. See raw DATASET_INFO files."
+    }
+  ]
+}

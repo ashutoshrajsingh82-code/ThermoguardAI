@@ -1,0 +1,17 @@
+{
+  "dataset_id": "uci_steel",
+  "source_url": "https://archive.ics.uci.edu/dataset/851/steel+industry+energy+consumption",
+  "license": "CC BY 4.0 (confirm via UCI metadata)",
+  "publication": "Sathishkumar et al. (2021), DOI 10.24432/C52G8C",
+  "origin": "REAL_MEASURED",
+  "retrieval_date": "2026-12-18T14:29:45.446877+00:00",
+  "files": [
+    {
+      "name": "data.csv",
+      "url": "https://archive.ics.uci.edu/static/public/851/steel_industry_data.csv",
+      "retrieved_at": "2026-12-18T14:29:45.445535+00:00",
+      "status": "failed",
+      "message": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "dataset_id": "hotmaps",
+  "source_url": "https://wiki.hotmaps.eu/en/Hotmaps-open-data-repositories",
+  "license": "Check each original repository entry",
+  "publication": "Hotmaps open data repositories",
+  "origin": "AGGREGATED_BENCHMARK",
+  "retrieval_date": "2026-12-18T14:29:45.447810+00:00",
+  "files": []
+}

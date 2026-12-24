@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "status_vocabulary": ["REAL_DATA_READY", "PARTIALLY_SUPPORTED", "INSUFFICIENT_DATA", "SIMULATED_DATA_ONLY", "NOT_AVAILABLE"],
+  "features": [
+    {
+      "feature_id": "steam_anomaly_detection",
+      "status": "PARTIALLY_SUPPORTED",
+      "required_measurements": "Timestamped numeric signal history; equipment mapping and units for physical interpretation.",
+      "required_units": "Not required for generic statistical screening; required for physical thresholds.",
+      "required_sampling_interval": "Known, ordered interval for time-aware analysis.",
+      "required_labels": "None for the current past-only statistical candidate detector.",
+      "available_dataset_support": ["scidata_boiler: separate real measured variants and 5-second timestamps; local tag-to-column mapping unresolved"],
+      "missing_requirements": ["Verified local tag alignment and per-tag units for equipment-specific interpretation"],
+      "operational_status": "Existing generic candidates use REAL_MEASURED boiler rows; they are not confirmed faults."
+    },
+    {
+      "feature_id": "sensor_fault_detection",
+      "status": "PARTIALLY_SUPPORTED",
+      "required_measurements": "Timestamped sensor histories and, for equipment attribution, verified sensor identity.",
+      "required_units": "Not required for missing/nonfinite/stuck screening; required for physical range and drift limits.",
+      "required_sampling_interval": "Known ordered interval.",
+      "required_labels": "None for heuristics; labeled data needed to validate classifier performance.",
+      "available_dataset_support": ["scidata_boiler: generic measured signal histories", "lbnl_boiler: simulated fault scenarios only"],
+      "missing_requirements": ["Local Scientific Data tag alignment", "Real labeled fault outcomes"],
+      "operational_status": "Heuristic sensor-quality candidates only; no field-validated fault classifier."
+    },
+    {
+      "feature_id": "steam_leakage_assessment",
+      "status": "INSUFFICIENT_DATA",
+      "required_measurements": "Aligned inlet/outlet mass flows at a documented common boundary, plus condensate/blowdown terms where needed.",
+      "required_units": "Compatible mass-flow units, normalised only from documented units.",
+      "required_sampling_interval": "Synchronized measurements with documented interval.",
+      "required_labels": "Not required for balance calculation; field confirmation required for leak claims.",
+      "available_dataset_support": ["OpenML has source-described water input and steam output fields but not a validated complete balance boundary or loss terms"],
+      "missing_requirements": ["Verified system boundary", "Mass-basis clarification", "Blowdown/condensate accounting", "Loss validation"],
+      "operational_status": "Return INSUFFICIENT_DATA; no leak estimate or leak claim."
+    },
+    {
+      "feature_id": "steam_trap_fault_classification",
+      "status": "NOT_AVAILABLE",
+      "required_measurements": "Trap-identified temperature/pressure/ultrasound or other documented trap signals.",
+      "required_units": "Per-sensor source units and thresholds.",
+      "required_sampling_interval": "Documented per-sensor cadence.",
+      "required_labels": "Verified steam-trap fault classes and ground truth.",
+      "available_dataset_support": [],
+      "missing_requirements": ["Trap-specific real measurements", "Trap identifiers", "Verified labeled fault examples"],
+      "operational_status": "No trap classifier or steam-trap diagnosis is available."
+    },
+    {
+      "feature_id": "boiler_demand_forecasting",
+      "status": "INSUFFICIENT_DATA",
+      "required_measurements": "A verified plant thermal/steam demand target distinct from boiler output, with usable history.",
+      "required_units": "Documented demand energy or power units.",
+      "required_sampling_interval": "Verified regular cadence and timestamp semantics.",
+      "required_labels": "Observed target values; no fabricated target.",
+      "available_dataset_support": ["OpenML steam-output flow is not established as plant demand", "UCI Usage_kWh is electrical consumption", "Scientific Data local tag alignment and units remain unresolved"],
+      "missing_requirements": ["Verified plant demand target", "Target unit and sampling contract"],
+      "operational_status": "INSUFFICIENT_VERIFIED_TARGET; forecast arrays remain empty."
+    },
+    {
+      "feature_id": "waste_heat_availability",
+      "status": "PARTIALLY_SUPPORTED",
+      "required_measurements": "Site-specific source temperature, flow/power, availability schedule and measurement quality.",
+      "required_units": "Documented temperature, mass/volume flow, heat capacity or thermal power units.",
+      "required_sampling_interval": "Time-aligned operational availability series.",
+      "required_labels": "None.",
+      "available_dataset_support": ["Hotmaps has annual regional/sector estimated excess-heat context", "LBNL has simulated hot-water plant points"],
+      "missing_requirements": ["Site-specific measured source data and schedules"],
+      "operational_status": "Contextual and simulated information only; no measured plant availability value."
+    },
+    {
+      "feature_id": "heat_exchanger_compatibility",
+      "status": "SIMULATED_DATA_ONLY",
+      "required_measurements": "Source and load inlet/outlet temperatures, flow or capacity, approach temperature and operating schedules.",
+      "required_units": "Consistent documented thermal units and mass/volume flow or power units.",
+      "required_sampling_interval": "Aligned schedules or a documented common operating window.",
+      "required_labels": "None.",
+      "available_dataset_support": ["ThermoSync digital-twin source/load scenarios", "LBNL simulated hot-water measurements"],
+      "missing_requirements": ["Verified measured industrial source/load pair"],
+      "operational_status": "Compatibility engine runs on labeled synthetic scenarios; measured compatibility is gated."
+    },
+    {
+      "feature_id": "heat_recovery_estimation",
+      "status": "SIMULATED_DATA_ONLY",
+      "required_measurements": "Verified flow and specific heat capacity with source inlet/outlet temperatures, exchanger effectiveness and constraints.",
+      "required_units": "Consistent documented mass flow, heat capacity and temperature units.",
+      "required_sampling_interval": "Time-aligned source and load operation.",
+      "required_labels": "None.",
+      "available_dataset_support": ["ThermoSync synthetic digital-twin inputs"],
+      "missing_requirements": ["Verified industrial source/load measurements and exchanger properties"],
+      "operational_status": "No measured recoverable heat estimate; synthetic examples remain labeled."
+    },
+    {
+      "feature_id": "joint_thermal_optimisation",
+      "status": "SIMULATED_DATA_ONLY",
+      "required_measurements": "Verified load demand, source capacities, compatibility, schedules and external supply limits.",
+      "required_units": "Consistent thermal power/energy units.",
+      "required_sampling_interval": "Common optimisation horizon and aligned availability.",
+      "required_labels": "None.",
+      "available_dataset_support": ["Phase 8 digital-twin synthetic fixtures"],
+      "missing_requirements": ["Real verified source/load/demand/external supply inputs"],
+      "operational_status": "Solver is functional for synthetic scenarios; no real industrial optimisation."
+    },
+    {
+      "feature_id": "financial_savings_estimation",
+      "status": "INSUFFICIENT_DATA",
+      "required_measurements": "Verified energy baseline and intervention energy over a stated period.",
+      "required_units": "Energy and currency with documented tariff, demand charges and currency/time basis.",
+      "required_sampling_interval": "Aligned billing/operational horizon.",
+      "required_labels": "None.",
+      "available_dataset_support": [],
+      "missing_requirements": ["Verified industrial energy savings", "Tariffs and cost basis"],
+      "operational_status": "No measured savings or financial estimate is available."
+    },
+    {
+      "feature_id": "copilot_explanations",
+      "status": "PARTIALLY_SUPPORTED",
+      "required_measurements": "Existing audit, detection, compatibility, forecast and optimisation evidence.",
+      "required_units": "Preserve units and provenance from each source; unsupported values must remain unavailable.",
+      "required_sampling_interval": "No additional cadence; explain source cadence and freshness where known.",
+      "required_labels": "No model labels required for report retrieval.",
+      "available_dataset_support": ["Static project reports and documentation", "Read-only real-data series endpoints for verified OpenML/UCI fields"],
+      "missing_requirements": ["Live plant data and measured heat-recovery inputs"],
+      "operational_status": "Explains stored evidence and gaps; does not infer missing measurements or execute equipment control."
+    }
+  ]
+}

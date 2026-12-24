@@ -1,0 +1,26 @@
+{
+  "dataset_id": "lbnl_boiler",
+  "source_url": "https://faultdetection.lbl.gov/dataset/simulated-boiler-plant/",
+  "license": "Request/check terms on LBNL download portal",
+  "publication": "LBNL/PNNL FDD benchmark; DOI 10.25984/1881324",
+  "origin": "SIMULATED_BENCHMARK",
+  "retrieval_date": "2026-12-18T14:29:45.444194+00:00",
+  "files": [
+    {
+      "name": "inventory.pdf",
+      "url": "https://faultdetection.lbl.gov/dataset/simulated-boiler-plant/",
+      "kind": "manual_portal",
+      "retrieved_at": "2026-12-18T14:29:45.444090+00:00",
+      "status": "manual_action_required",
+      "message": "Resolve metadata/portal flow explicitly; no substituted data."
+    },
+    {
+      "name": "simulated_boiler_plant.zip",
+      "url": "https://faultdetection.lbl.gov/dataset/simulated-boiler-plant/",
+      "kind": "manual_portal",
+      "retrieved_at": "2026-12-18T14:29:45.444185+00:00",
+      "status": "manual_action_required",
+      "message": "Resolve metadata/portal flow explicitly; no substituted data."
+    }
+  ]
+}

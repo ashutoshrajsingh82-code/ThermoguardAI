@@ -1,0 +1,592 @@
+{
+  "dataset_id": "slide",
+  "raw_directory": "data/raw/slide",
+  "audit_timestamp_utc": "2026-12-20T06:11:37.661033+00:00",
+  "status": "PARTIALLY_AVAILABLE",
+  "origin": "SIMULATED_BENCHMARK",
+  "summary": "SLIDe benchmark repository and illustrative examples.",
+  "extraction_status": "Repository ZIP CRC clean; all 11 non-directory members match.",
+  "quality_summary": "Example input 86,400x20; example output 172,800x24; no missing cells or duplicate rows.",
+  "limitations": "Actual competition training/evaluation data is not in the repository and not separately downloaded. Examples are not ground-truth benchmark labels.",
+  "file_count": 13,
+  "files": [
+    {
+      "path": "data/raw/slide/DATASET_INFO.md",
+      "name": "DATASET_INFO.md",
+      "format": ".md",
+      "bytes": 1292,
+      "sha256": "ef569f8079d42ba1ff5aac31722bee9fde353ceacedf0f1597ec46994cc00075",
+      "location_role": "documentation_or_manifest"
+    },
+    {
+      "path": "data/raw/slide/extracted/DXC_SLIDe-main/.gitattributes",
+      "name": ".gitattributes",
+      "format": "unknown",
+      "bytes": 66,
+      "sha256": "1a1dbe176bc233b499d35a57db7513f2941c99ab9759f177830c9149be99005b",
+      "location_role": "extracted"
+    },
+    {
+      "path": "data/raw/slide/extracted/DXC_SLIDe-main/.gitignore",
+      "name": ".gitignore",
+      "format": "unknown",
+      "bytes": 3729,
+      "sha256": "7702e83f9f1c02c7f2d0b3b7c25ff4c02a0b96abea1dcc24b2d8d485dab7d0ae",
+      "location_role": "extracted"
+    },
+    {
+      "path": "data/raw/slide/extracted/DXC_SLIDe-main/data/training_data/example_data.csv",
+      "name": "example_data.csv",
+      "format": ".csv",
+      "bytes": 25783477,
+      "sha256": "b6cd66fa61834e523de7d4fc0025b0dd9f07bf01763b207caa101d2852d8cd72",
+      "location_role": "extracted"
+    },
+    {
+      "path": "data/raw/slide/extracted/DXC_SLIDe-main/DiagnosisSystemClass.py",
+      "name": "DiagnosisSystemClass.py",
+      "format": ".py",
+      "bytes": 821,
+      "sha256": "fbd8afaf7d47822306e114d0c5814d944bb229f34a7dd8de1ec3498ddd1c83e3",
+      "location_role": "extracted"
+    },
+    {
+      "path": "data/raw/slide/extracted/DXC_SLIDe-main/Dockerfile",
+      "name": "Dockerfile",
+      "format": "unknown",
+      "bytes": 377,
+      "sha256": "e6aa82e7c403bf35a206f312e99549b0e37046656f4b785c64f2ba83ebb01a9d",
+      "location_role": "extracted"
+    },
+    {
+      "path": "data/raw/slide/extracted/DXC_SLIDe-main/ExampleDiagnosisSystem.py",
+      "name": "ExampleDiagnosisSystem.py",
+      "format": ".py",
+      "bytes": 1332,
+      "sha256": "fe99cc623fc74506297059d34210f50be5094e8b218b4f54c481f096c3480f4d",
+      "location_role": "extracted"
+    },
+    {
+      "path": "data/raw/slide/extracted/DXC_SLIDe-main/ExampleDiagnosisSystemNN.py",
+      "name": "ExampleDiagnosisSystemNN.py",
+      "format": ".py",
+      "bytes": 3481,
+      "sha256": "1643faf839647cc95b4a94008bf6f1cd7551f743a93a2b0d7c0065daa704b496",
+      "location_role": "extracted"
+    },
+    {
+      "path": "data/raw/slide/extracted/DXC_SLIDe-main/README.md",
+      "name": "README.md",
+      "format": ".md",
+      "bytes": 7395,
+      "sha256": "a41efa58c2df538e3dfb7e99c13af49d368e31a3964012280f4ab65491da40bf",
+      "location_role": "extracted"
+    },
+    {
+      "path": "data/raw/slide/extracted/DXC_SLIDe-main/requirements.txt",
+      "name": "requirements.txt",
+      "format": ".txt",
+      "bytes": 13,
+      "sha256": "0bacd46aaa797b3f336816610038b9091b796d9fcea6699eb60efaceecbc4d99",
+      "location_role": "extracted"
+    },
+    {
+      "path": "data/raw/slide/extracted/DXC_SLIDe-main/results/output_example_data.csv",
+      "name": "output_example_data.csv",
+      "format": ".csv",
+      "bytes": 46179318,
+      "sha256": "89e8dbe848ea43c808bdebd5cd7e4a7359acabf4a2e7619058d785c690e4ecc1",
+      "location_role": "extracted"
+    },
+    {
+      "path": "data/raw/slide/extracted/DXC_SLIDe-main/run_diagnoser.py",
+      "name": "run_diagnoser.py",
+      "format": ".py",
+      "bytes": 1748,
+      "sha256": "8751e08980f8f1650531b04a9352d89bbfe76cb95017714b9c7463222165aace",
+      "location_role": "extracted"
+    },
+    {
+      "path": "data/raw/slide/original/DXC_SLIDe-main.zip",
+      "name": "DXC_SLIDe-main.zip",
+      "format": ".zip",
+      "bytes": 28319135,
+      "sha256": "a1342f260f647cbeae11e77c2ad332820de05d04f1529381087a72a43b281577",
+      "location_role": "original"
+    }
+  ],
+  "tables_by_file": {
+    "example_data": {
+      "file": "data/raw/slide/extracted/DXC_SLIDe-main/data/training_data/example_data.csv",
+      "rows": 86400,
+      "columns": 20,
+      "column_names": [
+        "t",
+        "B",
+        "FS2",
+        "TS21",
+        "GV3",
+        "FS3",
+        "TS31",
+        "SP31",
+        "CV31",
+        "TS32",
+        "SP32",
+        "CV32",
+        "GV4",
+        "FS4",
+        "TS41",
+        "SP41",
+        "CV41",
+        "TS42",
+        "SP42",
+        "CV42"
+      ],
+      "dtypes": {
+        "t": "numeric",
+        "B": "numeric",
+        "FS2": "numeric",
+        "TS21": "numeric",
+        "GV3": "numeric",
+        "FS3": "numeric",
+        "TS31": "numeric",
+        "SP31": "numeric",
+        "CV31": "numeric",
+        "TS32": "numeric",
+        "SP32": "numeric",
+        "CV32": "numeric",
+        "GV4": "numeric",
+        "FS4": "numeric",
+        "TS41": "numeric",
+        "SP41": "numeric",
+        "CV41": "numeric",
+        "TS42": "numeric",
+        "SP42": "numeric",
+        "CV42": "numeric"
+      },
+      "missing_values": {
+        "t": 0,
+        "B": 0,
+        "FS2": 0,
+        "TS21": 0,
+        "GV3": 0,
+        "FS3": 0,
+        "TS31": 0,
+        "SP31": 0,
+        "CV31": 0,
+        "TS32": 0,
+        "SP32": 0,
+        "CV32": 0,
+        "GV4": 0,
+        "FS4": 0,
+        "TS41": 0,
+        "SP41": 0,
+        "CV41": 0,
+        "TS42": 0,
+        "SP42": 0,
+        "CV42": 0
+      },
+      "missing_total": 0,
+      "duplicate_records": 0,
+      "numeric_statistics": {
+        "t": {
+          "count": 86400,
+          "min": 0.0,
+          "median": 43199.0,
+          "mean": 43199.5,
+          "max": 86399.0
+        },
+        "B": {
+          "count": 86400,
+          "min": 80.4565335701976,
+          "median": 83.8585254928565,
+          "mean": 85.06362512456482,
+          "max": 92.3946277052154
+        },
+        "FS2": {
+          "count": 86400,
+          "min": 110.138771979186,
+          "median": 115.113237825178,
+          "mean": 116.74212516524581,
+          "max": 128.954561189061
+        },
+        "TS21": {
+          "count": 86400,
+          "min": 407.356776913986,
+          "median": 419.260624938941,
+          "mean": 419.71695196639416,
+          "max": 437.486073805824
+        },
+        "GV3": {
+          "count": 86400,
+          "min": 0.00914792564322653,
+          "median": 52.3859552058726,
+          "mean": 52.645915478779166,
+          "max": 99.7982010467628
+        },
+        "FS3": {
+          "count": 86400,
+          "min": 112.335297988375,
+          "median": 117.326585063523,
+          "mean": 118.4728023278922,
+          "max": 131.758869788618
+        },
+        "TS31": {
+          "count": 86400,
+          "min": 405.893493941667,
+          "median": 409.740803202323,
+          "mean": 410.21366437059885,
+          "max": 419.530528204545
+        },
+        "SP31": {
+          "count": 86400,
+          "min": 405.9,
+          "median": 409.486907557761,
+          "mean": 409.39364848360003,
+          "max": 414.623640214602
+        },
+        "CV31": {
+          "count": 86400,
+          "min": 0.0,
+          "median": 52.3948416725633,
+          "mean": 52.75103097138313,
+          "max": 100.0
+        },
+        "TS32": {
+          "count": 86400,
+          "min": 488.651085922659,
+          "median": 492.05190130245,
+          "mean": 492.5224490245869,
+          "max": 503.636672407773
+        },
+        "SP32": {
+          "count": 86400,
+          "min": 492.0,
+          "median": 492.0,
+          "mean": 492.0,
+          "max": 492.0
+        },
+        "CV32": {
+          "count": 86400,
+          "min": 0.0,
+          "median": 35.8690755776083,
+          "mean": 34.93648483600065,
+          "max": 87.236402146018
+        },
+        "GV4": {
+          "count": 86400,
+          "min": 35.41165984709,
+          "median": 68.138135183313,
+          "mean": 69.8629825777487,
+          "max": 99.7617311606959
+        },
+        "FS4": {
+          "count": 86400,
+          "min": 113.523500042204,
+          "median": 118.771317509423,
+          "mean": 119.86574695406037,
+          "max": 133.041336259838
+        },
+        "TS41": {
+          "count": 86400,
+          "min": 472.710123865023,
+          "median": 477.486949363326,
+          "mean": 477.41103449579464,
+          "max": 482.52655967001
+        },
+        "SP41": {
+          "count": 86400,
+          "min": 473.2041,
+          "median": 477.162014535051,
+          "mean": 477.1743286724581,
+          "max": 482.962309203758
+        },
+        "CV41": {
+          "count": 86400,
+          "min": 34.9244490427918,
+          "median": 68.1404994523858,
+          "mean": 69.87372450419102,
+          "max": 100.0
+        },
+        "TS42": {
+          "count": 86400,
+          "min": 533.226748697465,
+          "median": 537.962019250528,
+          "mean": 538.3712739198075,
+          "max": 543.421786654664
+        },
+        "SP42": {
+          "count": 86400,
+          "min": 535.0,
+          "median": 537.5,
+          "mean": 538.1944155092592,
+          "max": 542.5
+        },
+        "CV42": {
+          "count": 86400,
+          "min": 0.0,
+          "median": 35.9810412277341,
+          "mean": 36.092987931437314,
+          "max": 88.7109927614353
+        }
+      },
+      "timestamp_assessment": null
+    },
+    "example_output": {
+      "file": "data/raw/slide/extracted/DXC_SLIDe-main/results/output_example_data.csv",
+      "rows": 172800,
+      "columns": 24,
+      "column_names": [
+        "sample_time",
+        "computation_time",
+        "fault_detection",
+        "fault_isolation_0",
+        "fault_isolation_1",
+        "fault_isolation_2",
+        "fault_isolation_3",
+        "fault_isolation_4",
+        "fault_isolation_5",
+        "fault_isolation_6",
+        "fault_isolation_7",
+        "fault_isolation_8",
+        "fault_isolation_9",
+        "fault_isolation_10",
+        "fault_isolation_11",
+        "fault_isolation_12",
+        "fault_isolation_13",
+        "fault_isolation_14",
+        "fault_isolation_15",
+        "cyber_detection",
+        "cyber_isolation_0",
+        "cyber_isolation_1",
+        "cyber_isolation_2",
+        "cyber_isolation_3"
+      ],
+      "dtypes": {
+        "sample_time": "numeric",
+        "computation_time": "numeric",
+        "fault_detection": "numeric",
+        "fault_isolation_0": "numeric",
+        "fault_isolation_1": "numeric",
+        "fault_isolation_2": "numeric",
+        "fault_isolation_3": "numeric",
+        "fault_isolation_4": "numeric",
+        "fault_isolation_5": "numeric",
+        "fault_isolation_6": "numeric",
+        "fault_isolation_7": "numeric",
+        "fault_isolation_8": "numeric",
+        "fault_isolation_9": "numeric",
+        "fault_isolation_10": "numeric",
+        "fault_isolation_11": "numeric",
+        "fault_isolation_12": "numeric",
+        "fault_isolation_13": "numeric",
+        "fault_isolation_14": "numeric",
+        "fault_isolation_15": "numeric",
+        "cyber_detection": "numeric",
+        "cyber_isolation_0": "numeric",
+        "cyber_isolation_1": "numeric",
+        "cyber_isolation_2": "numeric",
+        "cyber_isolation_3": "numeric"
+      },
+      "missing_values": {
+        "sample_time": 0,
+        "computation_time": 0,
+        "fault_detection": 0,
+        "fault_isolation_0": 0,
+        "fault_isolation_1": 0,
+        "fault_isolation_2": 0,
+        "fault_isolation_3": 0,
+        "fault_isolation_4": 0,
+        "fault_isolation_5": 0,
+        "fault_isolation_6": 0,
+        "fault_isolation_7": 0,
+        "fault_isolation_8": 0,
+        "fault_isolation_9": 0,
+        "fault_isolation_10": 0,
+        "fault_isolation_11": 0,
+        "fault_isolation_12": 0,
+        "fault_isolation_13": 0,
+        "fault_isolation_14": 0,
+        "fault_isolation_15": 0,
+        "cyber_detection": 0,
+        "cyber_isolation_0": 0,
+        "cyber_isolation_1": 0,
+        "cyber_isolation_2": 0,
+        "cyber_isolation_3": 0
+      },
+      "missing_total": 0,
+      "duplicate_records": 0,
+      "numeric_statistics": {
+        "sample_time": {
+          "count": 172800,
+          "min": 0.0,
+          "median": 86399.0,
+          "mean": 86399.5,
+          "max": 172799.0
+        },
+        "computation_time": {
+          "count": 172800,
+          "min": 0.000706,
+          "median": 0.000897,
+          "mean": 0.001037012309027778,
+          "max": 0.013625
+        },
+        "fault_detection": {
+          "count": 172800,
+          "min": 0.0,
+          "median": 1.0,
+          "mean": 0.5011342592592593,
+          "max": 1.0
+        },
+        "fault_isolation_0": {
+          "count": 172800,
+          "min": 0.0,
+          "median": 0.00030776792852428347,
+          "mean": 0.03127211739927581,
+          "max": 0.2563431103333185
+        },
+        "fault_isolation_1": {
+          "count": 172800,
+          "min": 0.0,
+          "median": 0.0003161897603005761,
+          "mean": 0.03135932254310615,
+          "max": 0.20478222780359726
+        },
+        "fault_isolation_2": {
+          "count": 172800,
+          "min": 0.0,
+          "median": 0.0002763906280355534,
+          "mean": 0.03129588828471445,
+          "max": 0.22230368996145294
+        },
+        "fault_isolation_3": {
+          "count": 172800,
+          "min": 0.0,
+          "median": 0.00031487075450645896,
+          "mean": 0.031375255853945475,
+          "max": 0.24479060950455872
+        },
+        "fault_isolation_4": {
+          "count": 172800,
+          "min": 0.0,
+          "median": 0.00027700128416638966,
+          "mean": 0.03131820245498676,
+          "max": 0.2063068227862977
+        },
+        "fault_isolation_5": {
+          "count": 172800,
+          "min": 0.0,
+          "median": 0.00027466774090256123,
+          "mean": 0.031164660180985976,
+          "max": 0.21244815425513397
+        },
+        "fault_isolation_6": {
+          "count": 172800,
+          "min": 0.0,
+          "median": 0.0003187424300208621,
+          "mean": 0.031364330645296375,
+          "max": 0.20970955891697332
+        },
+        "fault_isolation_7": {
+          "count": 172800,
+          "min": 0.0,
+          "median": 0.0002715065419139745,
+          "mean": 0.03134665936220252,
+          "max": 0.2029806036329729
+        },
+        "fault_isolation_8": {
+          "count": 172800,
+          "min": 0.0,
+          "median": 0.00033957420623247954,
+          "mean": 0.031310279824527956,
+          "max": 0.20543122812276235
+        },
+        "fault_isolation_9": {
+          "count": 172800,
+          "min": 0.0,
+          "median": 0.0002816002227164552,
+          "mean": 0.03135801898606182,
+          "max": 0.21947366289770331
+        },
+        "fault_isolation_10": {
+          "count": 172800,
+          "min": 0.0,
+          "median": 0.0003006613184591733,
+          "mean": 0.031281536453778264,
+          "max": 0.2293802365297922
+        },
+        "fault_isolation_11": {
+          "count": 172800,
+          "min": 0.0,
+          "median": 0.0003028401511308543,
+          "mean": 0.03140177675142792,
+          "max": 0.22319691945929956
+        },
+        "fault_isolation_12": {
+          "count": 172800,
+          "min": 0.0,
+          "median": 0.00028567206670840827,
+          "mean": 0.03115748099037559,
+          "max": 0.2777359202602932
+        },
+        "fault_isolation_13": {
+          "count": 172800,
+          "min": 0.0,
+          "median": 0.0003290429392941829,
+          "mean": 0.031456669622169496,
+          "max": 0.22938709491082498
+        },
+        "fault_isolation_14": {
+          "count": 172800,
+          "min": 0.0,
+          "median": 0.0002882612691949548,
+          "mean": 0.031348768411988276,
+          "max": 0.2044729937337382
+        },
+        "fault_isolation_15": {
+          "count": 172800,
+          "min": 0.0,
+          "median": 0.00031601801915396666,
+          "mean": 0.03132329149441644,
+          "max": 0.22975925559826652
+        },
+        "cyber_detection": {
+          "count": 172800,
+          "min": 0.0,
+          "median": 0.0,
+          "mean": 0.49828125,
+          "max": 1.0
+        },
+        "cyber_isolation_0": {
+          "count": 172800,
+          "min": 0.0,
+          "median": 0.0,
+          "mean": 0.1245432922206972,
+          "max": 0.9213595759576513
+        },
+        "cyber_isolation_1": {
+          "count": 172800,
+          "min": 0.0,
+          "median": 0.0,
+          "mean": 0.1249457237095819,
+          "max": 0.9325344033130276
+        },
+        "cyber_isolation_2": {
+          "count": 172800,
+          "min": 0.0,
+          "median": 0.0,
+          "mean": 0.12408917800461419,
+          "max": 0.9448473481247249
+        },
+        "cyber_isolation_3": {
+          "count": 172800,
+          "min": 0.0,
+          "median": 0.0,
+          "mean": 0.1247030560651067,
+          "max": 0.9490458998611568
+        }
+      },
+      "timestamp_assessment": null
+    }
+  }
+}

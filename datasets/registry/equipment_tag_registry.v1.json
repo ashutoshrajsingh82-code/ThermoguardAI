@@ -1,0 +1,32 @@
+{
+  "registry_id": "thermoguard_equipment_tag_registry",
+  "version": 1,
+  "status": "HISTORICAL_DATASET_SCOPED_MAPPING",
+  "scope": "Source-defined equipment roles in the OpenML boiler dataset; these IDs do not identify a connected customer plant asset.",
+  "dataset_id": "openml_41170",
+  "equipment": [
+    {
+      "equipment_id": "openml_41170.water_input",
+      "name": "WaterInput",
+      "equipment_type": "boiler_feedwater_input",
+      "identity_basis": "Dataset description and source feature labels"
+    },
+    {
+      "equipment_id": "openml_41170.steam_output",
+      "name": "SteamOutput",
+      "equipment_type": "boiler_steam_output",
+      "identity_basis": "Dataset description and source feature labels"
+    }
+  ],
+  "tags": [
+    {"tag": "wf.rate.ton.h.", "equipment_id": "openml_41170.water_input", "field": "water_input_flow", "meaning": "WaterInput flow", "unit": "ton/h (source notation; ton basis unspecified)", "unit_status": "source_label_only"},
+    {"tag": "wtempreture..C.", "equipment_id": "openml_41170.water_input", "field": "water_input_temperature", "meaning": "WaterInput temperature", "unit": "°C", "unit_status": "source_label_only"},
+    {"tag": "wpressure.kg.cm2.", "equipment_id": "openml_41170.water_input", "field": "water_input_pressure", "meaning": "WaterInput pressure", "unit": "kg/cm2 (source notation; gauge/absolute basis unspecified)", "unit_status": "source_label_only"},
+    {"tag": "sf.rate.ton.h.", "equipment_id": "openml_41170.steam_output", "field": "steam_output_flow", "meaning": "SteamOutput flow", "unit": "ton/h (source notation; ton basis unspecified)", "unit_status": "source_label_only"},
+    {"tag": "stempreture..C.", "equipment_id": "openml_41170.steam_output", "field": "steam_output_temperature", "meaning": "SteamOutput temperature", "unit": "°C", "unit_status": "source_label_only"},
+    {"tag": "spressure.kg.cm2.", "equipment_id": "openml_41170.steam_output", "field": "steam_output_pressure", "meaning": "SteamOutput pressure", "unit": "kg/cm2 (source notation; gauge/absolute basis unspecified)", "unit_status": "source_label_only"}
+  ],
+  "timestamp": {"source_column": "date_time", "timezone": null, "sampling_interval_seconds": 60, "source_sha256": "71498c6654e99eecddae75ab08d7670c15411c03c95c021f4d3646ab20259d05"},
+  "provenance_label": "REAL_MEASURED",
+  "limitations": ["Historical public dataset records only; no live historian connection.", "Dataset equipment IDs are source-scoped roles, not customer-site asset IDs.", "Unit labels are preserved as published; unresolved unit basis is not normalized.", "Source timezone is unspecified."]
+}

@@ -1,0 +1,864 @@
+{
+  "dataset_id": "hotmaps",
+  "raw_directory": "data/raw/hotmaps",
+  "audit_timestamp_utc": "2026-12-20T06:11:37.661033+00:00",
+  "status": "PARTIALLY_AVAILABLE",
+  "origin": "AGGREGATED_BENCHMARK",
+  "summary": "Hotmaps EU industrial benchmark/estimated/modelled resources; no plant telemetry.",
+  "extraction_status": "No ZIP archives in current local resource directories.",
+  "quality_summary": "Industrial database 5,029x18 / 14,211 blanks; industry benchmarks 64x24 / 829 blanks; steam generation 450x25 / 435 duplicate rows; paper profile 26,784x6 / no blanks or duplicates. Chemicals profile absent.",
+  "limitations": "Industrial site/process values and paper load profile are modeled/estimated; paper `load` unitless. See raw DATASET_INFO files.",
+  "file_count": 19,
+  "files": [
+    {
+      "path": "data/raw/hotmaps/DATASET_INFO.md",
+      "name": "DATASET_INFO.md",
+      "format": ".md",
+      "bytes": 1384,
+      "sha256": "f7bcd2880e469d4e53fde980060b1e905737ff831d692610dc934646ad435001",
+      "location_role": "documentation_or_manifest"
+    },
+    {
+      "path": "data/raw/hotmaps/industrial_benchmarks/DATASET_INFO.md",
+      "name": "DATASET_INFO.md",
+      "format": ".md",
+      "bytes": 859,
+      "sha256": "54c6353c6c44e200fe61753e625abdd9a6ed4b54e7b8f9ae1efb0253803f7fad",
+      "location_role": "documentation_or_manifest"
+    },
+    {
+      "path": "data/raw/hotmaps/industrial_benchmarks/documentation/datapackage.json",
+      "name": "datapackage.json",
+      "format": ".json",
+      "bytes": 4972,
+      "sha256": "da06e0ce496c858779fe317e02c90c19c9ee1b2f159a6a7497761b2482747c02",
+      "location_role": "documentation_or_manifest"
+    },
+    {
+      "path": "data/raw/hotmaps/industrial_benchmarks/documentation/README.md",
+      "name": "README.md",
+      "format": ".md",
+      "bytes": 9281,
+      "sha256": "ba649eae0160920664ae386652a5a1171b4f1553b898b3e6bce6f26dcfd667f2",
+      "location_role": "documentation_or_manifest"
+    },
+    {
+      "path": "data/raw/hotmaps/industrial_benchmarks/original/industryBenchmarks.csv",
+      "name": "industryBenchmarks.csv",
+      "format": ".csv",
+      "bytes": 9048,
+      "sha256": "77973c7527924f877e3189cbe89b49ebcff2e888b506162838f0c99d50f4bc06",
+      "location_role": "original"
+    },
+    {
+      "path": "data/raw/hotmaps/industrial_database/DATASET_INFO.md",
+      "name": "DATASET_INFO.md",
+      "format": ".md",
+      "bytes": 1047,
+      "sha256": "8b2273691e93288bbaf34d5757710931f50b81532c49f96bce7ed2836a33e298",
+      "location_role": "documentation_or_manifest"
+    },
+    {
+      "path": "data/raw/hotmaps/industrial_database/documentation/CityWatts-DataDescriptor_v1 - industrial_sites_Industrial_Database.docx",
+      "name": "CityWatts-DataDescriptor_v1 - industrial_sites_Industrial_Database.docx",
+      "format": ".docx",
+      "bytes": 77937,
+      "sha256": "77f634a170ce4b4461407b74c5e2805a135ae18e21b1ee32a9dc67670099df8e",
+      "location_role": "documentation_or_manifest"
+    },
+    {
+      "path": "data/raw/hotmaps/industrial_database/documentation/datapackage.json",
+      "name": "datapackage.json",
+      "format": ".json",
+      "bytes": 3745,
+      "sha256": "0a732907ca96702d352f99c7f39172621fb17d10511db956d4bfc99c81ea8236",
+      "location_role": "documentation_or_manifest"
+    },
+    {
+      "path": "data/raw/hotmaps/industrial_database/documentation/README.md",
+      "name": "README.md",
+      "format": ".md",
+      "bytes": 5962,
+      "sha256": "ba57af9a8a49f1e0302696e17bcebbfacaa38730ad3fe5f2b75f6a81f6869fe7",
+      "location_role": "documentation_or_manifest"
+    },
+    {
+      "path": "data/raw/hotmaps/industrial_database/original/Industrial_Database.csv",
+      "name": "Industrial_Database.csv",
+      "format": ".csv",
+      "bytes": 1081013,
+      "sha256": "6fa2c6d45df7570fc149d151d0fc1b3731bdc7c8182cb48ce89e6301856d9347",
+      "location_role": "original"
+    },
+    {
+      "path": "data/raw/hotmaps/load_profiles/paper/DATASET_INFO.md",
+      "name": "DATASET_INFO.md",
+      "format": ".md",
+      "bytes": 948,
+      "sha256": "fcfed3b307aaddaa8bc2dbd71f2efd5a277d452a702b65ad529ebb06c2363ba7",
+      "location_role": "documentation_or_manifest"
+    },
+    {
+      "path": "data/raw/hotmaps/load_profiles/paper/documentation/datapackage.json",
+      "name": "datapackage.json",
+      "format": ".json",
+      "bytes": 4323,
+      "sha256": "cbe7f8e77306566e4fe8de5e62d1b84741b7a02ab5919abf26337ee8054d7947",
+      "location_role": "documentation_or_manifest"
+    },
+    {
+      "path": "data/raw/hotmaps/load_profiles/paper/documentation/README.md",
+      "name": "README.md",
+      "format": ".md",
+      "bytes": 5225,
+      "sha256": "5cc186912b79ece76a35443e995fbe96ef3a0569e151cf21a9973ab702766da2",
+      "location_role": "documentation_or_manifest"
+    },
+    {
+      "path": "data/raw/hotmaps/load_profiles/paper/original/hotmaps_task_2.7_load_profile_industry_paper_generic.csv",
+      "name": "hotmaps_task_2.7_load_profile_industry_paper_generic.csv",
+      "format": ".csv",
+      "bytes": 828913,
+      "sha256": "b039689fa47c4a591f57196d97bee50f9d57451c7674e93a163d8ddf022481c6",
+      "location_role": "original"
+    },
+    {
+      "path": "data/raw/hotmaps/steam_generation/data/.gitkeep",
+      "name": ".gitkeep",
+      "format": "unknown",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "location_role": "documentation_or_manifest"
+    },
+    {
+      "path": "data/raw/hotmaps/steam_generation/DATASET_INFO.md",
+      "name": "DATASET_INFO.md",
+      "format": ".md",
+      "bytes": 915,
+      "sha256": "04ead06d0921e43f1ddad191f81cb0e1dc8bcd8d3329e7195b585c4ced4e49f0",
+      "location_role": "documentation_or_manifest"
+    },
+    {
+      "path": "data/raw/hotmaps/steam_generation/documentation/datapackage.json",
+      "name": "datapackage.json",
+      "format": ".json",
+      "bytes": 5028,
+      "sha256": "a5f7747357076b1870dcc0b37c5266918487e4befbff85aa1a665b969e23cbbe",
+      "location_role": "documentation_or_manifest"
+    },
+    {
+      "path": "data/raw/hotmaps/steam_generation/documentation/README.md",
+      "name": "README.md",
+      "format": ".md",
+      "bytes": 8628,
+      "sha256": "f5d8f50006edc8f5adb4082edd5f268e9b8a8ed64cd5121fa0f1b4cb1f8b1761",
+      "location_role": "documentation_or_manifest"
+    },
+    {
+      "path": "data/raw/hotmaps/steam_generation/original/SteamGenerationData_ThermalEfficiency.csv",
+      "name": "SteamGenerationData_ThermalEfficiency.csv",
+      "format": ".csv",
+      "bytes": 57142,
+      "sha256": "e7c8ebd39db2cb5f8bf1d91f67fcf1ab96d8237e92357019b029c72b34a53e5a",
+      "location_role": "original"
+    }
+  ],
+  "tables_by_file": {
+    "industrial_database": {
+      "file": "data/raw/hotmaps/industrial_database/original/Industrial_Database.csv",
+      "rows": 5029,
+      "columns": 18,
+      "column_names": [
+        "SiteID",
+        "CompanyName",
+        "SiteName",
+        "Address",
+        "CityCode",
+        "City",
+        "Country",
+        "geom",
+        "Subsector",
+        "DataSource",
+        "Emissions_ETS_2014",
+        "Emissions_EPRTR_2014",
+        "Production",
+        "Fuel_Demand",
+        "Excess_Heat_100-200C",
+        "Excess_Heat_200-500C",
+        "Excess_Heat_500C",
+        "Excess_Heat_Total"
+      ],
+      "dtypes": {
+        "SiteID": "numeric",
+        "CompanyName": "missing/string",
+        "SiteName": "numeric/string",
+        "Address": "missing/numeric/string",
+        "CityCode": "missing/numeric/string",
+        "City": "missing/string",
+        "Country": "string",
+        "geom": "missing/string",
+        "Subsector": "string",
+        "DataSource": "string",
+        "Emissions_ETS_2014": "missing/numeric",
+        "Emissions_EPRTR_2014": "missing/numeric",
+        "Production": "missing/numeric",
+        "Fuel_Demand": "missing/numeric",
+        "Excess_Heat_100-200C": "numeric",
+        "Excess_Heat_200-500C": "numeric",
+        "Excess_Heat_500C": "numeric",
+        "Excess_Heat_Total": "numeric"
+      },
+      "missing_values": {
+        "SiteID": 0,
+        "CompanyName": 150,
+        "SiteName": 0,
+        "Address": 116,
+        "CityCode": 265,
+        "City": 116,
+        "Country": 0,
+        "geom": 515,
+        "Subsector": 0,
+        "DataSource": 0,
+        "Emissions_ETS_2014": 1371,
+        "Emissions_EPRTR_2014": 4092,
+        "Production": 3669,
+        "Fuel_Demand": 3917,
+        "Excess_Heat_100-200C": 0,
+        "Excess_Heat_200-500C": 0,
+        "Excess_Heat_500C": 0,
+        "Excess_Heat_Total": 0
+      },
+      "missing_total": 14211,
+      "duplicate_records": 0,
+      "numeric_statistics": {
+        "SiteID": {
+          "count": 5029,
+          "min": 1.0,
+          "median": 2515.0,
+          "mean": 2515.0,
+          "max": 5029.0
+        },
+        "SiteName": {
+          "count": 1,
+          "min": 2389.0,
+          "median": 2389.0,
+          "mean": 2389.0,
+          "max": 2389.0
+        },
+        "Address": {
+          "count": 1,
+          "min": 77.0,
+          "median": 77.0,
+          "mean": 77.0,
+          "max": 77.0
+        },
+        "CityCode": {
+          "count": 4255,
+          "min": 12.0,
+          "median": 38337.0,
+          "mean": 124869.70458284371,
+          "max": 9910048.0
+        },
+        "Emissions_ETS_2014": {
+          "count": 3658,
+          "min": 1.0,
+          "median": 22248.0,
+          "mean": 149590.91388737014,
+          "max": 8698426.0
+        },
+        "Emissions_EPRTR_2014": {
+          "count": 937,
+          "min": 1090.0,
+          "median": 293000.0,
+          "mean": 634268.8901387407,
+          "max": 8960000.0
+        },
+        "Production": {
+          "count": 1360,
+          "min": 10.28,
+          "median": 149934.41,
+          "mean": 629677.1796470588,
+          "max": 70691111.35
+        },
+        "Fuel_Demand": {
+          "count": 1112,
+          "min": 0.005877487146371,
+          "median": 183.31,
+          "mean": 800.1322804653662,
+          "max": 68051.55
+        },
+        "Excess_Heat_100-200C": {
+          "count": 5029,
+          "min": 0.0,
+          "median": 0.0,
+          "mean": 4.7062577053092065,
+          "max": 1928.18
+        },
+        "Excess_Heat_200-500C": {
+          "count": 5029,
+          "min": 0.0,
+          "median": 0.0,
+          "mean": 12.096768741300458,
+          "max": 3760.92
+        },
+        "Excess_Heat_500C": {
+          "count": 5029,
+          "min": 0.0,
+          "median": 0.0,
+          "mean": 1.8360608470868958,
+          "max": 437.53
+        },
+        "Excess_Heat_Total": {
+          "count": 5029,
+          "min": 0.0,
+          "median": 0.0,
+          "mean": 18.639240405647246,
+          "max": 4630.39
+        }
+      },
+      "timestamp_assessment": null
+    },
+    "industrial_benchmarks": {
+      "file": "data/raw/hotmaps/industrial_benchmarks/original/industryBenchmarks.csv",
+      "rows": 64,
+      "columns": 24,
+      "column_names": [
+        "Subsector",
+        "Process",
+        "SEC_Fuels_GJ/t",
+        "SEC_Electricity_GJ/t",
+        "Fuels_share_for_heating",
+        "Electricity_share_for_heating",
+        "Process_heat_below100C",
+        "Process_heat_100C-200C",
+        "Process_heat_200C-500C",
+        "Process_heat_500C-1000C",
+        "Process_heat_above1000C",
+        "Fuels_share_for_cooling",
+        "Electricity_share_for_cooling",
+        "Process_cooling_below-30C",
+        "Process_cooling_-30-0C",
+        "Process_cooling_0-15C",
+        "Literature_for_heating_and_cooling_demand",
+        "Excess_heat_share_of_fuels_at_100-200C",
+        "Excess_heat_share_of_fuels_at_200-500C",
+        "Excess_heat_share_of_fuels_at_above500C",
+        "Excess_heat_share_of_electricity_at_100-200C",
+        "Excess_heat_share_of_electricity_at_200-500C",
+        "Excess_heat_share_of_electricity_at_above500_C",
+        "Literature_for_excess_heat"
+      ],
+      "dtypes": {
+        "Subsector": "string",
+        "Process": "string",
+        "SEC_Fuels_GJ/t": "missing/numeric",
+        "SEC_Electricity_GJ/t": "missing/numeric",
+        "Fuels_share_for_heating": "numeric",
+        "Electricity_share_for_heating": "missing/numeric",
+        "Process_heat_below100C": "missing/numeric",
+        "Process_heat_100C-200C": "missing/numeric",
+        "Process_heat_200C-500C": "missing/numeric",
+        "Process_heat_500C-1000C": "missing/numeric",
+        "Process_heat_above1000C": "missing/numeric",
+        "Fuels_share_for_cooling": "missing",
+        "Electricity_share_for_cooling": "missing/numeric",
+        "Process_cooling_below-30C": "missing/numeric",
+        "Process_cooling_-30-0C": "missing/numeric",
+        "Process_cooling_0-15C": "missing/numeric",
+        "Literature_for_heating_and_cooling_demand": "missing/string",
+        "Excess_heat_share_of_fuels_at_100-200C": "missing/numeric",
+        "Excess_heat_share_of_fuels_at_200-500C": "missing/numeric",
+        "Excess_heat_share_of_fuels_at_above500C": "missing/numeric",
+        "Excess_heat_share_of_electricity_at_100-200C": "missing/numeric",
+        "Excess_heat_share_of_electricity_at_200-500C": "missing",
+        "Excess_heat_share_of_electricity_at_above500_C": "missing/numeric",
+        "Literature_for_excess_heat": "missing/string"
+      },
+      "missing_values": {
+        "Subsector": 0,
+        "Process": 0,
+        "SEC_Fuels_GJ/t": 6,
+        "SEC_Electricity_GJ/t": 2,
+        "Fuels_share_for_heating": 0,
+        "Electricity_share_for_heating": 32,
+        "Process_heat_below100C": 39,
+        "Process_heat_100C-200C": 35,
+        "Process_heat_200C-500C": 39,
+        "Process_heat_500C-1000C": 33,
+        "Process_heat_above1000C": 39,
+        "Fuels_share_for_cooling": 64,
+        "Electricity_share_for_cooling": 31,
+        "Process_cooling_below-30C": 52,
+        "Process_cooling_-30-0C": 40,
+        "Process_cooling_0-15C": 29,
+        "Literature_for_heating_and_cooling_demand": 3,
+        "Excess_heat_share_of_fuels_at_100-200C": 53,
+        "Excess_heat_share_of_fuels_at_200-500C": 49,
+        "Excess_heat_share_of_fuels_at_above500C": 60,
+        "Excess_heat_share_of_electricity_at_100-200C": 63,
+        "Excess_heat_share_of_electricity_at_200-500C": 64,
+        "Excess_heat_share_of_electricity_at_above500_C": 63,
+        "Literature_for_excess_heat": 33
+      },
+      "missing_total": 829,
+      "duplicate_records": 0,
+      "numeric_statistics": {
+        "SEC_Fuels_GJ/t": {
+          "count": 58,
+          "min": -2.01,
+          "median": 4.2,
+          "mean": 8.66344827586207,
+          "max": 64.75
+        },
+        "SEC_Electricity_GJ/t": {
+          "count": 62,
+          "min": 0.12,
+          "median": 1.51,
+          "mean": 3.496935483870968,
+          "max": 53.64
+        },
+        "Fuels_share_for_heating": {
+          "count": 64,
+          "min": 1.0,
+          "median": 1.0,
+          "mean": 1.0,
+          "max": 1.0
+        },
+        "Electricity_share_for_heating": {
+          "count": 32,
+          "min": 0.01,
+          "median": 0.1,
+          "mean": 0.1734375,
+          "max": 0.95
+        },
+        "Process_heat_below100C": {
+          "count": 25,
+          "min": 0.01,
+          "median": 0.2,
+          "mean": 0.3736,
+          "max": 1.0
+        },
+        "Process_heat_100C-200C": {
+          "count": 29,
+          "min": 0.01,
+          "median": 0.5,
+          "mean": 0.5258620689655172,
+          "max": 1.0
+        },
+        "Process_heat_200C-500C": {
+          "count": 25,
+          "min": 0.05,
+          "median": 0.23,
+          "mean": 0.34240000000000004,
+          "max": 1.0
+        },
+        "Process_heat_500C-1000C": {
+          "count": 31,
+          "min": 0.02,
+          "median": 0.3,
+          "mean": 0.4238709677419355,
+          "max": 1.0
+        },
+        "Process_heat_above1000C": {
+          "count": 25,
+          "min": 0.12,
+          "median": 0.57,
+          "mean": 0.5479999999999999,
+          "max": 1.0
+        },
+        "Electricity_share_for_cooling": {
+          "count": 33,
+          "min": 0.01,
+          "median": 0.06,
+          "mean": 0.1403030303030303,
+          "max": 0.96
+        },
+        "Process_cooling_below-30C": {
+          "count": 12,
+          "min": 0.05,
+          "median": 0.2,
+          "mean": 0.22083333333333335,
+          "max": 0.8
+        },
+        "Process_cooling_-30-0C": {
+          "count": 24,
+          "min": 0.1,
+          "median": 0.3,
+          "mean": 0.32916666666666666,
+          "max": 0.5
+        },
+        "Process_cooling_0-15C": {
+          "count": 35,
+          "min": 0.1,
+          "median": 0.65,
+          "mean": 0.6985714285714285,
+          "max": 1.0
+        },
+        "Excess_heat_share_of_fuels_at_100-200C": {
+          "count": 11,
+          "min": 0.03,
+          "median": 0.1,
+          "mean": 0.12272727272727274,
+          "max": 0.42
+        },
+        "Excess_heat_share_of_fuels_at_200-500C": {
+          "count": 15,
+          "min": 0.1,
+          "median": 0.2,
+          "mean": 0.18866666666666668,
+          "max": 0.33
+        },
+        "Excess_heat_share_of_fuels_at_above500C": {
+          "count": 4,
+          "min": 0.06,
+          "median": 0.2,
+          "mean": 0.165,
+          "max": 0.2
+        },
+        "Excess_heat_share_of_electricity_at_100-200C": {
+          "count": 1,
+          "min": 0.1,
+          "median": 0.1,
+          "mean": 0.1,
+          "max": 0.1
+        },
+        "Excess_heat_share_of_electricity_at_above500_C": {
+          "count": 1,
+          "min": 0.08,
+          "median": 0.08,
+          "mean": 0.08,
+          "max": 0.08
+        }
+      },
+      "timestamp_assessment": null
+    },
+    "steam_generation": {
+      "file": "data/raw/hotmaps/steam_generation/original/SteamGenerationData_ThermalEfficiency.csv",
+      "rows": 450,
+      "columns": 25,
+      "column_names": [
+        "Capacity",
+        "Year",
+        "CHP_Internal_combustion_engine_natural_gas",
+        "CHP_gas_turbine",
+        "CHP_combined_cycle_gas_turbine",
+        "CHP_Internal_combustion_engine_liquid_biofuels",
+        "CHP_Fuel_Cell",
+        "SHP_Boiler_Natural_gas",
+        "SHP_Boiler_Hard_coal",
+        "SHP_Boiler_Light_fuel_oil",
+        "SHP_Boiler_Biomass",
+        "SHP_Heat_pump_sorption",
+        "SHP_Heat_pump_electricity",
+        "SHP_district_heating",
+        "CHP_Internal_combustion_engine_light_fuel_oil",
+        "SHP_Other",
+        "SHP_Boiler_Waste",
+        "SHP_Boiler_Electricity",
+        "CHP_steam_turbine_light_fuel_oil",
+        "CHP_steam_turbine_biomass",
+        "CHP_steam_turbine_natural_gas",
+        "CHP_steam_turbine_hard_coal",
+        "CHP_steam_turbine_waste",
+        "SHP_Geothermal_Heat_pump_electricity",
+        "SHP_Solar_district_heat"
+      ],
+      "dtypes": {
+        "Capacity": "numeric",
+        "Year": "numeric",
+        "CHP_Internal_combustion_engine_natural_gas": "numeric",
+        "CHP_gas_turbine": "numeric",
+        "CHP_combined_cycle_gas_turbine": "numeric",
+        "CHP_Internal_combustion_engine_liquid_biofuels": "numeric",
+        "CHP_Fuel_Cell": "numeric",
+        "SHP_Boiler_Natural_gas": "numeric",
+        "SHP_Boiler_Hard_coal": "numeric",
+        "SHP_Boiler_Light_fuel_oil": "numeric",
+        "SHP_Boiler_Biomass": "numeric",
+        "SHP_Heat_pump_sorption": "numeric",
+        "SHP_Heat_pump_electricity": "numeric",
+        "SHP_district_heating": "numeric",
+        "CHP_Internal_combustion_engine_light_fuel_oil": "numeric",
+        "SHP_Other": "numeric",
+        "SHP_Boiler_Waste": "numeric",
+        "SHP_Boiler_Electricity": "numeric",
+        "CHP_steam_turbine_light_fuel_oil": "numeric",
+        "CHP_steam_turbine_biomass": "numeric",
+        "CHP_steam_turbine_natural_gas": "numeric",
+        "CHP_steam_turbine_hard_coal": "numeric",
+        "CHP_steam_turbine_waste": "numeric",
+        "SHP_Geothermal_Heat_pump_electricity": "numeric",
+        "SHP_Solar_district_heat": "numeric"
+      },
+      "missing_values": {
+        "Capacity": 0,
+        "Year": 0,
+        "CHP_Internal_combustion_engine_natural_gas": 0,
+        "CHP_gas_turbine": 0,
+        "CHP_combined_cycle_gas_turbine": 0,
+        "CHP_Internal_combustion_engine_liquid_biofuels": 0,
+        "CHP_Fuel_Cell": 0,
+        "SHP_Boiler_Natural_gas": 0,
+        "SHP_Boiler_Hard_coal": 0,
+        "SHP_Boiler_Light_fuel_oil": 0,
+        "SHP_Boiler_Biomass": 0,
+        "SHP_Heat_pump_sorption": 0,
+        "SHP_Heat_pump_electricity": 0,
+        "SHP_district_heating": 0,
+        "CHP_Internal_combustion_engine_light_fuel_oil": 0,
+        "SHP_Other": 0,
+        "SHP_Boiler_Waste": 0,
+        "SHP_Boiler_Electricity": 0,
+        "CHP_steam_turbine_light_fuel_oil": 0,
+        "CHP_steam_turbine_biomass": 0,
+        "CHP_steam_turbine_natural_gas": 0,
+        "CHP_steam_turbine_hard_coal": 0,
+        "CHP_steam_turbine_waste": 0,
+        "SHP_Geothermal_Heat_pump_electricity": 0,
+        "SHP_Solar_district_heat": 0
+      },
+      "missing_total": 0,
+      "duplicate_records": 435,
+      "numeric_statistics": {
+        "Capacity": {
+          "count": 450,
+          "min": 1000.0,
+          "median": 10000.0,
+          "mean": 17200.0,
+          "max": 50000.0
+        },
+        "Year": {
+          "count": 450,
+          "min": 2015.0,
+          "median": 2030.0,
+          "mean": 2031.6666666666667,
+          "max": 2050.0
+        },
+        "CHP_Internal_combustion_engine_natural_gas": {
+          "count": 450,
+          "min": 0.35,
+          "median": 0.39,
+          "mean": 0.394,
+          "max": 0.45
+        },
+        "CHP_gas_turbine": {
+          "count": 450,
+          "min": 0.38,
+          "median": 0.39,
+          "mean": 0.394,
+          "max": 0.41
+        },
+        "CHP_combined_cycle_gas_turbine": {
+          "count": 450,
+          "min": 0.39,
+          "median": 0.4,
+          "mean": 0.4,
+          "max": 0.41
+        },
+        "CHP_Internal_combustion_engine_liquid_biofuels": {
+          "count": 450,
+          "min": 0.35,
+          "median": 0.39,
+          "mean": 0.394,
+          "max": 0.45
+        },
+        "CHP_Fuel_Cell": {
+          "count": 450,
+          "min": 0.45,
+          "median": 0.45,
+          "mean": 0.45,
+          "max": 0.45
+        },
+        "SHP_Boiler_Natural_gas": {
+          "count": 450,
+          "min": 0.92,
+          "median": 0.92,
+          "mean": 0.92,
+          "max": 0.92
+        },
+        "SHP_Boiler_Hard_coal": {
+          "count": 450,
+          "min": 0.92,
+          "median": 0.92,
+          "mean": 0.92,
+          "max": 0.92
+        },
+        "SHP_Boiler_Light_fuel_oil": {
+          "count": 450,
+          "min": 0.92,
+          "median": 0.92,
+          "mean": 0.92,
+          "max": 0.92
+        },
+        "SHP_Boiler_Biomass": {
+          "count": 450,
+          "min": 0.92,
+          "median": 0.92,
+          "mean": 0.92,
+          "max": 0.92
+        },
+        "SHP_Heat_pump_sorption": {
+          "count": 450,
+          "min": 1.72,
+          "median": 2.05,
+          "mean": 2.1,
+          "max": 2.54
+        },
+        "SHP_Heat_pump_electricity": {
+          "count": 450,
+          "min": 2.87,
+          "median": 3.41,
+          "mean": 3.5,
+          "max": 4.23
+        },
+        "SHP_district_heating": {
+          "count": 450,
+          "min": 1.0,
+          "median": 1.0,
+          "mean": 1.0,
+          "max": 1.0
+        },
+        "CHP_Internal_combustion_engine_light_fuel_oil": {
+          "count": 450,
+          "min": 0.35,
+          "median": 0.39,
+          "mean": 0.394,
+          "max": 0.45
+        },
+        "SHP_Other": {
+          "count": 450,
+          "min": 0.92,
+          "median": 0.92,
+          "mean": 0.92,
+          "max": 0.92
+        },
+        "SHP_Boiler_Waste": {
+          "count": 450,
+          "min": 0.92,
+          "median": 0.92,
+          "mean": 0.92,
+          "max": 0.92
+        },
+        "SHP_Boiler_Electricity": {
+          "count": 450,
+          "min": 0.97,
+          "median": 0.97,
+          "mean": 0.97,
+          "max": 0.97
+        },
+        "CHP_steam_turbine_light_fuel_oil": {
+          "count": 450,
+          "min": 0.52,
+          "median": 0.57,
+          "mean": 0.5740000000000001,
+          "max": 0.64
+        },
+        "CHP_steam_turbine_biomass": {
+          "count": 450,
+          "min": 0.52,
+          "median": 0.57,
+          "mean": 0.5740000000000001,
+          "max": 0.64
+        },
+        "CHP_steam_turbine_natural_gas": {
+          "count": 450,
+          "min": 0.52,
+          "median": 0.57,
+          "mean": 0.5740000000000001,
+          "max": 0.64
+        },
+        "CHP_steam_turbine_hard_coal": {
+          "count": 450,
+          "min": 0.52,
+          "median": 0.57,
+          "mean": 0.5740000000000001,
+          "max": 0.64
+        },
+        "CHP_steam_turbine_waste": {
+          "count": 450,
+          "min": 0.52,
+          "median": 0.57,
+          "mean": 0.5740000000000001,
+          "max": 0.64
+        },
+        "SHP_Geothermal_Heat_pump_electricity": {
+          "count": 450,
+          "min": 3.66,
+          "median": 4.04,
+          "mean": 4.076666666666667,
+          "max": 4.53
+        },
+        "SHP_Solar_district_heat": {
+          "count": 450,
+          "min": 0.0,
+          "median": 0.0,
+          "mean": 0.0,
+          "max": 0.0
+        }
+      },
+      "timestamp_assessment": null
+    },
+    "paper_profile": {
+      "file": "data/raw/hotmaps/load_profiles/paper/original/hotmaps_task_2.7_load_profile_industry_paper_generic.csv",
+      "rows": 26784,
+      "columns": 6,
+      "column_names": [
+        "NUTS0_code",
+        "process",
+        "month",
+        "daytype",
+        "hour",
+        "load"
+      ],
+      "dtypes": {
+        "NUTS0_code": "string",
+        "process": "string",
+        "month": "numeric",
+        "daytype": "numeric",
+        "hour": "numeric",
+        "load": "numeric"
+      },
+      "missing_values": {
+        "NUTS0_code": 0,
+        "process": 0,
+        "month": 0,
+        "daytype": 0,
+        "hour": 0,
+        "load": 0
+      },
+      "missing_total": 0,
+      "duplicate_records": 0,
+      "numeric_statistics": {
+        "month": {
+          "count": 26784,
+          "min": 1.0,
+          "median": 6.0,
+          "mean": 6.5,
+          "max": 12.0
+        },
+        "daytype": {
+          "count": 26784,
+          "min": 0.0,
+          "median": 1.0,
+          "mean": 1.0,
+          "max": 2.0
+        },
+        "hour": {
+          "count": 26784,
+          "min": 1.0,
+          "median": 12.0,
+          "mean": 12.5,
+          "max": 24.0
+        },
+        "load": {
+          "count": 26784,
+          "min": 100.65056463100001,
+          "median": 112.820986158,
+          "mean": 112.74788972497103,
+          "max": 129.566534131
+        }
+      },
+      "timestamp_assessment": null
+    }
+  }
+}

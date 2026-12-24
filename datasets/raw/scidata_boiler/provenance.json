@@ -1,0 +1,18 @@
+{
+  "dataset_id": "scidata_boiler",
+  "source_url": "https://doi.org/10.1038/s41597-025-05096-4",
+  "license": "CC0 (dataset per Figshare record; verify at retrieval)",
+  "publication": "Hu et al., Scientific Data 12, 742 (2025), DOI 10.1038/s41597-025-05096-4",
+  "origin": "REAL_MEASURED",
+  "retrieval_date": "2026-12-18T14:29:45.440295+00:00",
+  "files": [
+    {
+      "name": "figshare_record.json",
+      "url": "https://api.figshare.com/v2/articles?resource_doi=10.1038/s41597-025-05096-4",
+      "kind": "figshare_lookup",
+      "retrieved_at": "2026-12-18T14:29:45.440277+00:00",
+      "status": "metadata_only",
+      "message": "Resolve metadata/portal flow explicitly; no substituted data."
+    }
+  ]
+}

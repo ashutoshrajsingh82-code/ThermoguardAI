@@ -1,0 +1,156 @@
+{
+  "datasets": [
+    {
+      "id": "zenodo_ies",
+      "name": "Industrial Park Integrated Energy System",
+      "source_url": "https://zenodo.org/records/13927178",
+      "license": "CC BY 4.0",
+      "publication": "Zenodo record 13927178 (v2, 2024-10-14)",
+      "origin": "REAL_MEASURED",
+      "role": "Primary steam flow/pressure evidence",
+      "files": [
+        {
+          "name": "steam_G.xlsx",
+          "url": "https://zenodo.org/records/13927178/files/steam_G.xlsx?download=1"
+        },
+        {
+          "name": "steam_P.xlsx",
+          "url": "https://zenodo.org/records/13927178/files/steam_P.xlsx?download=1"
+        }
+      ],
+      "notes": "Two local workbooks are in data/raw/zenodo_ies/original/. The record describes steam and compressed-air flow/pressure at dataset level but does not map numbered columns or provide their units; no row timestamps are present."
+    },
+    {
+      "id": "scidata_boiler",
+      "name": "A long-tailed distribution time-series dataset in boiler equipment",
+      "source_url": "https://doi.org/10.1038/s41597-025-05096-4",
+      "license": "CC0 (dataset per Figshare record; verify at retrieval)",
+      "publication": "Hu et al., Scientific Data 12, 742 (2025), DOI 10.1038/s41597-025-05096-4",
+      "origin": "REAL_MEASURED",
+      "role": "Boiler sensor time series benchmark",
+      "files": [
+        {
+          "name": "xinan_completed_data.csv.zip",
+          "local_path": "data/raw/boiler_2025/original/xinan_completed_data.csv.zip",
+          "kind": "original_archive"
+        },
+        {
+          "name": "xinan_uncompleted_data.csv.zip",
+          "local_path": "data/raw/boiler_2025/original/xinan_uncompleted_data.csv.zip",
+          "kind": "original_archive"
+        }
+      ],
+      "notes": "Two separate local variants, 86,400 rows x 31 columns, 5-second sampling. Publication says completed version uses AutoReg imputation; uncompleted version keeps missing values. Source timezone is unspecified; per-tag units remain unresolved."
+    },
+    {
+      "id": "openml_41170",
+      "name": "TUPRASBoilerData",
+      "source_url": "https://www.openml.org/d/41170",
+      "license": "CC0 (local OpenML metadata and license file)",
+      "publication": "OpenML dataset ID 41170",
+      "origin": "REAL_MEASURED",
+      "role": "One-month boiler sensor data",
+      "files": [
+        {
+          "name": "41170-master.zip",
+          "local_path": "data/raw/openml_boiler/original/41170-master.zip",
+          "kind": "original_archive"
+        }
+      ],
+      "notes": "Local CSV has 44,643 rows. X is literal ? for every row; no OpenML feature is marked target. Day/month timestamps are nonchronological in file order; sorting parses to exact one-minute cadence. Parquet equivalence is pending local pyarrow DLL failure."
+    },
+    {
+      "id": "slide",
+      "name": "SLIDe Steam Line Intrusion Detection Benchmark",
+      "source_url": "https://tulaut.github.io/ds_slide",
+      "license": "Check original benchmark terms",
+      "publication": "TuLAUT CPS for ML benchmark",
+      "origin": "SIMULATED_BENCHMARK",
+      "role": "Fault and cyberattack detection benchmark",
+      "files": [
+        {
+          "name": "DXC_SLIDe-main.zip",
+          "local_path": "data/raw/slide/original/DXC_SLIDe-main.zip",
+          "kind": "source_repository_archive"
+        }
+      ],
+      "notes": "Local repository includes example_data.csv and example output only. README states actual competition data is not included and must be downloaded separately. Examples are not benchmark training/evaluation labels."
+    },
+    {
+      "id": "lbnl_boiler",
+      "name": "LBNL Simulated Boiler Plant",
+      "source_url": "https://faultdetection.lbl.gov/dataset/simulated-boiler-plant/",
+      "license": "Request/check terms on LBNL download portal",
+      "publication": "LBNL/PNNL FDD benchmark; DOI 10.25984/1881324",
+      "origin": "SIMULATED_BENCHMARK",
+      "role": "Fault detection benchmark only",
+      "files": [
+        {
+          "name": "LBNL_FDD_Data_Sets_Boiler_Plant.zip",
+          "local_path": "data/raw/lbl_boiler/original/LBNL_FDD_Data_Sets_Boiler_Plant.zip",
+          "kind": "original_archive"
+        },
+        {
+          "name": "LBNL_FDD_Data_Sets_Boiler_Plant.pdf",
+          "local_path": "data/raw/lbl_boiler/documentation/LBNL_FDD_Data_Sets_Boiler_Plant.pdf",
+          "kind": "inventory"
+        },
+        {
+          "name": "LBNL_FDD_Data_Sets_Boiler_Plant_ttl.zip",
+          "local_path": "data/raw/lbl_boiler/original/LBNL_FDD_Data_Sets_Boiler_Plant_ttl.zip",
+          "kind": "semantic_model_archive"
+        }
+      ],
+      "notes": "Local archive contains 17 CSV members (source web page currently describes 16); all files are simulated EnergyPlus-Modelica hot-water plant data, 2018 at one-minute cadence. Not industrial steam. Source download terms are portal-mediated."
+    },
+    {
+      "id": "uci_steel",
+      "name": "Steel Industry Energy Consumption",
+      "source_url": "https://archive.ics.uci.edu/dataset/851/steel+industry+energy+consumption",
+      "license": "CC BY 4.0",
+      "publication": "Sathishkumar et al. (2021), DOI 10.24432/C52G8C",
+      "origin": "REAL_MEASURED",
+      "role": "Supplementary energy forecasting only",
+      "files": [
+        {
+          "name": "steel+industry+energy+consumption.zip",
+          "local_path": "data/raw/uci_steel/original/steel+industry+energy+consumption.zip",
+          "kind": "original_archive"
+        }
+      ],
+      "notes": "Local data has 35,040 records and electrical Usage_kWh; not steam or thermal demand. UCI documents 9 features in addition to date. Raw row order resets daily at midnight; sort before time-series analysis."
+    },
+    {
+      "id": "hotmaps",
+      "name": "Hotmaps industrial heat / excess heat benchmarks",
+      "source_url": "https://wiki.hotmaps.eu/en/Hotmaps-open-data-repositories",
+      "license": "CC BY 4.0 per local resource datapackages",
+      "publication": "Hotmaps open data repositories",
+      "origin": "AGGREGATED_BENCHMARK",
+      "role": "Regional/sector excess-heat context only",
+      "files": [
+        {
+          "name": "Industrial_Database.csv",
+          "local_path": "data/raw/hotmaps/industrial_database/original/Industrial_Database.csv",
+          "kind": "aggregated_annual_database"
+        },
+        {
+          "name": "industryBenchmarks.csv",
+          "local_path": "data/raw/hotmaps/industrial_benchmarks/original/industryBenchmarks.csv",
+          "kind": "literature_benchmarks"
+        },
+        {
+          "name": "SteamGenerationData_ThermalEfficiency.csv",
+          "local_path": "data/raw/hotmaps/steam_generation/original/SteamGenerationData_ThermalEfficiency.csv",
+          "kind": "modeled_technology_data"
+        },
+        {
+          "name": "hotmaps_task_2.7_load_profile_industry_paper_generic.csv",
+          "local_path": "data/raw/hotmaps/load_profiles/paper/original/hotmaps_task_2.7_load_profile_industry_paper_generic.csv",
+          "kind": "modeled_unitless_load_profile"
+        }
+      ],
+      "notes": "Four local resources are available: industrial database, industry benchmarks, steam-generation technology data and paper generic profile. Chemicals/petrochemicals load profile is absent. These are estimated, modeled or aggregated resources, not sensor telemetry."
+    }
+  ]
+}
